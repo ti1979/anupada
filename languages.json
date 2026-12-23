@@ -1,0 +1,16 @@
+{
+ "_note": "Languages for display and translation. To add one, add a line and run dhammapada/scripts/build_chapters.py --write (docs/add-a-language.md). level: 0 requested, 1 interface and glossary, 2 draft translation, 3 with audio, 4 checked. tts: name of the voice, or null. engine: google or azure.",
+ "languages": [
+  {"code": "en", "name": "English", "native": "English", "level": 1, "tts": "en-US-Neural2-F", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"},
+  {"code": "ja", "name": "Japanese", "native": "日本語", "level": 1, "tts": "ja-JP-Neural2-B", "dir": "ltr", "font": "Shippori Mincho", "reviewer": null, "engine": "google"},
+  {"code": "es", "name": "Spanish", "native": "Español", "level": 2, "tts": "es-ES-Neural2-A", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"},
+  {"code": "th", "name": "Thai", "native": "ไทย", "level": 2, "tts": "th-TH-Neural2-C", "dir": "ltr", "font": "Noto Serif Thai", "reviewer": null, "engine": "google"},
+  {"code": "my", "name": "Burmese", "native": "မြန်မာ", "level": 2, "tts": "my-MM-NilarNeural", "dir": "ltr", "font": "Noto Serif Myanmar", "reviewer": null, "engine": "azure"},
+  {"code": "km", "name": "Khmer", "native": "ខ្មែរ", "level": 2, "tts": "km-KH-SreymomNeural", "dir": "ltr", "font": "Noto Serif Khmer", "reviewer": null, "engine": "azure"},
+  {"code": "lo", "name": "Lao", "native": "ລາວ", "level": 2, "tts": "lo-LA-KeomanyNeural", "dir": "ltr", "font": "Noto Serif Lao", "reviewer": null, "engine": "azure"},
+  {"code": "si", "name": "Sinhala", "native": "සිංහල", "level": 2, "tts": "si-LK-ThiliniNeural", "dir": "ltr", "font": "Noto Serif Sinhala", "reviewer": null, "engine": "azure"},
+  {"code": "vi", "name": "Vietnamese", "native": "Tiếng Việt", "level": 2, "tts": "vi-VN-Neural2-A", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"},
+  {"code": "sw", "name": "Swahili", "native": "Kiswahili", "level": 2, "tts": "sw-TZ-RehemaNeural", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "azure"},
+  {"code": "fr", "name": "French", "native": "Français", "level": 2, "tts": "fr-FR-Neural2-A", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"}
+ ]
+}

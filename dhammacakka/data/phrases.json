@@ -1,0 +1,8 @@
+{
+ "_note": "Phrases for \"Words heard at temples\" on the home page. \"pi\" is quoted from the reading text; meanings are in ui.json (tw_<n>); \"section\" is the section the link leads to.",
+ "phrases": [
+  {"n": 1, "pi": "Idaṃ dukkhaṃ ariyasaccaṃ", "section": 5},
+  {"n": 2, "pi": "Cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi", "section": 9},
+  {"n": 3, "pi": "Yaṃ kiñci samudayadhammaṃ, sabbaṃ taṃ nirodhadhammaṃ", "section": 16}
+ ]
+}

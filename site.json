@@ -1,0 +1,6 @@
+{
+ "_note": "Settings of the whole site, read by dhammapada/scripts/site_config.py. files_base is the public address of the audio and PDF files, without a slash at the end. Rebuild the pages after changing it.",
+ "files_base": "https://files.anupada.org",
+ "voice_model_path": "models/phoneme_int8.onnx",
+ "_note_voice": "The voice search model (about 355 MB) is at files_base + voice_model_path. On localhost the pages use dhammapada/asr/web/model/ instead."
+}

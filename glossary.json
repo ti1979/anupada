@@ -1,0 +1,1988 @@
+{
+ "_note": "Key terms used in all texts. When a word form listed in \"forms\" appears in a gloss, it is linked to the term. \"renderings\" are examples of how others have translated it; \"history\" tells how its interpretation has changed. All entries are AI drafts (verified: false).",
+ "terms": [
+  {
+   "id": "dhamma",
+   "pali": "dhamma",
+   "forms": [
+    "dhammassa",
+    "dhammaṃ",
+    "dhammo",
+    "dhammā",
+    "saddhammaṃ",
+    "saṅkhātadhammānaṃ"
+   ],
+   "en": "the Teaching; law, principle; things, phenomena; mental states",
+   "ja": "教え・法、ことわり、ものごと、心の状態",
+   "renderings": [
+    {
+     "text": "All that we are",
+     "by": "Müller 1881 (Dhp 1)"
+    },
+    {
+     "text": "rule",
+     "by": "Müller 1881 (Dhp 5)"
+    },
+    {
+     "text": "law",
+     "by": "many 19th-century translators"
+    },
+    {
+     "text": "mental states / experiences / things",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "One of the hardest words to translate. Early European translators often used 'law' or 'duty', close to the Hindu sense of dharma. Modern translators choose by context: the Buddha's teaching, the natural law, or the elements of experience (mental and physical phenomena).",
+   "history_ja": "最も訳しにくい語の一つです。19世紀のヨーロッパの訳者は、ヒンドゥー教のダルマに近い「法・義務」と訳すことが多くありました。現代の訳者は文脈で選びます。ブッダの教え、自然のことわり、経験を形づくる要素（心と物のものごと）などです。",
+   "verified": false,
+   "aliases": [
+    "dharma",
+    "teaching",
+    "ほう",
+    "ダルマ",
+    "教え",
+    "法"
+   ]
+  },
+  {
+   "id": "mano",
+   "pali": "mano / manas",
+   "forms": [
+    "manopubbaṅgamā",
+    "manoseṭṭhā",
+    "manomayā",
+    "manasā"
+   ],
+   "en": "mind (especially its active, intending side)",
+   "ja": "心（特に、意図し、はたらく面）",
+   "renderings": [
+    {
+     "text": "thought",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "mind",
+     "by": "most translators"
+    },
+    {
+     "text": "intention",
+     "by": "some modern translators"
+    }
+   ],
+   "history_en": "Müller's 'thought' made Dhp 1 sound like a statement that we are what we think. Modern readings stress that mano here is the mind that intends and leads action, so 'mind' or 'intention' is preferred.",
+   "history_ja": "Müller の thought という訳で、1偈は「人は考えたとおりのものになる」という意味に受け取られてきました。現代の読みでは、ここでの mano は意図して行いを導く心だとして、「心」や「意図」と訳すことが多くなっています。",
+   "verified": false
+  },
+  {
+   "id": "citta",
+   "pali": "citta",
+   "forms": [
+    "anavassutacittassa",
+    "anavaṭṭhitacittassa",
+    "cittassa",
+    "cittaṃ",
+    "suvimuttacitto"
+   ],
+   "en": "mind, heart; state of mind",
+   "ja": "心、心の状態",
+   "renderings": [
+    {
+     "text": "mind",
+     "by": "Müller 1881 and most translators"
+    },
+    {
+     "text": "heart",
+     "by": "some modern translators"
+    }
+   ],
+   "history_en": "Often interchangeable with mano. 'Heart' is sometimes used to show that citta includes feeling, not only thinking.",
+   "history_ja": "mano とほぼ同じ意味で使われます。考えるだけでなく感じる面も含むことを示すために、英語で heart と訳されることもあります。",
+   "verified": false,
+   "aliases": [
+    "mind",
+    "こころ",
+    "心"
+   ]
+  },
+  {
+   "id": "dukkha",
+   "pali": "dukkha",
+   "forms": [
+    "dukkhaṃ"
+   ],
+   "en": "suffering, pain; unsatisfactoriness, stress",
+   "ja": "苦しみ、思いどおりにならないこと",
+   "renderings": [
+    {
+     "text": "pain",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "suffering",
+     "by": "most translators"
+    },
+    {
+     "text": "stress / unsatisfactoriness",
+     "by": "some 20th–21st-century translators"
+    }
+   ],
+   "history_en": "Rendered as 'pain' or 'suffering', dukkha led many 19th-century Western readers to see Buddhism as pessimistic. Later translators added 'unsatisfactoriness' or 'stress' to show that it covers every experience that is unstable and cannot fully satisfy, not only pain.",
+   "history_ja": "pain や suffering と訳されたため、19世紀の西洋では仏教を悲観的な教えとみる人が多くいました。のちの訳者は、痛みだけでなく、移ろいやすく満たしきれないあらゆる経験を指すことを示すため、unsatisfactoriness や stress という訳も使うようになりました。",
+   "verified": false,
+   "aliases": [
+    "suffering",
+    "く",
+    "苦"
+   ]
+  },
+  {
+   "id": "sukha",
+   "pali": "sukha",
+   "forms": [
+    "sukhaṃ",
+    "sukhāvahaṃ"
+   ],
+   "en": "happiness, ease, well-being",
+   "ja": "楽しみ、安らぎ、幸せ",
+   "renderings": [
+    {
+     "text": "happiness",
+     "by": "Müller 1881 and most translators"
+    },
+    {
+     "text": "ease / well-being",
+     "by": "some modern translators"
+    }
+   ],
+   "history_en": "The opposite of dukkha. It ranges from bodily pleasure to the deep peace of meditation, so 'happiness' is a broad but useful rendering.",
+   "history_ja": "dukkha の反対の語です。体の心地よさから瞑想の深い安らぎまでを含むので、「楽しみ」「安らぎ」と幅を持たせて訳します。",
+   "verified": false,
+   "aliases": [
+    "happiness",
+    "らく",
+    "幸せ",
+    "楽"
+   ]
+  },
+  {
+   "id": "vera",
+   "pali": "vera / avera",
+   "forms": [
+    "verena",
+    "verāni",
+    "veraṃ",
+    "averena"
+   ],
+   "en": "hatred, enmity, hostility, vengeance; avera: non-hatred, absence of enmity",
+   "ja": "恨み、敵意、仕返しの心／avera: 恨みのないこと",
+   "renderings": [
+    {
+     "text": "hatred / by love",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "enmity / by non-enmity",
+     "by": "several modern translators"
+    }
+   ],
+   "history_en": "Dhp 5 is one of the most quoted verses. Müller's 'hatred ceases by love' gave it a Christian-sounding positive form. The Pāli is negative: avera is the absence of enmity. Many readers today understand it as including friendliness (mettā), but keep the literal sense in view.",
+   "history_ja": "5偈は最もよく引用される偈の一つです。Müller の「恨みは愛によって静まる」という訳は、キリスト教的にも聞こえる肯定の形になりました。パーリ語は否定の形で、avera は「恨みのないこと」です。今日では慈しみ（mettā）を含むと理解する人も多くいますが、文字どおりの意味も押さえておきましょう。",
+   "verified": false,
+   "aliases": [
+    "enmity",
+    "hatred",
+    "うらみ",
+    "恨み"
+   ]
+  },
+  {
+   "id": "sanantana",
+   "pali": "sanantana",
+   "forms": [
+    "sanantano"
+   ],
+   "en": "eternal, ever-lasting; ancient",
+   "ja": "永遠の、昔からの",
+   "renderings": [
+    {
+     "text": "old",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "eternal",
+     "by": "many modern translators"
+    }
+   ],
+   "history_en": "Both senses, 'ancient' and 'eternal', are possible; the Buddhist commentary explains it as the timeless way followed by all awakened ones.",
+   "history_ja": "「昔からの」と「永遠の」の両方の意味があります。注釈書は、すべての覚った人がたどる、時を超えた道と説明しています。",
+   "verified": false
+  },
+  {
+   "id": "mara",
+   "pali": "Māra",
+   "forms": [
+    "mārabandhanā",
+    "māradheyyaṃ",
+    "mārassa",
+    "māraṃ",
+    "māro"
+   ],
+   "en": "Māra, the Evil One; personification of death and of what binds beings",
+   "ja": "マーラ（悪魔）。死と、生きものを縛るものの化身",
+   "renderings": [
+    {
+     "text": "Mara (the tempter)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "Māra",
+     "by": "most translators (left untranslated)"
+    }
+   ],
+   "history_en": "Western readers once compared Māra with Satan. Modern readers often take Māra as a personification of death and of the defilements in one's own mind, while traditional Buddhists also see Māra as a real being.",
+   "history_ja": "かつて西洋の読者はマーラを悪魔サタンになぞらえました。現代では、死や自分の心の煩悩の化身として読む人が多く、伝統的な仏教徒の間では実在する存在とも考えられています。",
+   "verified": false,
+   "aliases": [
+    "Mara",
+    "マーラ",
+    "悪魔",
+    "魔"
+   ]
+  },
+  {
+   "id": "subha",
+   "pali": "subha / asubha",
+   "forms": [
+    "subhānupassiṃ",
+    "asubhānupassiṃ"
+   ],
+   "en": "beautiful, attractive / unattractive (a meditation theme)",
+   "ja": "美しい・心ひかれる／不浄（瞑想の主題）",
+   "renderings": [
+    {
+     "text": "looking for pleasures / without looking for pleasures",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "foulness, loathsomeness",
+     "by": "older translations of asubha"
+    },
+    {
+     "text": "unattractiveness",
+     "by": "many modern translators"
+    }
+   ],
+   "history_en": "Asubha meditation looks at the body as not beautiful, to loosen sensual desire. Older renderings such as 'foulness' could suggest disgust; modern teachers stress a calm, balanced view rather than aversion.",
+   "history_ja": "不浄観は、体を美しくないものとして観察し、欲を弱める瞑想です。古い訳の foulness（汚らわしさ）は嫌悪を思わせることがありましたが、現代の指導者は、嫌うのではなく落ち着いた見方をすることを強調します。",
+   "verified": false
+  },
+  {
+   "id": "kasava",
+   "pali": "kasāva / kāsāva",
+   "forms": [
+    "anikkasāvo",
+    "kāsāvaṃ",
+    "vantakasāvo"
+   ],
+   "en": "kasāva: stain, impurity / kāsāva: ochre (robe)",
+   "ja": "kasāva: けがれ／kāsāva: 袈裟（黄褐色の衣）",
+   "renderings": [
+    {
+     "text": "yellow dress / sin",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "ochre robe / stains",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "A pun in the original: the robe dyed with astringent colour (kāsāva) and the inner stains (kasāva). 'Sin' (Müller) brings in the Christian idea of offence against God, which the Pāli does not have.",
+   "history_ja": "原文は掛けことばです。渋い色で染めた衣（kāsāva）と、心のけがれ（kasāva）。Müller の sin（罪）は神への背きというキリスト教の考えを持ち込みますが、パーリ語にはその意味はありません。",
+   "verified": false
+  },
+  {
+   "id": "sara",
+   "pali": "sāra / asāra",
+   "forms": [
+    "asāre",
+    "sāramatino",
+    "sāre",
+    "asāradassino",
+    "sāraṃ",
+    "sārato",
+    "asāraṃ",
+    "asārato"
+   ],
+   "en": "heartwood, core, essence / what is not essential",
+   "ja": "木の芯、真髄／真髄でないもの",
+   "renderings": [
+    {
+     "text": "truth / untruth",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "essence, the essential",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "The image is the heartwood of a tree, the strong core that remains when bark and sapwood are removed. Müller's 'truth' turns the image into an abstract idea.",
+   "history_ja": "木の皮や外側を取り除いたあとに残る、丈夫な芯のイメージです。Müller の truth（真理）は、このイメージを抽象的な考えに置き換えています。",
+   "verified": false
+  },
+  {
+   "id": "sankappa",
+   "pali": "saṅkappa",
+   "forms": [
+    "micchāsaṅkappagocarā",
+    "sammāsaṅkappagocarā",
+    "saṅkappo"
+   ],
+   "en": "intention, thought, resolve, aspiration",
+   "ja": "思い、意図、志",
+   "renderings": [
+    {
+     "text": "vain desires / true desires",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "wrong / right intention (or thought, resolve)",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Right saṅkappa is the second factor of the eightfold path. It has been rendered as 'right thought', 'right resolve', 'right intention' and 'right aspiration'; each stresses a different side of the same word.",
+   "history_ja": "正しい saṅkappa は八正道の2番目です。正思惟、right thought、right resolve、right intention、right aspiration と訳され、同じ語の違う面を強調しています。",
+   "verified": false
+  },
+  {
+   "id": "raga",
+   "pali": "rāga",
+   "forms": [
+    "rāgaṃ",
+    "rāgo",
+    "vītarāgā"
+   ],
+   "en": "lust, passion, greed",
+   "ja": "貪り、欲",
+   "renderings": [
+    {
+     "text": "passion",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "lust / greed / desire",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Literally 'colouring, dye': desire that colours the mind. One of the three roots of unwholesome action with dosa and moha.",
+   "history_ja": "もとの意味は「色づけ、染まること」で、心を染める欲を指します。dosa（怒り）、moha（迷い）とともに、悪い行いの三つの根の一つです。",
+   "verified": false,
+   "aliases": [
+    "lust",
+    "passion",
+    "とん",
+    "欲",
+    "貪"
+   ]
+  },
+  {
+   "id": "dosa",
+   "pali": "dosa",
+   "forms": [
+    "dosaṃ"
+   ],
+   "en": "hatred, aversion, anger",
+   "ja": "怒り、嫌悪",
+   "renderings": [
+    {
+     "text": "hatred",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "aversion / anger",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Covers every degree of pushing away, from mild dislike to rage.",
+   "history_ja": "軽い嫌悪から激しい怒りまで、拒む心のすべてを含みます。",
+   "verified": false,
+   "aliases": [
+    "anger",
+    "hatred",
+    "いかり",
+    "怒り",
+    "瞋"
+   ]
+  },
+  {
+   "id": "moha",
+   "pali": "moha",
+   "forms": [
+    "mohaṃ"
+   ],
+   "en": "delusion, confusion",
+   "ja": "迷い、無知",
+   "renderings": [
+    {
+     "text": "foolishness",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "delusion",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Not lack of intelligence but not seeing things as they are.",
+   "history_ja": "頭の良し悪しではなく、ものごとをありのままに見ないことです。",
+   "verified": false,
+   "aliases": [
+    "delusion",
+    "痴",
+    "迷い"
+   ]
+  },
+  {
+   "id": "bhavita",
+   "pali": "bhāvita / bhāvanā",
+   "forms": [
+    "abhāvitaṃ",
+    "subhāvitaṃ"
+   ],
+   "en": "developed, cultivated (bhāvanā: cultivation, meditation)",
+   "ja": "修められた、育てられた（bhāvanā: 修習、瞑想）",
+   "renderings": [
+    {
+     "text": "unreflecting / well-reflecting",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "undeveloped / well-developed",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Bhāvanā literally means 'bringing into being, cultivating'. In the 20th century it came to be rendered simply as 'meditation'; the older sense of steady cultivation is worth keeping.",
+   "history_ja": "bhāvanā のもとの意味は「生じさせること、育てること」です。20世紀には単に「瞑想」と訳されるようになりましたが、こつこつと育てるという元の意味も大切です。",
+   "verified": false
+  },
+  {
+   "id": "punna",
+   "pali": "puñña",
+   "forms": [
+    "katapuñño",
+    "puññapāpapahīnassa",
+    "puññaṃ"
+   ],
+   "en": "merit; good deeds, goodness",
+   "ja": "功徳、善い行い",
+   "renderings": [
+    {
+     "text": "the virtuous man / the good he has done",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "merit",
+     "by": "traditional English rendering"
+    },
+    {
+     "text": "good deeds, goodness",
+     "by": "some modern translators"
+    }
+   ],
+   "history_en": "'Merit' is the traditional rendering, but it can sound like points to be collected. The Pāli word is close to 'goodness that purifies and brings happiness'.",
+   "history_ja": "英語では伝統的に merit（功徳）と訳されますが、ためる点数のように聞こえることがあります。パーリ語の意味は「心を清め、幸せをもたらす善」に近いものです。",
+   "verified": false
+  },
+  {
+   "id": "papa",
+   "pali": "pāpa",
+   "forms": [
+    "pāpakaṃ",
+    "pāpakārī",
+    "pāpaṃ"
+   ],
+   "en": "evil, wrong, bad (deed)",
+   "ja": "悪、悪い行い",
+   "renderings": [
+    {
+     "text": "evil / evil-doer",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "sin",
+     "by": "some older translations"
+    },
+    {
+     "text": "wrong, bad deeds",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Older translations sometimes used 'sin', which implies an offence against a creator God. In Buddhist thought pāpa is an action that brings harm and suffering to oneself and others.",
+   "history_ja": "古い訳では sin（罪）とされることもありましたが、これは創造神への背きを意味します。仏教の pāpa は、自分と他人に害と苦しみをもたらす行いのことです。",
+   "verified": false,
+   "aliases": [
+    "evil",
+    "wrongdoing",
+    "あく",
+    "悪"
+   ]
+  },
+  {
+   "id": "kamma",
+   "pali": "kamma",
+   "forms": [
+    "kammakiliṭṭhaṃ",
+    "kammavisuddhiṃ",
+    "kammaṃ"
+   ],
+   "en": "action, deed (intentional action)",
+   "ja": "行い、業（意図をともなう行い）",
+   "renderings": [
+    {
+     "text": "work",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "deeds, actions",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "In everyday English 'karma' often means fate or luck. In the early texts kamma is intentional action of body, speech and mind; its results follow from what one does.",
+   "history_ja": "日常の英語や日本語で「カルマ」は運命や因果応報の意味で使われがちです。初期の経典の kamma は、体・言葉・心による意図をともなう行いで、その結果は自分の行いから生じます。",
+   "verified": false,
+   "aliases": [
+    "karma",
+    "ごう",
+    "カルマ",
+    "業",
+    "行い"
+   ]
+  },
+  {
+   "id": "gati",
+   "pali": "duggati / suggati",
+   "forms": [
+    "duggatiṃ",
+    "suggatiṃ"
+   ],
+   "en": "bad / good destination (after death)",
+   "ja": "悪い境遇／良い境遇（死後の行き先）",
+   "renderings": [
+    {
+     "text": "the evil path / the good path",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "bad / good destination, realm",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Refers to rebirth in lower or higher realms. Modern readers sometimes read it psychologically as states of mind; traditional Buddhism takes it as actual rebirth.",
+   "history_ja": "低い世界や高い世界への生まれ変わりを指します。現代では心の状態として読む人もいますが、伝統的な仏教では実際の生まれ変わりと考えます。",
+   "verified": false
+  },
+  {
+   "id": "samanna",
+   "pali": "sāmañña",
+   "forms": [
+    "sāmaññassa"
+   ],
+   "en": "the life of a samaṇa (renunciant); recluseship and its fruits",
+   "ja": "沙門であること（出家修行者の生き方とその実り）",
+   "renderings": [
+    {
+     "text": "the priesthood",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "recluseship, the ascetic life",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Müller's 'priesthood' reflects the vocabulary of his time. A samaṇa is a wandering renunciant, not a priest who performs rites for others.",
+   "history_ja": "Müller の priesthood（聖職）は当時の言葉づかいです。沙門（samaṇa）は家を出て修行する人で、人々のために儀式を行う祭司ではありません。",
+   "verified": false
+  },
+  {
+   "id": "sila",
+   "pali": "sīla",
+   "forms": [
+    "dussīlo",
+    "sampannasīlānaṃ",
+    "sīlagandho",
+    "sīlavantassa",
+    "sīlavataṃ",
+    "sīlavā",
+    "sīlesu"
+   ],
+   "en": "virtue, ethical conduct; precepts",
+   "ja": "戒、身を慎むこと",
+   "renderings": [
+    {
+     "text": "all virtues",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "virtue, ethics, precepts",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Both the training rules (precepts) and the good character they build.",
+   "history_ja": "守るべき決まり（戒）と、それによって育つ善い人柄の両方を指します。",
+   "verified": false,
+   "aliases": [
+    "precepts",
+    "virtue",
+    "かい",
+    "戒"
+   ]
+  },
+  {
+   "id": "saddha",
+   "pali": "saddhā",
+   "forms": [
+    "saddhaṃ"
+   ],
+   "en": "faith, confidence, trust",
+   "ja": "信、信頼",
+   "renderings": [
+    {
+     "text": "faithful",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "confidence, trust",
+     "by": "some modern translators"
+    }
+   ],
+   "history_en": "Often translated 'faith', but in the early texts it is trust based on understanding and experience, to be tested, not belief without question.",
+   "history_ja": "faith（信仰）と訳されることが多いのですが、初期の経典では、理解と経験に基づく信頼で、確かめていくべきものです。問わずに信じることではありません。",
+   "verified": false
+  },
+  {
+   "id": "viriya",
+   "pali": "vīriya",
+   "forms": [
+    "hīnavīriyaṃ",
+    "hīnavīriyo",
+    "vīriyaṃ",
+    "āraddhavīriyaṃ"
+   ],
+   "en": "energy, effort, persistence",
+   "ja": "努力、精進",
+   "renderings": [
+    {
+     "text": "weak / strong",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "energy, effort",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Related to vīra 'hero': courageous, steady effort.",
+   "history_ja": "vīra（勇者）と関係する語で、勇気あるたゆまぬ努力を指します。",
+   "verified": false
+  },
+  {
+   "id": "pamatta",
+   "pali": "pamatta / appamāda",
+   "forms": [
+    "appamattassa",
+    "appamatto",
+    "appamattā",
+    "appamādamhi",
+    "appamādarato",
+    "appamādavihārinaṃ",
+    "appamādaṃ",
+    "appamāde",
+    "appamādena",
+    "appamādo",
+    "pamattesu",
+    "pamatto",
+    "pamattā",
+    "pamādaṃ",
+    "pamāde",
+    "pamādo"
+   ],
+   "en": "heedless, negligent (appamāda: heedfulness)",
+   "ja": "怠けた、気をゆるめた（appamāda: 怠らないこと）",
+   "renderings": [
+    {
+     "text": "earnestness / thoughtlessness; also vanity (Dhp 26–27), reflection (Dhp 32)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "heedfulness / heedlessness",
+     "by": "many modern translators"
+    },
+    {
+     "text": "diligence, vigilance, conscientiousness",
+     "by": "other modern translators"
+    }
+   ],
+   "history_en": "Appamāda is the theme of chapter 2. Müller's 'earnestness' and modern 'heedfulness' or 'diligence' each catch part of the meaning.",
+   "history_ja": "appamāda（怠らないこと）は第2章の主題です。Müller の earnestness（まじめさ）や、現代の heedfulness、diligence は、それぞれ意味の一部をとらえています。",
+   "verified": false,
+   "aliases": [
+    "appamada",
+    "appamāda",
+    "heedfulness",
+    "ふほういつ",
+    "不放逸",
+    "怠らない"
+   ]
+  },
+  {
+   "id": "damasacca",
+   "pali": "dama, sacca",
+   "forms": [
+    "damasaccena",
+    "damatho",
+    "damena",
+    "dantaṃ"
+   ],
+   "en": "self-control and truthfulness",
+   "ja": "自制と真実",
+   "renderings": [
+    {
+     "text": "temperance and truth",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "self-control and truthfulness",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Dama is taming, as of a horse; sacca is truth and truthfulness in speech.",
+   "history_ja": "dama は馬を馴らすような自制、sacca は真実と、言葉の正直さです。",
+   "verified": false
+  },
+  {
+   "id": "amata",
+   "pali": "amata",
+   "forms": [
+    "amatapadaṃ",
+    "amataṃ"
+   ],
+   "en": "the deathless (a name of Nibbāna)",
+   "ja": "不死（涅槃の別名）",
+   "renderings": [
+    {
+     "text": "immortality (Nirvana)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "the deathless",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "'Immortality' can suggest living for ever as a soul. In Buddhist usage amata is the state where there is no more birth and therefore no more death.",
+   "history_ja": "immortality（不死・不滅）は、魂が永遠に生き続けることを思わせます。仏教の amata は、もう生まれることがなく、したがって死ぬこともない境地を指します。",
+   "verified": false,
+   "aliases": [
+    "deathless",
+    "immortality",
+    "ふし",
+    "不死"
+   ]
+  },
+  {
+   "id": "nibbana",
+   "pali": "nibbāna",
+   "forms": [
+    "nibbānagāminī",
+    "nibbānassa",
+    "nibbānaṃ"
+   ],
+   "en": "Nibbāna: the going out of greed, hatred and delusion; final peace",
+   "ja": "涅槃：貪り・怒り・迷いの火が消えること、究極の安らぎ",
+   "renderings": [
+    {
+     "text": "Nirvana (Sanskrit form)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "Nibbāna / extinguishment / quenching",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "In the 19th century European scholars argued whether Nirvana meant annihilation. Today it is generally explained from the image of a fire going out: the end of the fires of greed, hatred and delusion, experienced as peace and freedom, not as nothingness.",
+   "history_ja": "19世紀のヨーロッパでは、涅槃は「消滅・虚無」なのかが議論されました。今日では一般に、火が消えるイメージから、貪り・怒り・迷いの火が消えることと説明され、無ではなく安らぎと自由として理解されています。",
+   "verified": false,
+   "aliases": [
+    "nirvana",
+    "nirvāṇa",
+    "ねはん",
+    "ニルヴァーナ",
+    "ネハン",
+    "涅槃"
+   ]
+  },
+  {
+   "id": "ariya",
+   "pali": "ariya",
+   "forms": [
+    "ariyānaṃ"
+   ],
+   "en": "noble; a noble one (one who has reached a stage of awakening)",
+   "ja": "聖なる、聖者（覚りの段階に達した人）",
+   "renderings": [
+    {
+     "text": "the Ariyas (the elect)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "the noble ones",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "In Buddhist texts ariya means noble in conduct and insight, not birth. In the 19th and 20th centuries the related word 'Aryan' was misused for racial theories; this has nothing to do with the Buddhist meaning.",
+   "history_ja": "仏教の ariya は、生まれではなく、行いと智慧が気高いことを指します。19〜20世紀に、関連する語「アーリア」が人種の理論に悪用されましたが、仏教の意味とは関係がありません。",
+   "verified": false
+  },
+  {
+   "id": "jhana",
+   "pali": "jhāna / jhāyin",
+   "forms": [
+    "jhāyanto",
+    "jhāyino"
+   ],
+   "en": "meditation, absorption; one who meditates",
+   "ja": "禅定、瞑想；瞑想する人",
+   "renderings": [
+    {
+     "text": "meditative",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "meditating, absorbed in jhāna",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Jhāna is the source of the Chinese chan and the Japanese zen. In the early texts it is a series of deep, peaceful states of concentration.",
+   "history_ja": "jhāna は、中国語の「禅（chan）」、日本語の「禅」の語源です。初期の経典では、深く静かな集中の段階を指します。",
+   "verified": false,
+   "aliases": [
+    "chan",
+    "dhyana",
+    "zen",
+    "ぜんじょう",
+    "禅",
+    "禅定"
+   ]
+  },
+  {
+   "id": "yogakkhema",
+   "pali": "yogakkhema",
+   "forms": [
+    "yogakkhemaṃ"
+   ],
+   "en": "security from the bonds (a name of Nibbāna)",
+   "ja": "束縛からの安穏（涅槃の別名）",
+   "renderings": [
+    {
+     "text": "the highest happiness",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "security from bondage, rest from toil",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Literally 'safety (khema) from the yokes (yoga)'. The yokes are sensual desire, becoming, views and ignorance.",
+   "history_ja": "文字どおりには「軛（yoga）からの安全（khema）」。軛とは、欲、生存への執着、見解、無知の四つです。",
+   "verified": false
+  },
+  {
+   "id": "sati",
+   "pali": "sati",
+   "forms": [
+    "satīmanto",
+    "satīmato"
+   ],
+   "en": "mindfulness, awareness; remembering",
+   "ja": "気づき、念（忘れずに心にとどめること）",
+   "renderings": [
+    {
+     "text": "not forgetful",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "mindful",
+     "by": "most modern translators"
+    }
+   ],
+   "history_en": "The English word 'mindfulness' for sati spread through 20th-century translations and later through secular mindfulness programmes. In the texts sati also keeps the sense of 'remembering', keeping the teaching and the present moment in mind.",
+   "history_ja": "sati を mindfulness と訳すことは20世紀の翻訳で広まり、のちに宗教色のないマインドフルネスの普及で一般的になりました。経典の sati には、教えと今この瞬間を「忘れずに心にとどめる」という意味もあります。",
+   "verified": false,
+   "aliases": [
+    "mindfulness",
+    "マインドフルネス",
+    "念",
+    "気づき"
+   ]
+  },
+  {
+   "id": "bhikkhu",
+   "pali": "bhikkhu",
+   "forms": [
+    "bhikkhu",
+    "bhikkhusu"
+   ],
+   "en": "monk, fully ordained Buddhist renunciant",
+   "ja": "比丘（出家した男性の修行者）",
+   "renderings": [
+    {
+     "text": "Bhikshu (mendicant)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "monk, mendicant",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Literally 'one who lives on alms'. In some verses the commentary takes bhikkhu broadly as anyone who practises seriously.",
+   "history_ja": "文字どおりには「托鉢で生きる人」。注釈書は、偈によっては真剣に修行するすべての人を指すと解釈します。",
+   "verified": false,
+   "aliases": [
+    "bhikshu",
+    "monk",
+    "びく",
+    "僧",
+    "比丘"
+   ]
+  },
+  {
+   "id": "samyojana",
+   "pali": "saṃyojana",
+   "forms": [
+    "saṃyojanaṃ"
+   ],
+   "en": "fetter (what binds beings to rebirth)",
+   "ja": "結（けつ）、束縛",
+   "renderings": [
+    {
+     "text": "fetters",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "Traditionally ten fetters, from the view of a fixed self to ignorance; they are cut stage by stage on the path.",
+   "history_ja": "伝統的には、固定した自己があるという見方から無知まで十の束縛があり、修行の段階ごとに断たれていきます。",
+   "verified": false,
+   "aliases": [
+    "fetter",
+    "束縛",
+    "結"
+   ]
+  },
+  {
+   "id": "dipa",
+   "pali": "dīpa",
+   "forms": [
+    "dīpaṃ"
+   ],
+   "en": "island; (another word dīpa) lamp",
+   "ja": "島（同じ綴りで「灯火」の意味もある）",
+   "renderings": [
+    {
+     "text": "island",
+     "by": "Müller 1881 and most translators"
+    },
+    {
+     "text": "lamp",
+     "by": "some later traditions in similar sayings"
+    }
+   ],
+   "history_en": "Pāli dīpa can mean both 'island' and 'lamp'. In this verse the flood makes 'island' clear. In the famous saying 'be your own island' (DN 16), Chinese and Japanese traditions read 'lamp' (自灯明).",
+   "history_ja": "パーリ語の dīpa は「島」と「灯火」の両方の意味になります。この偈では洪水との関係から「島」がはっきりしています。有名な「自らを島とせよ」（長部16経）は、中国・日本の伝統では「自灯明（自らを灯火とせよ）」と読まれてきました。",
+   "verified": false
+  },
+  {
+   "id": "kama",
+   "pali": "kāma",
+   "forms": [
+    "kāmagavesino",
+    "kāmakāmā",
+    "kāmaratisanthavaṃ",
+    "kāme",
+    "kāmesu"
+   ],
+   "en": "sensual desire; sense pleasures",
+   "ja": "欲、感覚の楽しみ",
+   "renderings": [
+    {
+     "text": "love and lust",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "sensual pleasure, sensuality",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Kāma covers all pleasures of the five senses, not only sexual desire.",
+   "history_ja": "kāma は五感のすべての楽しみを含み、性的な欲だけを指すのではありません。",
+   "verified": false
+  },
+  {
+   "id": "panna",
+   "pali": "paññā",
+   "forms": [
+    "duppañño",
+    "paññavantassa",
+    "paññavā",
+    "paññā",
+    "paññāpāsādaṃ",
+    "paññāvudhena",
+    "paññāya"
+   ],
+   "en": "wisdom, insight",
+   "ja": "智慧",
+   "renderings": [
+    {
+     "text": "wisdom",
+     "by": "Müller 1881 and most translators"
+    }
+   ],
+   "history_en": "Not cleverness or learning but seeing things as they really are: impermanent, unsatisfactory and not-self.",
+   "history_ja": "賢さや知識ではなく、ものごとをありのままに（無常・苦・無我として）見ることです。",
+   "verified": false,
+   "aliases": [
+    "prajna",
+    "prajñā",
+    "wisdom",
+    "ちえ",
+    "智慧"
+   ]
+  },
+  {
+   "id": "pasada",
+   "pali": "pasāda",
+   "forms": [
+    "pariplavapasādassa",
+    "pasannena"
+   ],
+   "en": "clearness; serene confidence, faith",
+   "ja": "澄んでいること、澄んだ信",
+   "renderings": [
+    {
+     "text": "peace of mind",
+     "by": "Müller 1881 (Dhp 38)"
+    },
+    {
+     "text": "confidence, serene faith, clarity",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "From pasīdati 'to become clear', like muddy water settling. It joins calm and trust: the heart becomes clear and confident.",
+   "history_ja": "pasīdati（澄む）から来た語で、濁った水が澄んでいくイメージです。心が澄み、信頼が生まれる、落ち着きと信の両方を表します。",
+   "verified": false
+  },
+  {
+   "id": "vinnana",
+   "pali": "viññāṇa",
+   "forms": [
+    "apetaviññāṇo"
+   ],
+   "en": "consciousness",
+   "ja": "識、意識",
+   "renderings": [
+    {
+     "text": "understanding",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "consciousness",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "One of the five aggregates. In early translations it was sometimes rendered 'understanding' or 'knowledge'; modern usage is 'consciousness'.",
+   "history_ja": "五蘊の一つです。古い訳では understanding（理解）や knowledge と訳されることもありましたが、現代では consciousness（意識）が一般的です。",
+   "verified": false
+  },
+  {
+   "id": "kaya",
+   "pali": "kāya",
+   "forms": [
+    "kāyaṃ",
+    "kāyo"
+   ],
+   "en": "body",
+   "ja": "体、身",
+   "renderings": [
+    {
+     "text": "body",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "The early texts see the body as fragile and impermanent, a basis for practice rather than an object of either worship or contempt.",
+   "history_ja": "初期の経典は、体をもろく移ろうものと見ます。崇めるものでも蔑むものでもなく、修行の拠りどころです。",
+   "verified": false
+  },
+  {
+   "id": "panihita",
+   "pali": "paṇihita",
+   "forms": [
+    "micchāpaṇihitaṃ",
+    "sammāpaṇihitaṃ"
+   ],
+   "en": "directed, set (of the mind)",
+   "ja": "向けられた（心）",
+   "renderings": [
+    {
+     "text": "wrongly-directed / well-directed",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "The same root as paṇidhāna 'aspiration, vow'. What the mind is set on shapes one's life more than any outside help or harm.",
+   "history_ja": "paṇidhāna（誓願）と同じ語根です。心をどこに向けるかが、外からのどんな助けや害よりも人生を形づくる、という考えです。",
+   "verified": false
+  },
+  {
+   "id": "kusala",
+   "pali": "kusala",
+   "forms": [
+    "kusalaṃ",
+    "kusalo"
+   ],
+   "en": "skilful, wholesome, good; (of a person) skilled",
+   "ja": "善い、巧みな（善）",
+   "renderings": [
+    {
+     "text": "clever man / good things",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "wholesome, skilful, good",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Kusala first meant 'skilled, expert'. In the teaching it became the word for wholesome action. Since the 20th century many translators use 'skilful' to show that good action is a matter of wise skill that leads away from suffering, rather than obedience to a rule.",
+   "history_ja": "kusala はもともと「熟練した、巧みな」という意味です。教えの中で善い行いを指す語になりました。20世紀以降、多くの訳者が skilful（巧みな）と訳すのは、善い行いが規則への服従ではなく、苦しみから離れる賢い技だと示すためです。",
+   "verified": false,
+   "aliases": [
+    "skilful",
+    "wholesome",
+    "ぜん",
+    "善"
+   ]
+  },
+  {
+   "id": "sekha",
+   "pali": "sekha",
+   "forms": [
+    "sekho"
+   ],
+   "en": "a trainee: a noble disciple still in higher training",
+   "ja": "有学（まだ学ぶべきことのある聖者）",
+   "renderings": [
+    {
+     "text": "the disciple",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "trainee, learner, one in training",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Those who have entered the path but not yet reached full awakening; the arahant is called asekha, 'beyond training'.",
+   "history_ja": "道に入ったが、まだ完全な覚りに至っていない人です。阿羅漢は asekha（無学＝もう学ぶ必要のない人）と呼ばれます。",
+   "verified": false
+  },
+  {
+   "id": "dhammapada",
+   "pali": "dhammapada",
+   "forms": [
+    "dhammapadaṃ"
+   ],
+   "en": "words (verses) of the Dhamma; path of the Dhamma",
+   "ja": "法の句、法の道",
+   "renderings": [
+    {
+     "text": "path of virtue",
+     "by": "Müller 1881 (Dhp 44)"
+    },
+    {
+     "text": "verses / words of Dhamma; path of Dhamma",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Pada means 'foot, step, path' and also 'word, line of verse'. The title of the whole collection is therefore read both as 'Verses of the Dhamma' and 'Path of the Dhamma'.",
+   "history_ja": "pada は「足、歩み、道」と「語、詩の一行」の両方を意味します。そのためこの経典の題も、「法の句」とも「法の道」とも読まれます。",
+   "verified": false
+  },
+  {
+   "id": "yama",
+   "pali": "Yama",
+   "forms": [
+    "yamalokaṃ"
+   ],
+   "en": "Yama, ruler of the dead",
+   "ja": "ヤマ（閻魔）、死者の王",
+   "renderings": [
+    {
+     "text": "Yama (the lord of the departed)",
+     "by": "Müller 1881"
+    }
+   ],
+   "history_en": "An ancient Indian god of the dead who became Enma in Japan. The commentary reads 'the world of Yama' as the four lower realms.",
+   "history_ja": "古代インドの死者の神で、日本では閻魔になりました。注釈書は「ヤマの世界」を四つの悪い世界（地獄など）と解釈します。",
+   "verified": false,
+   "aliases": [
+    "enma",
+    "えんま",
+    "閻魔"
+   ]
+  },
+  {
+   "id": "muni",
+   "pali": "muni",
+   "forms": [
+    "munī"
+   ],
+   "en": "sage, silent one",
+   "ja": "牟尼、聖者（沈黙の人）",
+   "renderings": [
+    {
+     "text": "sage",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "Related to mona 'silence'. The Buddha is called Sakyamuni, 'the sage of the Sakyans'.",
+   "history_ja": "mona（沈黙）と関係する語です。ブッダは「釈迦牟尼（シャカ族の聖者）」と呼ばれます。",
+   "verified": false,
+   "aliases": [
+    "sage",
+    "むに",
+    "牟尼",
+    "釈迦牟尼"
+   ]
+  },
+  {
+   "id": "sappurisa",
+   "pali": "sappurisa / sant",
+   "forms": [
+    "santo",
+    "sappuriso",
+    "sappurisā",
+    "sataṃ"
+   ],
+   "en": "a good person, a true person",
+   "ja": "善い人、善士",
+   "renderings": [
+    {
+     "text": "good people, a good man",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "good / true / worthy person",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Purisa is literally 'man', but the term refers to anyone of good character.",
+   "history_ja": "purisa は文字どおりには「男」ですが、善い人柄のすべての人を指します。",
+   "verified": false
+  },
+  {
+   "id": "puthujjana",
+   "pali": "puthujjana",
+   "forms": [
+    "puthujjane"
+   ],
+   "en": "ordinary person (not yet on the noble path)",
+   "ja": "凡夫（まだ聖なる道に入っていない人）",
+   "renderings": [
+    {
+     "text": "the people that walk in darkness",
+     "by": "Müller 1881 (paraphrase)"
+    },
+    {
+     "text": "ordinary people, worldlings",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "A technical term, not an insult: everyone who has not yet entered the noble path is a puthujjana.",
+   "history_ja": "悪口ではなく専門用語です。まだ聖なる道に入っていない人はすべて凡夫です。",
+   "verified": false,
+   "aliases": [
+    "ordinary person",
+    "ぼんぷ",
+    "凡夫"
+   ]
+  },
+  {
+   "id": "paduma",
+   "pali": "paduma / uppala",
+   "forms": [
+    "padumaṃ",
+    "uppalaṃ"
+   ],
+   "en": "lotus (paduma: red/pink lotus; uppala: blue water lily)",
+   "ja": "蓮華（paduma: 紅蓮、uppala: 青蓮華）",
+   "renderings": [
+    {
+     "text": "lily (Dhp 58), lotus-flower (Dhp 55)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "lotus, water lily",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "The lotus, rooted in mud but flowering clean above the water, is the classic Buddhist image of a pure mind living in the world.",
+   "history_ja": "泥に根を張りながら水の上に清らかに咲く蓮は、世の中にあって清らかな心を表す、仏教の代表的なたとえです。",
+   "verified": false,
+   "aliases": [
+    "lotus",
+    "はす",
+    "れんげ",
+    "蓮",
+    "蓮華"
+   ]
+  },
+  {
+   "id": "bala",
+   "pali": "bāla",
+   "forms": [
+    "bālo",
+    "bālā",
+    "bāle",
+    "bālassa",
+    "bālaṃ",
+    "bālāna",
+    "bālyaṃ"
+   ],
+   "en": "fool; childish, foolish",
+   "ja": "愚か者、愚かな",
+   "renderings": [
+    {
+     "text": "fool, the foolish",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "Literally 'child, immature'. In the teaching a bāla is one who does not see the link between actions and results, not a person of low intelligence; a clever person can be a bāla.",
+   "history_ja": "もとの意味は「子ども、未熟な」です。教えの中では、行いと結果のつながりが見えていない人を指し、頭の良し悪しではありません。賢い人でも bāla になりえます。",
+   "verified": false,
+   "aliases": [
+    "fool",
+    "おろかもの",
+    "愚か者",
+    "愚者"
+   ]
+  },
+  {
+   "id": "pandita",
+   "pali": "paṇḍita",
+   "forms": [
+    "paṇḍitamānī",
+    "paṇḍitaṃ",
+    "paṇḍito",
+    "paṇḍitā"
+   ],
+   "en": "wise person",
+   "ja": "賢者",
+   "renderings": [
+    {
+     "text": "wise man, learned man",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "the wise",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Wisdom here means living well and seeing clearly, not book learning. (The English word 'pundit' comes from the related Sanskrit paṇḍita.)",
+   "history_ja": "ここでの賢さは、学識ではなく、よく生き、はっきりと見ることです。（英語の pundit は関連するサンスクリット paṇḍita から来ています）",
+   "verified": false,
+   "aliases": [
+    "the wise",
+    "けんじゃ",
+    "賢者"
+   ]
+  },
+  {
+   "id": "samsara",
+   "pali": "saṃsāra",
+   "forms": [
+    "saṃsāro"
+   ],
+   "en": "the round of rebirth, wandering on",
+   "ja": "輪廻、さまよい続けること",
+   "renderings": [
+    {
+     "text": "life",
+     "by": "Müller 1881 (Dhp 60)"
+    },
+    {
+     "text": "saṃsāra, the round of rebirths",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Literally 'wandering on'. In modern speech it is sometimes used for the stress of everyday life; in the texts it is the beginningless cycle of birth and death.",
+   "history_ja": "文字どおりには「さまよい続けること」。現代では日常の苦労を指して使われることもありますが、経典では始まりのない生と死の繰り返しです。",
+   "verified": false,
+   "aliases": [
+    "rebirth",
+    "りんね",
+    "輪廻"
+   ]
+  },
+  {
+   "id": "atta",
+   "pali": "attā / attan",
+   "forms": [
+    "attadantassa",
+    "attahetu",
+    "attano",
+    "attanā",
+    "attā",
+    "attānaṃ",
+    "bhāvitattānaṃ"
+   ],
+   "en": "self, oneself",
+   "ja": "自己、自分自身",
+   "renderings": [
+    {
+     "text": "himself, his own",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "oneself, self",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Often an ordinary reflexive ('oneself'). The teaching of anattā (not-self) says that nothing in body or mind is a permanent self. Translators debate how far verses that use attā in everyday sense touch this teaching; Dhp 62 is a famous example.",
+   "history_ja": "多くは「自分自身」という普通の意味です。無我（anattā）の教えは、体と心のどこにも永遠の自己はないと説きます。日常的な意味の attā を使う偈がこの教えにどこまで関わるかは、訳者の間でも議論があり、62偈がその有名な例です。",
+   "verified": false,
+   "aliases": [
+    "atman",
+    "self",
+    "ātman",
+    "自分",
+    "自己"
+   ]
+  },
+  {
+   "id": "vipaka",
+   "pali": "vipāka",
+   "forms": [
+    "vipākaṃ"
+   ],
+   "en": "result, ripening (of an action)",
+   "ja": "報い、異熟（行いが熟した結果）",
+   "renderings": [
+    {
+     "text": "reward",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "result, fruit",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Literally 'ripening'. 'Reward' or 'punishment' suggests a judge; in the teaching, results ripen from the action itself, like fruit from a seed.",
+   "history_ja": "文字どおりには「熟すこと」。reward（褒美）や punishment（罰）は裁く者を思わせますが、教えでは、種から実がなるように、行いそのものから結果が熟します。",
+   "verified": false
+  },
+  {
+   "id": "viveka",
+   "pali": "viveka",
+   "forms": [
+    "vivekaṃ"
+   ],
+   "en": "seclusion, solitude",
+   "ja": "遠離、ひとり静かにあること",
+   "renderings": [
+    {
+     "text": "separation from the world",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "seclusion, solitude",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Three kinds in the commentary: of body (a quiet place), of mind (calm) and from the basis of rebirth (Nibbāna).",
+   "history_ja": "注釈書では三つ：体の遠離（静かな場所）、心の遠離（落ち着き）、輪廻の拠りどころからの遠離（涅槃）。",
+   "verified": false
+  },
+  {
+   "id": "sakkara",
+   "pali": "sakkāra / lābha",
+   "forms": [
+    "sakkāraṃ",
+    "lābhūpanisā"
+   ],
+   "en": "honour, gifts; gain",
+   "ja": "名誉・もてなし、利得",
+   "renderings": [
+    {
+     "text": "honour / wealth",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "honour, gain and fame",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "The early texts often warn monks about 'gain, honour and fame' (lābha-sakkāra-siloka) as a danger to practice.",
+   "history_ja": "初期の経典は、出家者に「利得・名誉・名声」が修行の妨げになると、たびたび警告しています。",
+   "verified": false
+  },
+  {
+   "id": "mana",
+   "pali": "māna",
+   "forms": [
+    "māno",
+    "pahīnamānassa"
+   ],
+   "en": "conceit, pride (measuring oneself against others)",
+   "ja": "慢、うぬぼれ（他人と比べて自分を測ること）",
+   "renderings": [
+    {
+     "text": "pride",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "Includes thinking 'I am better', 'I am equal' and 'I am worse': any comparison rooted in a sense of self.",
+   "history_ja": "「自分のほうが上」「同じ」「下」と考えることをすべて含みます。自我の感覚に根ざした比較のことです。",
+   "verified": false
+  },
+  {
+   "id": "savaka",
+   "pali": "sāvaka",
+   "forms": [
+    "sāvako",
+    "sammāsambuddhasāvako"
+   ],
+   "en": "disciple (literally 'hearer')",
+   "ja": "声聞、弟子（文字どおりには「聞く人」）",
+   "renderings": [
+    {
+     "text": "disciple",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "In early Buddhism a respected title for the Buddha's disciples. In later Mahāyāna texts 'śrāvaka' was sometimes used critically for those seeking only their own liberation.",
+   "history_ja": "初期仏教では、ブッダの弟子への尊い呼び名です。のちの大乗の経典では「声聞」が、自分の解脱だけを求める人を批判する意味で使われることもありました。",
+   "verified": false,
+   "aliases": [
+    "disciple",
+    "しょうもん",
+    "声聞",
+    "弟子"
+   ]
+  },
+  {
+   "id": "kalyanamitta",
+   "pali": "kalyāṇamitta",
+   "forms": [
+    "kalyāṇe"
+   ],
+   "en": "good friend, spiritual friend",
+   "ja": "善友（善い友）",
+   "renderings": [
+    {
+     "text": "virtuous people (as friends)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "good friends, admirable friends",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Kalyāṇa means 'beautiful, good'. The good friend who guides and corrects is central in early Buddhism (SN 45.2); in later traditions the term also came to mean a teacher.",
+   "history_ja": "kalyāṇa は「美しい、善い」。導き、正してくれる善い友は初期仏教で非常に重視されます（相応部45.2）。のちの伝統では「善知識」として師を指す語にもなりました。",
+   "verified": false,
+   "aliases": [
+    "good friend",
+    "ぜんゆう",
+    "善友",
+    "善知識"
+   ]
+  },
+  {
+   "id": "para",
+   "pali": "pāra / tīra",
+   "forms": [
+    "pāraṃ",
+    "pāragāmino",
+    "tīraṃ"
+   ],
+   "en": "the far shore (Nibbāna); the near shore",
+   "ja": "彼岸（向こう岸＝涅槃）、此岸（こちらの岸）",
+   "renderings": [
+    {
+     "text": "the other shore",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "The image of crossing a river to the far shore runs through early Buddhism (the raft simile, MN 22). In Japan it gave the word higan and the higan festivals.",
+   "history_ja": "川を渡って向こう岸へ行くたとえは初期仏教によく出てきます（筏のたとえ、中部22経）。日本の「彼岸」やお彼岸の行事もここから来ています。",
+   "verified": false,
+   "aliases": [
+    "far shore",
+    "other shore",
+    "ひがん",
+    "彼岸"
+   ]
+  },
+  {
+   "id": "asava",
+   "pali": "āsava",
+   "forms": [
+    "anāsavassa",
+    "khīṇāsavā",
+    "āsavā"
+   ],
+   "en": "taint, outflow (sensual desire, becoming, ignorance)",
+   "ja": "漏（ろ）、煩悩の流れ出るもの",
+   "renderings": [
+    {
+     "text": "appetites",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "taints, effluents, defilements",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Literally 'what flows (out or in)', like pus from a wound or liquor fermenting. 'Khīṇāsava, one whose taints are destroyed' is a standard name for the arahant.",
+   "history_ja": "文字どおりには「流れ出る（流れ込む）もの」。傷口の膿や、醸される酒のイメージです。「漏尽者（khīṇāsava）」は阿羅漢の定まった呼び名です。",
+   "verified": false,
+   "aliases": [
+    "taints",
+    "ろ",
+    "漏"
+   ]
+  },
+  {
+   "id": "bojjhanga",
+   "pali": "bojjhaṅga / sambodhiyaṅga",
+   "forms": [
+    "sambodhiyaṅgesu"
+   ],
+   "en": "factors of awakening (seven)",
+   "ja": "七覚支（覚りの七つの要素）",
+   "renderings": [
+    {
+     "text": "elements of knowledge",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "factors of awakening / enlightenment",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Mindfulness, investigation, energy, joy, tranquillity, concentration, equanimity. In Theravāda countries the Bojjhaṅga Sutta is recited for the sick.",
+   "history_ja": "念・択法・精進・喜・軽安・定・捨の七つです。上座部の国々では、病人のために『覚支経』が唱えられます。",
+   "verified": false
+  },
+  {
+   "id": "parinibbuta",
+   "pali": "parinibbuta",
+   "forms": [
+    "parinibbutā"
+   ],
+   "en": "fully quenched, completely at peace",
+   "ja": "完全に涅槃に入った、完全に安らいだ",
+   "renderings": [
+    {
+     "text": "free (in this world)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "fully quenched, attained final Nibbāna",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Often understood only as the death of an arahant ('final Nibbāna'), but in early verses like Dhp 89 it also describes the living arahant whose fires have gone out.",
+   "history_ja": "阿羅漢の死（般涅槃）だけを指すと理解されがちですが、89偈のような初期の偈では、火の消えた、生きている阿羅漢のことも指します。",
+   "verified": false
+  },
+  {
+   "id": "kilesa",
+   "pali": "kilesa",
+   "forms": [
+    "cittaklesehi"
+   ],
+   "en": "defilement, stain of the mind",
+   "ja": "煩悩、心のけがれ",
+   "renderings": [
+    {
+     "text": "troubles of the mind",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "defilements",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "The basic defilements are greed, hatred and delusion; later texts list ten. The Japanese bonnō (煩悩) translates the Sanskrit kleśa.",
+   "history_ja": "基本は貪り・怒り・迷いで、のちの文献では十に数えられます。日本語の「煩悩」はサンスクリット kleśa の訳語です。",
+   "verified": false,
+   "aliases": [
+    "defilement",
+    "klesha",
+    "kleśa",
+    "ぼんのう",
+    "煩悩"
+   ]
+  },
+  {
+   "id": "akincana",
+   "pali": "akiñcana",
+   "forms": [
+    "akiñcano"
+   ],
+   "en": "having nothing, free of attachments",
+   "ja": "無一物、何ものにも執着しない",
+   "renderings": [
+    {
+     "text": "calling nothing his own",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "owning nothing, unattached",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Kiñcana means 'something' and by extension 'an attachment'. Akiñcana is having nothing the mind clings to, not simply poverty.",
+   "history_ja": "kiñcana は「何か」、そこから「執着の対象」の意味になります。akiñcana は、単に貧しいことではなく、心がしがみつくものを何も持たないことです。",
+   "verified": false
+  },
+  {
+   "id": "arahant",
+   "pali": "arahant",
+   "forms": [
+    "arahanto"
+   ],
+   "en": "arahant: a fully awakened person",
+   "ja": "阿羅漢（完全に覚った人）",
+   "renderings": [
+    {
+     "text": "venerable persons (Arhanta)",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "arahant, perfected one, worthy one",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Literally 'worthy (of offerings)'. In early Buddhism the arahant is the goal of practice and the Buddha himself is called an arahant. Later Mahāyāna texts sometimes ranked the arahant below the bodhisattva; this view is not found in the Dhammapada.",
+   "history_ja": "文字どおりには「（供養に）値する人」。初期仏教では阿羅漢が修行の目標で、ブッダ自身も阿羅漢と呼ばれます。のちの大乗の経典では阿羅漢を菩薩より下に置くこともありましたが、その見方はダンマパダにはありません。",
+   "verified": false,
+   "aliases": [
+    "arahat",
+    "arhat",
+    "あらかん",
+    "アルハット",
+    "阿羅漢"
+   ]
+  },
+  {
+   "id": "tadin",
+   "pali": "tādin",
+   "forms": [
+    "tādino",
+    "tādi"
+   ],
+   "en": "'such', steady: one who stays the same in all conditions",
+   "ja": "如（にょ）なる人、揺るがない人",
+   "renderings": [
+    {
+     "text": "such a one",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "the stable one, such a one, poised",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "From tādisa 'such, like that'. The arahant remains 'such' — unchanged — in gain and loss, praise and blame. Related to the idea of tathatā ('suchness') in later Buddhism.",
+   "history_ja": "tādisa（そのような）から来た語です。阿羅漢は、得ても失っても、ほめられても非難されても「そのまま」変わりません。のちの仏教の「真如（tathatā）」の考えとも関わります。",
+   "verified": false,
+   "aliases": [
+    "such one",
+    "にょ",
+    "如"
+   ]
+  },
+  {
+   "id": "suññata",
+   "pali": "suññata / animitta",
+   "forms": [
+    "suññato",
+    "animitto"
+   ],
+   "en": "emptiness; signlessness (doors of liberation)",
+   "ja": "空（くう）、無相（解脱の門）",
+   "renderings": [
+    {
+     "text": "void and unconditioned",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "emptiness, signless",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "In the early texts emptiness means empty of a self and of what belongs to a self. In Mahāyāna, especially Nāgārjuna, śūnyatā became a central philosophical idea.",
+   "history_ja": "初期の経典の「空」は、自己や自己に属するものがない、という意味です。大乗、とくに龍樹（ナーガールジュナ）では、空が中心的な哲学の考えになりました。",
+   "verified": false,
+   "aliases": [
+    "emptiness",
+    "sunyata",
+    "śūnyatā",
+    "くう",
+    "空"
+   ]
+  },
+  {
+   "id": "vimokkha",
+   "pali": "vimokkha / vimutta",
+   "forms": [
+    "vimokkho",
+    "vippamuttassa",
+    "sammadaññāvimuttassa"
+   ],
+   "en": "liberation, release",
+   "ja": "解脱",
+   "renderings": [
+    {
+     "text": "freedom",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "liberation, release",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Release from the round of rebirth and from the defilements; close in meaning to Nibbāna.",
+   "history_ja": "輪廻と煩悩から解き放たれることで、涅槃と近い意味です。",
+   "verified": false,
+   "aliases": [
+    "liberation",
+    "げだつ",
+    "解脱"
+   ]
+  },
+  {
+   "id": "indriya",
+   "pali": "indriya",
+   "forms": [
+    "indriyāni"
+   ],
+   "en": "faculty, sense faculty",
+   "ja": "根（こん）、感官",
+   "renderings": [
+    {
+     "text": "senses",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "The six senses (eye, ear, nose, tongue, body, mind) and also the five spiritual faculties (faith, energy, mindfulness, concentration, wisdom). The word comes from Indra: 'what rules, what has power'.",
+   "history_ja": "六つの感官（眼・耳・鼻・舌・身・意）と、五つの修行の力（信・精進・念・定・慧）の両方を指します。語源は神インドラで、「支配するもの、力あるもの」の意味です。",
+   "verified": false
+  },
+  {
+   "id": "yanna",
+   "pali": "yañña / huta",
+   "forms": [
+    "yajetha",
+    "hutaṃ",
+    "yiṭṭhaṃ"
+   ],
+   "en": "sacrifice, offering (Vedic ritual)",
+   "ja": "供犠（ヴェーダの祭式）",
+   "renderings": [
+    {
+     "text": "sacrifice, offering, oblation",
+     "by": "Müller 1881 and modern translators"
+    }
+   ],
+   "history_en": "The early Buddhist texts reinterpret the brahmins' fire sacrifice: the true offering is generosity, virtue and respect for those who live well. Animal sacrifice is rejected (DN 5).",
+   "history_ja": "初期仏教の経典は、バラモンの火の祭式を読み替えます。本当の供え物は、布施・戒、そしてよく生きる人への敬意です。動物の供犠は退けられます（長部5経）。",
+   "verified": false
+  },
+  {
+   "id": "udayabbaya",
+   "pali": "udayabbaya",
+   "forms": [
+    "udayabbayaṃ"
+   ],
+   "en": "rise and fall, arising and passing away",
+   "ja": "生滅（生じては滅すること）",
+   "renderings": [
+    {
+     "text": "beginning and end",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "arising and passing away, rise and fall",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "Seeing the rise and fall of body and mind moment by moment is a key stage of insight meditation (udayabbaya-ñāṇa) in the Theravāda tradition.",
+   "history_ja": "体と心が瞬間ごとに生じては滅することを見るのは、上座部の伝統で、洞察の瞑想（ヴィパッサナー）の大切な段階（生滅智）とされています。",
+   "verified": false
+  },
+  {
+   "id": "attha",
+   "pali": "attha",
+   "forms": [
+    "atthapadaṃ",
+    "anatthapadasaṃhitā",
+    "anatthāya"
+   ],
+   "en": "meaning; benefit, welfare",
+   "ja": "意味、利益（ためになること）",
+   "renderings": [
+    {
+     "text": "sense",
+     "by": "Müller 1881"
+    },
+    {
+     "text": "meaning, benefit, good",
+     "by": "modern translators"
+    }
+   ],
+   "history_en": "One word for both 'meaning' and 'benefit': a meaningful word is one that does good.",
+   "history_ja": "「意味」と「利益」の両方を表す一つの語です。意味のある言葉とは、ためになる言葉のことです。",
+   "verified": false
+  },
+  {
+   "id": "tagara",
+   "pali": "tagara",
+   "forms": [
+    "tagaramallikā",
+    "tagaraṃ",
+    "tagaracandanī"
+   ],
+   "en": "tagara: a fragrant plant used for perfume (identified as Indian valerian, Valeriana wallichii, or as crape jasmine / Indian rose-bay, Tabernaemontana coronaria)",
+   "ja": "タガラ（多伽羅）：香料にする植物。インドカノコソウ（Valeriana wallichii）とする説と、サンユウカ（Tabernaemontana coronaria）とする説がある",
+   "renderings": [
+    {
+     "text": "Tagara",
+     "by": "Müller 1881 (left untranslated)"
+    },
+    {
+     "text": "tagara, crape jasmine, Indian valerian",
+     "by": "modern translators and dictionaries"
+    },
+    {
+     "text": "多伽羅（香）",
+     "by": "漢訳の音写（日本の辞典では「伽羅」の項に関連の記述）"
+    }
+   ],
+   "history_en": "The identification is uncertain. Indian medical texts and modern Ayurveda mostly take tagara as Indian valerian, whose root gives a strong scent; older British-era lists and some Pāli study materials give Tabernaemontana coronaria, a white-flowered shrub common in India. Japanese has no fixed everyday name, so the transliteration タガラ香 (tagara-kō) is used.",
+   "history_ja": "何の植物かははっきりしません。インドの医学書や現代のアーユルヴェーダでは、根に強い香りのあるインドカノコソウとする見方が多く、英領時代の植物目録や一部のパーリ語学習資料は、インドに多い白い花の低木サンユウカとしています。日本語には定まった呼び名がないため、音写の「タガラ香（たがらこう）」を使います。日本の辞典では、香木「伽羅」の項に多伽羅（タガラ）の音写として触れられています。",
+   "verified": false,
+   "aliases": [
+    "タガラ",
+    "たがら",
+    "多伽羅",
+    "Tagara",
+    "tagara"
+   ]
+  }
+ ]
+}

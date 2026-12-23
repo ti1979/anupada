@@ -1,0 +1,85 @@
+{
+ "source": "TTS vi-VN-Neural2-A",
+ "segments": [
+  {
+   "no": 1,
+   "file": "seg01.wav"
+  },
+  {
+   "no": 2,
+   "file": "seg02.wav"
+  },
+  {
+   "no": 3,
+   "file": "seg03.wav"
+  },
+  {
+   "no": 4,
+   "file": "seg04.wav"
+  },
+  {
+   "no": 5,
+   "file": "seg05.wav"
+  },
+  {
+   "no": 6,
+   "file": "seg06.wav"
+  },
+  {
+   "no": 7,
+   "file": "seg07.wav"
+  },
+  {
+   "no": 8,
+   "file": "seg08.wav"
+  },
+  {
+   "no": 9,
+   "file": "seg09.wav"
+  },
+  {
+   "no": 10,
+   "file": "seg10.wav"
+  },
+  {
+   "no": 11,
+   "file": "seg11.wav"
+  },
+  {
+   "no": 12,
+   "file": "seg12.wav"
+  },
+  {
+   "no": 13,
+   "file": "seg13.wav"
+  },
+  {
+   "no": 14,
+   "file": "seg14.wav"
+  },
+  {
+   "no": 15,
+   "file": "seg15.wav"
+  },
+  {
+   "no": 16,
+   "file": "seg16.wav"
+  },
+  {
+   "no": 17,
+   "file": "seg17.wav"
+  },
+  {
+   "no": 18,
+   "file": "seg18.wav"
+  },
+  {
+   "no": 19,
+   "file": "seg19.wav"
+  },
+  {
+   "no": 20,
+   "file": "seg20.wav"
+  }
+ ]
+}

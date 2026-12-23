@@ -1,0 +1,2 @@
+- 2026-12-13 s0502m.mul.xml: VRI d1ff38d (2026-11-30) 36 books: DevaNormalize (ZWJ in conjuncts), #3230 (#3232)
+- 2026-12-13 s0502a.att.xml: VRI d1ff38d (2026-11-30) 36 books: DevaNormalize (ZWJ in conjuncts), #3230 (#3232)

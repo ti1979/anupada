@@ -1,0 +1,25 @@
+{
+ "take": "dhammapada/asr/rec_test/accent/lo_set02",
+ "model": "facebook/wav2vec2-xlsr-53-espeak-cv-ft",
+ "norm": "none",
+ "bonus": 2.0,
+ "n": 20,
+ "candidates": 980,
+ "levels": {
+  "0": {
+   "top1_all": 0.9,
+   "top5_all": 1.0,
+   "top1_within_set": 1.0
+  },
+  "1": {
+   "top1_all": 1.0,
+   "top5_all": 1.0,
+   "top1_within_set": 1.0
+  },
+  "2": {
+   "top1_all": 1.0,
+   "top5_all": 1.0,
+   "top1_within_set": 1.0
+  }
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/ti1979/anupada/schema/sutta.schema.json",
+ "title": "Prose sutta file (sections)",
+ "description": "One prose discourse divided into sections (e.g. the Dhammacakkappavattana Sutta). Built by <text>/scripts/build_sutta.py. See docs/data-format.md.",
+ "type": "object",
+ "required": [
+  "meta",
+  "id",
+  "ref",
+  "title_pi",
+  "section_count",
+  "sections",
+  "verified"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object",
+   "required": [
+    "schema_version",
+    "text",
+    "source",
+    "license"
+   ],
+   "properties": {
+    "schema_version": {
+     "type": "string"
+    },
+    "text": {
+     "type": "string"
+    },
+    "source": {
+     "type": "string"
+    },
+    "source_file": {
+     "type": "string"
+    },
+    "source_commit": {
+     "type": "string"
+    },
+    "license": {
+     "type": "string"
+    },
+    "built": {
+     "type": "string"
+    },
+    "case_note": {
+     "type": "string"
+    }
+   }
+  },
+  "id": {
+   "type": "string"
+  },
+  "ref": {
+   "type": "string"
+  },
+  "vri_para": {
+   "type": "integer"
+  },
+  "title_pi": {
+   "type": "string"
+  },
+  "title_en": {
+   "type": "string"
+  },
+  "title_ja": {
+   "type": "string"
+  },
+  "section_count": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "sections": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "#/$defs/section"
+   }
+  },
+  "verified": {
+   "type": "boolean"
+  }
+ },
+ "$defs": {
+  "status": {
+   "enum": [
+    "todo",
+    "draft",
+    "checked",
+    "reviewed",
+    "verified"
+   ]
+  },
+  "section": {
+   "type": "object",
+   "required": [
+    "id",
+    "num",
+    "source_pi",
+    "reading",
+    "pali",
+    "variants",
+    "tr",
+    "tr_status",
+    "verified"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z]+[0-9.]+$"
+    },
+    "num": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "title_en": {
+     "type": "string"
+    },
+    "title_ja": {
+     "type": "string"
+    },
+    "source_pi": {
+     "type": "string",
+     "minLength": 1,
+     "not": {
+      "pattern": "<"
+     }
+    },
+    "reading": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "required": [
+       "t"
+      ],
+      "properties": {
+       "t": {
+        "type": "string",
+        "minLength": 1
+       },
+       "added": {
+        "const": true
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "pali": {
+     "type": "string",
+     "minLength": 1,
+     "not": {
+      "pattern": "…pe…"
+     }
+    },
+    "pali_folded": {
+     "type": "string"
+    },
+    "variants": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "after_word",
+       "reading",
+       "editions",
+       "thai",
+       "raw"
+      ],
+      "properties": {
+       "after_word": {
+        "type": "string"
+       },
+       "reading": {
+        "type": "string"
+       },
+       "editions": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "editions_en": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "thai": {
+        "type": "boolean"
+       },
+       "raw": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "gloss": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "pi"
+      ]
+     }
+    },
+    "en_literal": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "tr": {
+     "type": "object",
+     "additionalProperties": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "tr_status": {
+     "type": "object",
+     "additionalProperties": {
+      "$ref": "#/$defs/status"
+     }
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "lang",
+       "type",
+       "text"
+      ]
+     }
+    },
+    "qa": {
+     "type": "array"
+    },
+    "corrections": {
+     "type": "array"
+    },
+    "audio": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    },
+    "verified": {
+     "type": "boolean"
+    }
+   },
+   "patternProperties": {
+    "^title_[a-z]{2}$": {
+     "type": "string"
+    }
+   }
+  }
+ }
+}

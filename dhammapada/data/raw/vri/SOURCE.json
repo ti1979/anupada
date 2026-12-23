@@ -1,0 +1,21 @@
+{
+ "s0502m.mul.xml": {
+  "repo": "https://github.com/VipassanaTech/tipitaka-xml",
+  "path": "deva master/s0502m.mul.xml",
+  "commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
+  "commit_date": "2026-11-30T12:27:56Z",
+  "commit_message": "36 books: DevaNormalize (ZWJ in conjuncts), #3230 (#3232)",
+  "sha256": "e9b4ef5b3b1a44d6fbfb6a764a01a2d23692c24f5c400d36cfe2605cd3ce90ab",
+  "downloaded": "2026-12-13"
+ },
+ "s0502a.att.xml": {
+  "repo": "https://github.com/VipassanaTech/tipitaka-xml",
+  "path": "deva master/s0502a.att.xml",
+  "commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
+  "commit_date": "2026-11-30T12:27:56Z",
+  "commit_message": "36 books: DevaNormalize (ZWJ in conjuncts), #3230 (#3232)",
+  "sha256": "390c0ffcacbb6615b84f6071c8f3054572f898f5b1a32849f0875fae4f40741a",
+  "downloaded": "2026-12-13"
+ },
+ "_terms": "VRI: these files are made freely available for non-commercial use; attribute the Vipassana Research Institute; keep in sync with the repository. Do not edit these files."
+}

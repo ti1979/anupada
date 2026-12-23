@@ -1,0 +1,26 @@
+{
+ "_note": "Division of the Dhammacakkappavattana Sutta into sections. \"start\" is the wording in VRI's text with which a section begins. The division was made for this project (AI draft).",
+ "sections": [
+  {"id": "dc1",  "start": "ekaṃ samayaṃ bhagavā bārāṇasiyaṃ", "en": "At the Deer Park near Bārāṇasī", "ja": "バーラーナシーの鹿の園で"},
+  {"id": "dc2",  "start": "dveme, bhikkhave, antā", "en": "Two extremes", "ja": "二つの極端"},
+  {"id": "dc3",  "start": "ete kho, bhikkhave, ubho ante", "en": "The middle way", "ja": "中道"},
+  {"id": "dc4",  "start": "katamā ca sā, bhikkhave, majjhimā paṭipadā", "en": "The noble eightfold path", "ja": "八つの正しい道"},
+  {"id": "dc5",  "start": "idaṃ kho pana, bhikkhave, dukkhaṃ ariyasaccaṃ", "en": "The noble truth of suffering", "ja": "苦という聖なる真理"},
+  {"id": "dc6",  "start": "idaṃ kho pana, bhikkhave, dukkhasamudayaṃ ariyasaccaṃ", "en": "The noble truth of the origin of suffering", "ja": "苦の起こりという聖なる真理"},
+  {"id": "dc7",  "start": "idaṃ kho pana, bhikkhave, dukkhanirodhaṃ ariyasaccaṃ", "en": "The noble truth of the end of suffering", "ja": "苦の終わりという聖なる真理"},
+  {"id": "dc8",  "start": "idaṃ kho pana, bhikkhave, dukkhanirodhagāminī paṭipadā", "en": "The noble truth of the way to the end of suffering", "ja": "苦の終わりへ至る道という聖なる真理"},
+  {"id": "dc9",  "start": "idaṃ dukkhaṃ ariyasacca’nti me", "en": "Insight into the first truth", "ja": "第一の真理についての智"},
+  {"id": "dc10", "start": "idaṃ dukkhasamudayaṃ ariyasacca’nti me", "en": "Insight into the second truth", "ja": "第二の真理についての智"},
+  {"id": "dc11", "start": "idaṃ dukkhanirodhaṃ ariyasacca’nti me", "en": "Insight into the third truth", "ja": "第三の真理についての智"},
+  {"id": "dc12", "start": "idaṃ dukkhanirodhagāminī paṭipadā ariyasacca’nti me", "en": "Insight into the fourth truth", "ja": "第四の真理についての智"},
+  {"id": "dc13", "start": "yāvakīvañca me, bhikkhave", "en": "Before this knowledge was pure", "ja": "その智が清らかになるまでは"},
+  {"id": "dc14", "start": "yato ca kho me, bhikkhave", "en": "When this knowledge was pure", "ja": "その智が清らかになったとき"},
+  {"id": "dc15", "start": "idamavoca bhagavā", "en": "The five monks rejoice", "ja": "五人の比丘の喜び"},
+  {"id": "dc16", "start": "imasmiñca pana veyyākaraṇasmiṃ", "en": "Koṇḍañña sees the Dhamma", "ja": "コンダンニャに法の眼が生じる"},
+  {"id": "dc17", "start": "pavattite ca pana bhagavatā dhammacakke", "en": "The earth deities proclaim", "ja": "地の神々の宣言"},
+  {"id": "dc18", "start": "bhummānaṃ devānaṃ saddaṃ sutvā", "en": "The Four Great Kings proclaim", "ja": "四天王の神々の宣言"},
+  {"id": "dc19", "start": "cātumahārājikānaṃ devānaṃ saddaṃ sutvā", "en": "The proclamation rises to the Brahmā world", "ja": "宣言は梵天の世界まで"},
+  {"id": "dc20", "start": "itiha tena khaṇena", "en": "The ten-thousandfold world system trembles", "ja": "一万の世界が震える"},
+  {"id": "dc21", "start": "atha kho bhagavā imaṃ udānaṃ udānesi", "en": "“Koṇḍañña has understood”", "ja": "「コンダンニャは悟った」"}
+ ]
+}

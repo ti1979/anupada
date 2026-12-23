@@ -1,0 +1,520 @@
+[
+ {
+  "id": "ng2.vananteramito",
+  "kind": "ng2",
+  "pali": "vanante ramito",
+  "refs": [
+   "dhp305"
+  ],
+  "ipa": [
+   "ʋ",
+   "a",
+   "n",
+   "a",
+   "n",
+   "t",
+   "eː",
+   "r",
+   "a",
+   "m",
+   "i",
+   "t",
+   "oː"
+  ],
+  "no": 1,
+  "kana": "ヴァナンテ　ラミト",
+  "romaji": "vanante ramito"
+ },
+ {
+  "id": "ng3.tasmatasinamvinodaye",
+  "kind": "ng3",
+  "pali": "tasmā tasiṇaṃ vinodaye",
+  "refs": [
+   "dhp343"
+  ],
+  "ipa": [
+   "t",
+   "a",
+   "s",
+   "m",
+   "aː",
+   "t",
+   "a",
+   "s",
+   "i",
+   "ɳ",
+   "a",
+   "ŋ",
+   "ʋ",
+   "i",
+   "n",
+   "oː",
+   "d",
+   "a",
+   "j",
+   "eː"
+  ],
+  "no": 2,
+  "kana": "タスマー　タシナン　ヴィノダイェ",
+  "romaji": "tasmaa tasinan vinodaye"
+ },
+ {
+  "id": "ng1.adanapatinissagge",
+  "kind": "ng1",
+  "pali": "ādānapaṭinissagge",
+  "refs": [
+   "dhp89"
+  ],
+  "ipa": [
+   "aː",
+   "d",
+   "aː",
+   "n",
+   "a",
+   "p",
+   "a",
+   "ʈ",
+   "i",
+   "n",
+   "i",
+   "s",
+   "a",
+   "ɡ",
+   "eː"
+  ],
+  "no": 3,
+  "kana": "アーダーナパティニッサッゲ",
+  "romaji": "aadaanapatinissagge"
+ },
+ {
+  "id": "ng1.jhanam",
+  "kind": "ng1",
+  "pali": "jhānaṃ",
+  "refs": [
+   "dhp372"
+  ],
+  "ipa": [
+   "dʒʱ",
+   "aː",
+   "n",
+   "a",
+   "ŋ"
+  ],
+  "no": 4,
+  "kana": "ジャーナン",
+  "romaji": "jhaanan"
+ },
+ {
+  "id": "ng1.atandite",
+  "kind": "ng1",
+  "pali": "atandite",
+  "refs": [
+   "dhp376"
+  ],
+  "ipa": [
+   "a",
+   "t",
+   "a",
+   "n",
+   "d",
+   "i",
+   "t",
+   "eː"
+  ],
+  "no": 5,
+  "kana": "アタンディテ",
+  "romaji": "atandite"
+ },
+ {
+  "id": "ng1.anikkasavo",
+  "kind": "ng1",
+  "pali": "anikkasāvo",
+  "refs": [
+   "dhp9"
+  ],
+  "ipa": [
+   "a",
+   "n",
+   "i",
+   "k",
+   "a",
+   "s",
+   "aː",
+   "ʋ",
+   "oː"
+  ],
+  "no": 6,
+  "kana": "アニッカサーヴォ",
+  "romaji": "anikkasaavo"
+ },
+ {
+  "id": "ng2.garukampaneti",
+  "kind": "ng2",
+  "pali": "garukaṃ paṇeti",
+  "refs": [
+   "dhp310"
+  ],
+  "ipa": [
+   "ɡ",
+   "a",
+   "r",
+   "u",
+   "k",
+   "a",
+   "ŋ",
+   "p",
+   "a",
+   "ɳ",
+   "eː",
+   "t",
+   "i"
+  ],
+  "no": 7,
+  "kana": "ガルカン　パネティ",
+  "romaji": "garukan paneti"
+ },
+ {
+  "id": "ng1.cattari",
+  "kind": "ng1",
+  "pali": "cattāri",
+  "refs": [
+   "dhp190",
+   "dhp309"
+  ],
+  "ipa": [
+   "tʃ",
+   "a",
+   "t",
+   "aː",
+   "r",
+   "i"
+  ],
+  "no": 8,
+  "kana": "チャッターリ",
+  "romaji": "chattaari"
+ },
+ {
+  "id": "ng2.manusejine",
+  "kind": "ng2",
+  "pali": "mānuse jine",
+  "refs": [
+   "dhp103"
+  ],
+  "ipa": [
+   "m",
+   "aː",
+   "n",
+   "u",
+   "s",
+   "eː",
+   "dʒ",
+   "i",
+   "n",
+   "eː"
+  ],
+  "no": 9,
+  "kana": "マーヌセ　ジネ",
+  "romaji": "maanuse jine"
+ },
+ {
+  "id": "ng2.bhovadinama",
+  "kind": "ng2",
+  "pali": "bhovādi nāma",
+  "refs": [
+   "dhp396"
+  ],
+  "ipa": [
+   "bʱ",
+   "oː",
+   "ʋ",
+   "aː",
+   "d",
+   "i",
+   "n",
+   "aː",
+   "m",
+   "a"
+  ],
+  "no": 10,
+  "kana": "ボヴァーディ　ナーマ",
+  "romaji": "bhovaadi naama"
+ },
+ {
+  "id": "ng3.purisokocilokasmi",
+  "kind": "ng3",
+  "pali": "puriso koci lokasmi",
+  "refs": [
+   "dhp143"
+  ],
+  "ipa": [
+   "p",
+   "u",
+   "r",
+   "i",
+   "s",
+   "oː",
+   "k",
+   "oː",
+   "tʃ",
+   "i",
+   "l",
+   "oː",
+   "k",
+   "a",
+   "s",
+   "m",
+   "i"
+  ],
+  "no": 11,
+  "kana": "プリソ　コチ　ロカスミ",
+  "romaji": "puriso kochi lokasmi"
+ },
+ {
+  "id": "ng3.akasevasakuntanam",
+  "kind": "ng3",
+  "pali": "ākāse va sakuntānaṃ",
+  "refs": [
+   "dhp92",
+   "dhp93"
+  ],
+  "ipa": [
+   "aː",
+   "k",
+   "aː",
+   "s",
+   "eː",
+   "ʋ",
+   "a",
+   "s",
+   "a",
+   "k",
+   "u",
+   "n",
+   "t",
+   "aː",
+   "n",
+   "a",
+   "ŋ"
+  ],
+  "no": 12,
+  "kana": "アーカーセ　ヴァ　サクンターナン",
+  "romaji": "aakaase va sakuntaanan"
+ },
+ {
+  "id": "ng2.vivarampavissa",
+  "kind": "ng2",
+  "pali": "vivaraṃ pavissa",
+  "refs": [
+   "dhp127",
+   "dhp128"
+  ],
+  "ipa": [
+   "ʋ",
+   "i",
+   "ʋ",
+   "a",
+   "r",
+   "a",
+   "ŋ",
+   "p",
+   "a",
+   "ʋ",
+   "i",
+   "s",
+   "a"
+  ],
+  "no": 13,
+  "kana": "ヴィヴァラン　パヴィッサ",
+  "romaji": "vivaran pavissa"
+ },
+ {
+  "id": "ng3.sangatigamvisamyuttamtamaham",
+  "kind": "ng3",
+  "pali": "saṅgātigaṃ visaṃyuttaṃ tamahaṃ",
+  "refs": [
+   "dhp397"
+  ],
+  "ipa": [
+   "s",
+   "a",
+   "ŋ",
+   "ɡ",
+   "aː",
+   "t",
+   "i",
+   "ɡ",
+   "a",
+   "ŋ",
+   "ʋ",
+   "i",
+   "s",
+   "a",
+   "ŋ",
+   "j",
+   "u",
+   "t",
+   "a",
+   "ŋ",
+   "t",
+   "a",
+   "m",
+   "a",
+   "h",
+   "a",
+   "ŋ"
+  ],
+  "no": 14,
+  "kana": "サンガーティガン　ヴィサンユッタン　タマハン",
+  "romaji": "sangaatigan visanyuttan tamahan"
+ },
+ {
+  "id": "ng3.tasmanacaddhagu",
+  "kind": "ng3",
+  "pali": "tasmā na caddhagū",
+  "refs": [
+   "dhp302"
+  ],
+  "ipa": [
+   "t",
+   "a",
+   "s",
+   "m",
+   "aː",
+   "n",
+   "a",
+   "tʃ",
+   "a",
+   "dʱ",
+   "a",
+   "ɡ",
+   "uː"
+  ],
+  "no": 15,
+  "kana": "タスマー　ナ　チャッダグー",
+  "romaji": "tasmaa na chaddhaguu"
+ },
+ {
+  "id": "ng1.yesanca",
+  "kind": "ng1",
+  "pali": "yesañca",
+  "refs": [
+   "dhp293"
+  ],
+  "ipa": [
+   "j",
+   "eː",
+   "s",
+   "a",
+   "ɲ",
+   "tʃ",
+   "a"
+  ],
+  "no": 16,
+  "kana": "イェサンチャ",
+  "romaji": "yesancha"
+ },
+ {
+  "id": "ng1.vipassati",
+  "kind": "ng1",
+  "pali": "vipassati",
+  "refs": [
+   "dhp174"
+  ],
+  "ipa": [
+   "ʋ",
+   "i",
+   "p",
+   "a",
+   "s",
+   "a",
+   "t",
+   "i"
+  ],
+  "no": 17,
+  "kana": "ヴィパッサティ",
+  "romaji": "vipassati"
+ },
+ {
+  "id": "ng2.dhammamnappamajjati",
+  "kind": "ng2",
+  "pali": "dhammaṃ nappamajjati",
+  "refs": [
+   "dhp259"
+  ],
+  "ipa": [
+   "dʱ",
+   "a",
+   "m",
+   "a",
+   "ŋ",
+   "n",
+   "a",
+   "p",
+   "a",
+   "m",
+   "a",
+   "dʒ",
+   "a",
+   "t",
+   "i"
+  ],
+  "no": 18,
+  "kana": "ダンマン　ナッパマッジャティ",
+  "romaji": "dhamman nappamajjati"
+ },
+ {
+  "id": "ng3.ciramdukkhayarandhayum",
+  "kind": "ng3",
+  "pali": "ciraṃ dukkhāya randhayuṃ",
+  "refs": [
+   "dhp248"
+  ],
+  "ipa": [
+   "tʃ",
+   "i",
+   "r",
+   "a",
+   "ŋ",
+   "d",
+   "u",
+   "kʰ",
+   "aː",
+   "j",
+   "a",
+   "r",
+   "a",
+   "n",
+   "dʱ",
+   "a",
+   "j",
+   "u",
+   "ŋ"
+  ],
+  "no": 19,
+  "kana": "チラン　ドゥッカーヤ　ランダユン",
+  "romaji": "chiran dukkhaaya randhayun"
+ },
+ {
+  "id": "ng1.sudesitam",
+  "kind": "ng1",
+  "pali": "sudesitaṃ",
+  "refs": [
+   "dhp44",
+   "dhp45"
+  ],
+  "ipa": [
+   "s",
+   "u",
+   "d",
+   "eː",
+   "s",
+   "i",
+   "t",
+   "a",
+   "ŋ"
+  ],
+  "no": 20,
+  "kana": "スデシタン",
+  "romaji": "sudesitan"
+ }
+]

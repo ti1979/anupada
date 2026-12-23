@@ -1,0 +1,78 @@
+{
+ "_note": "Menu and home page of the site, read by dhammapada/scripts/site_nav.py. status: live (can be read) or planned (shown in grey, no link). A text with \"page\" has a page of its own; \"ui\" is the beginning of its keys in ui.json.",
+ "site": {
+  "name_a": "Anupada",
+  "name_b": "",
+  "domain": "anupada.org",
+  "subtitle_en": "Verses and discourses in Pāli"
+ },
+ "texts": [
+  {
+   "id": "dhammapada",
+   "status": "live",
+   "en": "The Dhammapada",
+   "ja": "ダンマパダ（法句経）",
+   "pi": "Dhammapada"
+  },
+  {
+   "id": "dhammacakka",
+   "status": "live",
+   "en": "Dhammacakkappavattana Sutta",
+   "ja": "初転法輪経",
+   "pi": "Dhammacakkappavattana Sutta",
+   "page": "dhammacakka.html",
+   "ui": "dc"
+  },
+  {
+   "id": "paritta",
+   "status": "planned",
+   "en": "Protective discourses (Paritta)",
+   "ja": "護経（パリッタ）",
+   "pi": "Paritta",
+   "items": [
+    {
+     "en": "Maṅgala Sutta",
+     "ja": "吉祥経"
+    },
+    {
+     "en": "Ratana Sutta",
+     "ja": "宝経"
+    },
+    {
+     "en": "Karaṇīya Metta Sutta",
+     "ja": "慈経"
+    }
+   ]
+  },
+  {
+   "id": "satipatthana",
+   "status": "planned",
+   "en": "Mahāsatipaṭṭhāna Sutta",
+   "ja": "大念処経",
+   "pi": "Mahāsatipaṭṭhāna Sutta"
+  }
+ ],
+ "info": [
+  {
+   "status": "live",
+   "en": "About this site",
+   "ja": "このサイトについて",
+   "key": "about",
+   "page": "about.html"
+  },
+  {
+   "status": "live",
+   "en": "Sources and acknowledgements",
+   "ja": "出典と謝辞",
+   "key": "sources",
+   "page": "about.html#sources"
+  },
+  {
+   "status": "live",
+   "en": "How audio and voice search work",
+   "ja": "音声と音声検索の扱い",
+   "key": "audio_info",
+   "page": "about.html#audio"
+  }
+ ]
+}

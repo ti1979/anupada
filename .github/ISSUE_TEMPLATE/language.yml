@@ -1,0 +1,42 @@
+name: Request a language
+description: Ask us to add your language, or offer to help translate or review.
+title: "[language] "
+labels: ["language-request"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language (in English and in the language itself)
+      placeholder: "Nepali / नेपाली"
+    validations: {required: true}
+  - type: input
+    id: script
+    attributes:
+      label: Writing system and region (if more than one)
+      placeholder: "Devanagari, Nepal"
+  - type: dropdown
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - I can review draft translations (native speaker)
+        - I can translate some verses myself
+        - I can check Buddhist terms in my language
+        - I cannot help now, I am only requesting
+    validations: {required: true}
+  - type: textarea
+    id: terms
+    attributes:
+      label: Established Buddhist terms or existing translations in your language (optional)
+      description: Names or links only, please. Do not paste copyrighted text.
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the contributors page (optional)
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: Anything I contribute is my own work and may be used under CC BY-NC-SA 4.0 as part of this project.
+          required: true

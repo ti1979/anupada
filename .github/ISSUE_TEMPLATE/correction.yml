@@ -1,0 +1,68 @@
+name: Report an error / Suggest a fix
+description: Report a mistake in a verse (text, word gloss, translation, notes or audio).
+title: "[fix] "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. Please report one verse per issue. You can write in English or Japanese.
+        Do not paste text from copyrighted translations. Suggestions must be your own words.
+  - type: dropdown
+    id: text
+    attributes:
+      label: Text
+      options: [Dhammapada, Dhammacakkappavattana Sutta, Website or other]
+    validations: {required: true}
+  - type: input
+    id: verse
+    attributes:
+      label: Verse or section
+      description: The number shown next to it, e.g. verse 23 or section 5
+      placeholder: "23"
+    validations: {required: true}
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [Pāli, English, 日本語, Español, ไทย, မြန်မာ, ខ្មែរ, ລາວ, සිංහල, Tiếng Việt, Kiswahili, Français, Not about a language]
+    validations: {required: true}
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is wrong?
+      options: [Pāli text, Word gloss, Translation, Notes / commentary, Q&A, Audio (pronunciation or reading), Other]
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Error (clearly wrong), Different interpretation, Unnatural wording, Typo]
+    validations: {required: true}
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text (copy from the page)
+    validations: {required: true}
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your suggestion
+    validations: {required: true}
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason or source (optional)
+      description: Dictionary, grammar point, or the Pāli word in question. Links are welcome.
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the contributors page (optional)
+      description: Leave empty if you do not want to be credited.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: My suggestion is my own work (not copied from another translation), and it may be used under CC BY-NC-SA 4.0 as part of this project.
+          required: true

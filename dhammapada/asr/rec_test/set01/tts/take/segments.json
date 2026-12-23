@@ -1,0 +1,85 @@
+{
+ "source": "tts_take.wav",
+ "expected": 12,
+ "found": 12,
+ "threshold_db": -74.4,
+ "noise_db": -100.0,
+ "speech_db": -14.8,
+ "shortest_cut_gap_s": 3.08,
+ "longest_uncut_gap_s": 1.04,
+ "clipped_fraction": 0.0,
+ "segments": [
+  {
+   "no": 1,
+   "start": 2.93,
+   "end": 11.45,
+   "file": "seg01.wav"
+  },
+  {
+   "no": 2,
+   "start": 14.23,
+   "end": 26.21,
+   "file": "seg02.wav"
+  },
+  {
+   "no": 3,
+   "start": 29.01,
+   "end": 37.03,
+   "file": "seg03.wav"
+  },
+  {
+   "no": 4,
+   "start": 39.85,
+   "end": 48.41,
+   "file": "seg04.wav"
+  },
+  {
+   "no": 5,
+   "start": 51.55,
+   "end": 59.09,
+   "file": "seg05.wav"
+  },
+  {
+   "no": 6,
+   "start": 62.33,
+   "end": 70.31,
+   "file": "seg06.wav"
+  },
+  {
+   "no": 7,
+   "start": 73.33,
+   "end": 81.23,
+   "file": "seg07.wav"
+  },
+  {
+   "no": 8,
+   "start": 84.07,
+   "end": 92.59,
+   "file": "seg08.wav"
+  },
+  {
+   "no": 9,
+   "start": 95.67,
+   "end": 103.87,
+   "file": "seg09.wav"
+  },
+  {
+   "no": 10,
+   "start": 106.65,
+   "end": 114.87,
+   "file": "seg10.wav"
+  },
+  {
+   "no": 11,
+   "start": 117.67,
+   "end": 125.81,
+   "file": "seg11.wav"
+  },
+  {
+   "no": 12,
+   "start": 128.63,
+   "end": 136.53,
+   "file": "seg12.wav"
+  }
+ ]
+}

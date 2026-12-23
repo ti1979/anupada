@@ -1,0 +1,64 @@
+Anupada — Verses and discourses in Pāli (https://github.com/ti1979/anupada)
+Copyright (c) 2026 Amblery and contributors
+
+There is no single licence for this repository or for the website.
+Each kind of material has its own terms.
+
+1. Pāli text — terms of the Vipassana Research Institute (VRI)
+   The Pāli text is the Chaṭṭha Saṅgāyana Tipiṭaka of VRI
+   (https://tipitaka.org, https://github.com/VipassanaTech/tipitaka-xml),
+   converted from Devanagari to Roman letters. It is NOT under the Creative
+   Commons licence in part 2, wherever it appears: in the data files, on the
+   web pages, in the search data, in the PDF files and in audio.
+   In the data files this means the Pāli in every field, for example "pali",
+   "variants", "pages", "story_pi", "source_pi" and the Pāli words ("pi") in
+   the glosses. The same file may also hold material from part 2.
+   VRI's files are free for non-commercial use. If you use them, credit the
+   Vipassana Research Institute and keep your copy in step with their
+   repository. This project cannot give you wider permission than VRI does.
+
+2. This project's own content — CC BY-NC-SA 4.0
+   Translations, literal renderings, the meanings given in the word-by-word
+   glosses, notes, questions and answers, glossaries and guides.
+   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+   Full text: LICENSE-CONTENT.txt
+
+   Credit: "Anupada (Amblery and contributors), CC BY-NC-SA 4.0", with a link to
+   the repository or the website. Use it for non-commercial purposes only, say
+   what you changed, and share your adapted version under the same licence.
+
+   This content was made with the help of AI. The licence covers whatever
+   rights this project holds in it. It gives no rights in the Pāli text or in
+   any other material that belongs to someone else.
+
+3. Audio (synthesized speech)
+   - Audio in a translation language only: CC BY-NC-SA 4.0, as in part 2.
+   - Audio that contains Pāli, alone or together with a translation: VRI's
+     terms (part 1) apply to the Pāli. Use it for non-commercial purposes only
+     and credit VRI.
+   The terms of the text-to-speech services (Google Cloud, Microsoft Azure)
+   may also apply.
+
+4. Software — MIT (see LICENSE-CODE)
+   Scripts, templates, HTML, CSS and JavaScript written for this project.
+   The texts shown by the pages keep the terms in parts 1 and 2.
+
+5. Material from others, under its own terms
+   - F. Max Müller's English translation (1881): public domain
+   - Noto fonts: SIL Open Font License 1.1 (fonts/OFL.txt)
+   - ONNX Runtime Web: MIT (dhammapada/asr/web/vendor/ort/LICENSE.txt)
+   - Voice search model, wav2vec2-xlsr-53-espeak-cv-ft: Apache-2.0
+   See docs/sources.md.
+
+In short: read, copy, share and adapt freely, but not for commercial purposes.
+Credit Anupada for the translations and VRI for the Pāli text. The code may be
+used for any purpose under the MIT licence, and Müller's translation is in the
+public domain.
+
+Two requests, not conditions:
+- If you change the Pāli text or its core meaning, please publish it under
+  another title, so that readers can tell the versions apart.
+- If you make a new translation, please translate from the Pāli rather than
+  from the translations given here. Meaning is easily lost when a translation
+  is translated again.

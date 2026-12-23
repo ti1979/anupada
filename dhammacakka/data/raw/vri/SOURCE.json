@@ -1,0 +1,12 @@
+{
+ "s0305m.mul.xml": {
+  "repo": "https://github.com/VipassanaTech/tipitaka-xml",
+  "path": "deva master/s0305m.mul.xml",
+  "commit": "c2e2ad64164ee185c001e9810b39866433fe8f1d",
+  "commit_date": "2026-11-27T02:49:50Z",
+  "commit_message": "s0305m: अपटिविरता → अप्पटिविरता (apaṭiviratā → appaṭiviratā), #3140 (#3149)",
+  "sha256": "424a8546b15c720407e5958251ead4a512010cce3a247b18485211cdc0ef4b83",
+  "downloaded": "2026-12-19"
+ },
+ "_terms": "VRI: these files are made freely available for non-commercial use; attribute the Vipassana Research Institute; keep in sync with the repository. Do not edit these files."
+}

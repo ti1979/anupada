@@ -1,0 +1,9 @@
+/* Complete Noto fonts for the PDF files. WeasyPrint uses only part of the split fonts in fonts.css and would lose Pāli diacritics. */
+@font-face { font-family: 'Noto Serif'; font-weight: 400; src: url(./ttf/NotoSerif-Regular.ttf); }
+@font-face { font-family: 'Noto Serif'; font-weight: 700; src: url(./ttf/NotoSerif-Bold.ttf); }
+@font-face { font-family: 'Noto Serif JP'; font-weight: 400; src: url(./ttf/NotoSerifJP-Regular.otf); }
+@font-face { font-family: 'Noto Serif Thai'; font-weight: 400; src: url(./ttf/NotoSerifThai-Regular.ttf); }
+@font-face { font-family: 'Noto Serif Myanmar'; font-weight: 400; src: url(./ttf/NotoSerifMyanmar-Regular.ttf); }
+@font-face { font-family: 'Noto Serif Khmer'; font-weight: 400; src: url(./ttf/NotoSerifKhmer-Regular.ttf); }
+@font-face { font-family: 'Noto Serif Lao'; font-weight: 400; src: url(./ttf/NotoSerifLao-Regular.ttf); }
+@font-face { font-family: 'Noto Serif Sinhala'; font-weight: 400; src: url(./ttf/NotoSerifSinhala-Regular.ttf); }

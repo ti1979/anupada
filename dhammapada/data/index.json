@@ -1,0 +1,214 @@
+{
+ "text": "Dhammapada",
+ "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
+ "chapters": [
+  {
+   "chapter": 1,
+   "range": "1-20",
+   "title_pi": "Yamakavaggo",
+   "title_en": "Pairs",
+   "title_ja": "双品",
+   "verse_count": 20
+  },
+  {
+   "chapter": 2,
+   "range": "21-32",
+   "title_pi": "Appamādavaggo",
+   "title_en": "Heedfulness",
+   "title_ja": "不放逸品",
+   "verse_count": 12
+  },
+  {
+   "chapter": 3,
+   "range": "33-43",
+   "title_pi": "Cittavaggo",
+   "title_en": "The Mind",
+   "title_ja": "心品",
+   "verse_count": 11
+  },
+  {
+   "chapter": 4,
+   "range": "44-59",
+   "title_pi": "Pupphavaggo",
+   "title_en": "Flowers",
+   "title_ja": "華品",
+   "verse_count": 16
+  },
+  {
+   "chapter": 5,
+   "range": "60-75",
+   "title_pi": "Bālavaggo",
+   "title_en": "The Fool",
+   "title_ja": "愚品",
+   "verse_count": 16
+  },
+  {
+   "chapter": 6,
+   "range": "76-89",
+   "title_pi": "Paṇḍitavaggo",
+   "title_en": "The Wise",
+   "title_ja": "賢品",
+   "verse_count": 14
+  },
+  {
+   "chapter": 7,
+   "range": "90-99",
+   "title_pi": "Arahantavaggo",
+   "title_en": "The Arahant",
+   "title_ja": "阿羅漢品",
+   "verse_count": 10
+  },
+  {
+   "chapter": 8,
+   "range": "100-115",
+   "title_pi": "Sahassavaggo",
+   "title_en": "Thousands",
+   "title_ja": "千品",
+   "verse_count": 16
+  },
+  {
+   "chapter": 9,
+   "range": "116-128",
+   "title_pi": "Pāpavaggo",
+   "title_en": "Wrongdoing",
+   "title_ja": "悪品",
+   "verse_count": 13
+  },
+  {
+   "chapter": 10,
+   "range": "129-145",
+   "title_pi": "Daṇḍavaggo",
+   "title_en": "The Rod",
+   "title_ja": "刀杖品",
+   "verse_count": 17
+  },
+  {
+   "chapter": 11,
+   "range": "146-156",
+   "title_pi": "Jarāvaggo",
+   "title_en": "Old Age",
+   "title_ja": "老品",
+   "verse_count": 11
+  },
+  {
+   "chapter": 12,
+   "range": "157-166",
+   "title_pi": "Attavaggo",
+   "title_en": "The Self",
+   "title_ja": "自己品",
+   "verse_count": 10
+  },
+  {
+   "chapter": 13,
+   "range": "167-178",
+   "title_pi": "Lokavaggo",
+   "title_en": "The World",
+   "title_ja": "世間品",
+   "verse_count": 12
+  },
+  {
+   "chapter": 14,
+   "range": "179-196",
+   "title_pi": "Buddhavaggo",
+   "title_en": "The Buddha",
+   "title_ja": "仏陀品",
+   "verse_count": 18
+  },
+  {
+   "chapter": 15,
+   "range": "197-208",
+   "title_pi": "Sukhavaggo",
+   "title_en": "Happiness",
+   "title_ja": "安楽品",
+   "verse_count": 12
+  },
+  {
+   "chapter": 16,
+   "range": "209-220",
+   "title_pi": "Piyavaggo",
+   "title_en": "The Dear",
+   "title_ja": "愛好品",
+   "verse_count": 12
+  },
+  {
+   "chapter": 17,
+   "range": "221-234",
+   "title_pi": "Kodhavaggo",
+   "title_en": "Anger",
+   "title_ja": "忿怒品",
+   "verse_count": 14
+  },
+  {
+   "chapter": 18,
+   "range": "235-255",
+   "title_pi": "Malavaggo",
+   "title_en": "Stains",
+   "title_ja": "垢穢品",
+   "verse_count": 21
+  },
+  {
+   "chapter": 19,
+   "range": "256-272",
+   "title_pi": "Dhammaṭṭhavaggo",
+   "title_en": "The Just",
+   "title_ja": "法住品",
+   "verse_count": 17
+  },
+  {
+   "chapter": 20,
+   "range": "273-289",
+   "title_pi": "Maggavaggo",
+   "title_en": "The Path",
+   "title_ja": "道品",
+   "verse_count": 17
+  },
+  {
+   "chapter": 21,
+   "range": "290-305",
+   "title_pi": "Pakiṇṇakavaggo",
+   "title_en": "Miscellaneous",
+   "title_ja": "雑品",
+   "verse_count": 16
+  },
+  {
+   "chapter": 22,
+   "range": "306-319",
+   "title_pi": "Nirayavaggo",
+   "title_en": "Hell",
+   "title_ja": "地獄品",
+   "verse_count": 14
+  },
+  {
+   "chapter": 23,
+   "range": "320-333",
+   "title_pi": "Nāgavaggo",
+   "title_en": "The Elephant",
+   "title_ja": "象品",
+   "verse_count": 14
+  },
+  {
+   "chapter": 24,
+   "range": "334-359",
+   "title_pi": "Taṇhāvaggo",
+   "title_en": "Craving",
+   "title_ja": "愛欲品",
+   "verse_count": 26
+  },
+  {
+   "chapter": 25,
+   "range": "360-382",
+   "title_pi": "Bhikkhuvaggo",
+   "title_en": "The Monk",
+   "title_ja": "比丘品",
+   "verse_count": 23
+  },
+  {
+   "chapter": 26,
+   "range": "383-423",
+   "title_pi": "Brāhmaṇavaggo",
+   "title_en": "The Brahmin",
+   "title_ja": "婆羅門品",
+   "verse_count": 41
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "_note": "Explanations of abbreviations and signs, shown at the bottom of text pages (English and Japanese).",
+ "items": [
+  {"id": "faded", "term": "faded words", "en": "Words shown faded were left out of the printed Pāli text and are filled in here. They are read aloud in the audio, so you can follow the text as it is chanted.", "ja": "薄い字は、印刷された本文では省かれている繰り返しを補った部分です。音声では読むので、読経と同じ長さで聞けます。"},
+  {"id": "pe", "term": "…pe…", "en": "Short for peyyāla, “and so on”. Printed editions of the Pāli canon use it to shorten a passage that repeats one given in full earlier. Readers and chanters fill it in. Open “Printed text” under a section to see where it stands.", "ja": "peyyāla（「以下同じ」）の略です。経典を印刷するとき、前に全部書いた文の繰り返しを省くための記号で、読む人や唱える人が補います。各節の「印刷された本文」を開くと、どこに付いているかが見られます。"},
+  {"id": "vri", "term": "VRI", "en": "Vipassana Research Institute (India), which publishes the Pāli text used on this site free for non-commercial use (tipitaka.org).", "ja": "ヴィパッサナー研究所（インド）。このサイトのパーリ語の本文を、非営利なら自由に使えるかたちで公開しています（tipitaka.org）。"},
+  {"id": "cst", "term": "Chaṭṭha Saṅgāyana (CST)", "en": "The “Sixth Council” edition of the Pāli canon, prepared in Myanmar in 1954–56. VRI’s text follows it.", "ja": "第六結集版。1954〜56 年にミャンマーでまとめられたパーリ語経典の版で、VRI の本文はこれに基づいています。"},
+  {"id": "sn", "term": "SN 56.11", "en": "Saṃyutta Nikāya (Connected Discourses), chapter 56, discourse 11 — the usual reference number for this discourse.", "ja": "相応部（サンユッタ・ニカーヤ）の第 56 相応・第 11 経。この経をさすときの一般的な番号です。"},
+  {"id": "para", "term": "§", "en": "Paragraph number in the VRI edition.", "ja": "VRI の版の段落番号です。"},
+  {"id": "sī", "term": "sī.", "en": "Sinhalese edition (Sri Lanka).", "ja": "シンハラ版（スリランカ）。"},
+  {"id": "syā", "term": "syā.", "en": "Thai edition (Syāmaraṭṭha). Readings marked with it are often the ones heard in Thai temples.", "ja": "タイ版（シャムの版）。この印の読みは、タイのお寺で聞く形であることが多いです。"},
+  {"id": "kaṃ", "term": "kaṃ.", "en": "Cambodian edition.", "ja": "カンボジア版。"},
+  {"id": "pī", "term": "pī.", "en": "Pali Text Society edition (PTS, England).", "ja": "パーリ聖典協会（PTS、イギリス）の版。"},
+  {"id": "ka", "term": "ka.", "en": "Older manuscripts used by the editors.", "ja": "編集に使われた古い写本。"},
+  {"id": "variant", "term": "variant reading", "en": "A different wording found in another edition, noted by VRI under the text. The page shows VRI’s wording and lists the others.", "ja": "ほかの版での言い回しの違い（異読）。VRI が本文の注に書いているものです。ページは VRI の言い回しを表示し、ほかの読みは一覧にしています。"}
+ ]
+}

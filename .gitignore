@@ -1,0 +1,20 @@
+# Audio, archives and speech models are served from files.anupada.org
+*.mp3
+*.wav
+*.zip
+*.onnx
+r2/
+
+# Build output
+dhammapada/public/
+.wrangler/
+__pycache__/
+
+# Keys and local settings
+.env
+
+# Your own voice recordings and their results
+dhammapada/asr/rec_test/set*/take*/
+
+# Compiled helper of the voice search tools
+*.so
