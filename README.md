@@ -4,7 +4,7 @@ Early Buddhism as it was taught in Pāli, made easy to pick up: the original tex
 
 It is free, with no ads, no account and nothing for sale. The translations and glosses are made with the help of AI, and the audio uses synthesized (text-to-speech) voices.
 
-- **Website:** https://anupada.org (being set up; until then https://anupada-6rd.pages.dev)
+- **Website:** https://anupada.org
 - **日本語の説明:** [docs/ja/README_ja.md](docs/ja/README_ja.md)
 
 #### What you can read and hear now
