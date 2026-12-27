@@ -11,6 +11,7 @@
   {"code": "si", "name": "Sinhala", "native": "සිංහල", "level": 2, "tts": "si-LK-ThiliniNeural", "dir": "ltr", "font": "Noto Serif Sinhala", "reviewer": null, "engine": "azure"},
   {"code": "vi", "name": "Vietnamese", "native": "Tiếng Việt", "level": 2, "tts": "vi-VN-Neural2-A", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"},
   {"code": "sw", "name": "Swahili", "native": "Kiswahili", "level": 2, "tts": "sw-TZ-RehemaNeural", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "azure"},
-  {"code": "fr", "name": "French", "native": "Français", "level": 2, "tts": "fr-FR-Neural2-A", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"}
+  {"code": "fr", "name": "French", "native": "Français", "level": 2, "tts": "fr-FR-Neural2-A", "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"},
+  {"code": "sv", "name": "Swedish", "native": "Svenska", "level": 2, "tts": "sv-SE-Chirp3-HD-Charon", "tts_by_text": {"dhammacakka": "sv-SE-Wavenet-F"}, "dir": "ltr", "font": "Noto Serif", "reviewer": null, "engine": "google"}
  ]
 }

@@ -1,6 +1,6 @@
 ### Voice search
 
-Say a line, a phrase or a word, in Pāli or in one of the 11 languages of the site, and the site shows where it occurs. Saying 渇愛 in Japanese or "craving" in English leads to the verses about *taṇhā*. It is meant for people who cannot type Pāli letters, who find reading or typing hard, or who remember only how a verse sounds.
+Say a line, a phrase or a word, in Pāli or in one of the 12 languages of the site, and the site shows where it occurs. Saying 渇愛 in Japanese or "craving" in English leads to the verses about *taṇhā*. It is meant for people who cannot type Pāli letters, who find reading or typing hard, or who remember only how a verse sounds.
 
 #### How it works
 
@@ -16,7 +16,7 @@ People read Pāli with the habits of their own language. A Thai reader says *p* 
 
 | Style available | Not available yet |
 |---|---|
-| Japanese, English, Thai, Vietnamese, Sinhala, Burmese, Lao, Swahili, French | Spanish, Khmer |
+| Japanese, English, Thai, Vietnamese, Sinhala, Burmese, Lao, Swahili, French | Spanish, Khmer, Swedish |
 
 #### Accuracy in Pāli
 
@@ -42,7 +42,7 @@ Please read these numbers with care:
 
 #### Accuracy in the languages of the site
 
-Lines, passages of several lines, short phrases and single words were cut out of the recorded translations of 37 verses and searched for. The first number is how often the right answer came first, the second how often it was in the top five. For lines, the right answer is the right verse; for phrases and words, the words that were said.
+Lines, passages of several lines, short phrases and single words were cut out of the recorded translations of 37 verses (Swedish: 95 verses) and searched for. The first number is how often the right answer came first, the second how often it was in the top five. For lines, the right answer is the right verse; for phrases and words, the words that were said.
 
 | Language | One line | Several lines | Phrase | One word |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ Lines, passages of several lines, short phrases and single words were cut out of
 | English | 100% / 100% | 100% / 100% | 100% / 100% | 97% / 100% |
 | Swahili | 100% / 100% | 100% / 100% | 96% / 99% | 97% / 99% |
 | Japanese | 98% / 100% | 100% / 100% | 99% / 100% | 93% / 100% |
+| Swedish | 98% / 100% | 99% / 100% | 77% / 85% | 90% / 99% |
 | Lao | 100% / 100% | 100% / 100% | 96% / 100% | 84% / 99% |
 | Burmese | 100% / 100% | 100% / 100% | 80% / 89% | 76% / 89% |
 | Thai | 100% / 100% | 100% / 100% | 93% / 97% | 74% / 95% |

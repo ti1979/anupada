@@ -11,10 +11,10 @@ It is free, with no ads, no account and nothing for sale. The translations and g
 
 | Text | Content | Languages | Audio |
 |---|---|---|---|
-| Dhammapada | 26 chapters, 423 verses | 11 | Pāli, every translation, every glossed word |
-| Dhammacakkappavattana Sutta (SN 56.11) | The Buddha's first discourse, 21 sections | 11 | Pāli (male and female voice), every translation, every glossed word |
+| Dhammapada | 26 chapters, 423 verses | 12 | Pāli, every translation, every glossed word |
+| Dhammacakkappavattana Sutta (SN 56.11) | The Buddha's first discourse, 21 sections | 12 | Pāli (male and female voice), every translation, every glossed word |
 
-Languages: English, Japanese, Spanish, Thai, Burmese, Khmer, Lao, Sinhala, Vietnamese, Swahili, French.
+Languages: English, Japanese, Spanish, Thai, Burmese, Khmer, Lao, Sinhala, Vietnamese, Swahili, French, Swedish.
 
 **All translations are still drafts.** They have not yet been checked by native readers, and each one is marked `draft` in the data. Progress by text and language, with links to the original Pāli: [docs/texts.md](docs/texts.md).
 
@@ -63,7 +63,7 @@ The texts, translations and glosses work without a connection. Audio and the voi
 
 #### Voice search
 
-Say a line or a word, in Pāli or in one of the 11 languages, and the site finds it. The recognition runs inside your browser, and **your voice is never sent anywhere**. It searches the texts on this site; it does not write down arbitrary speech.
+Say a line or a word, in Pāli or in one of the 12 languages, and the site finds it. The recognition runs inside your browser, and **your voice is never sent anywhere**. It searches the texts on this site; it does not write down arbitrary speech.
 
 Whole lines are found reliably; single words are harder in some languages. Results and how to help: [docs/voice-search.md](docs/voice-search.md).
 

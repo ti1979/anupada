@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 16,
  "range": "209-220",
@@ -51,7 +51,8 @@
      "vi": "vào điều không nên theo",
      "sw": "kwa yale usiyopaswa (kujitoa)",
      "es": "a lo que no debes",
-     "fr": "à ce qui ne convient pas"
+     "fr": "à ce qui ne convient pas",
+     "sv": "i det man inte bör ägna sig åt"
     },
     {
      "pi": "yuñjaṃ",
@@ -67,7 +68,8 @@
      "vi": "dấn thân",
      "sw": "akijitoa",
      "es": "entregándote",
-     "fr": "te livrant"
+     "fr": "te livrant",
+     "sv": "som ägnar sig"
     },
     {
      "pi": "attānaṃ",
@@ -84,7 +86,8 @@
      "vi": "chính mình",
      "sw": "mwenyewe",
      "es": "a sí mismo, uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "sig själv"
     },
     {
      "pi": "yogasmiṃ",
@@ -100,7 +103,8 @@
      "vi": "vào điều nên theo",
      "sw": "kwa yale unayopaswa (kujitoa)",
      "es": "a lo que debes",
-     "fr": "à ce qui convient"
+     "fr": "à ce qui convient",
+     "sv": "i det man bör ägna sig åt"
     },
     {
      "pi": "ca",
@@ -116,7 +120,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "ayojayaṃ",
@@ -132,7 +137,8 @@
      "vi": "không dấn thân",
      "sw": "bila kujitoa",
      "es": "no entregándote",
-     "fr": "ne te livrant pas"
+     "fr": "ne te livrant pas",
+     "sv": "som inte ägnar sig"
     },
     {
      "pi": "atthaṃ",
@@ -148,7 +154,8 @@
      "vi": "mục đích",
      "sw": "lengo",
      "es": "la meta",
-     "fr": "le but"
+     "fr": "le but",
+     "sv": "målet"
     },
     {
      "pi": "hitvā",
@@ -164,7 +171,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "piyaggāhī",
@@ -180,7 +188,8 @@
      "vi": "người chạy theo điều ưa thích",
      "sw": "akishikilia yanayopendeza",
      "es": "aferrándote a lo agradable",
-     "fr": "saisissant l’agréable"
+     "fr": "saisissant l’agréable",
+     "sv": "som griper efter det ljuva"
     },
     {
      "pi": "pihetā",
@@ -196,7 +205,8 @@
      "vi": "sẽ ganh tị",
      "sw": "atawaonea wivu",
      "es": "acabarás envidiando",
-     "fr": "finiras par envier"
+     "fr": "finiras par envier",
+     "sv": "ska avundas"
     },
     {
      "pi": "attānuyoginaṃ",
@@ -212,7 +222,8 @@
      "vi": "người chuyên tâm tu tập",
      "sw": "anayejitahidi (katika mazoezi)",
      "es": "a quienes se esfuerzan (en sí mismos)",
-     "fr": "ceux qui s’appliquent (à eux-mêmes)"
+     "fr": "ceux qui s’appliquent (à eux-mêmes)",
+     "sv": "den som övar sig själv"
     }
    ],
    "en_literal": "Applying oneself to what should not be pursued, not applying oneself to what should be pursued, having abandoned the goal, grasping at the pleasant, one envies the one devoted to (practising) oneself.",
@@ -229,7 +240,8 @@
     "si": "නොකළ යුතු දෙයෙහි යෙදී, කළ යුතු දෙයෙහි නොයෙදී, අරමුණ අත්හැර ප්‍රිය දේ අල්ලා ගන්නා තැනැත්තා, උත්සාහයෙන් පිළිපදින අයට ඊර්ෂ්‍යා කරන තත්ත්වයට පත් වෙයි.",
     "vi": "Dấn thân vào điều không nên theo, không dấn thân vào điều nên theo, bỏ mất mục đích mà chạy theo điều ưa thích, rồi sẽ ganh tị với người chuyên tâm tu tập.",
     "sw": "Ukijitoa kwa yale usiyopaswa, na kutojitoa kwa yale unayopaswa, ukiacha lengo na kushikilia yanayopendeza, utakuja kuwaonea wivu wale wanaojitahidi.",
-    "fr": "Te livrant à ce qui ne convient pas, et non à ce qui convient, abandonnant le but et saisissant l’agréable, tu finiras par envier ceux qui s’appliquent."
+    "fr": "Te livrant à ce qui ne convient pas, et non à ce qui convient, abandonnant le but et saisissant l’agréable, tu finiras par envier ceux qui s’appliquent.",
+    "sv": "Den som ägnar sig åt det man inte bör och försummar det man bör, som överger målet och griper efter det ljuva, får avundas dem som övar sig."
    },
    "tr_status": {
     "en": "draft",
@@ -242,7 +254,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -261,7 +274,8 @@
     "si": "dhammapada/si_dhp_209.mp3",
     "vi": "dhammapada/vi_dhp_209.mp3",
     "sw": "dhammapada/sw_dhp_209.mp3",
-    "fr": "dhammapada/fr_dhp_209.mp3"
+    "fr": "dhammapada/fr_dhp_209.mp3",
+    "sv": "dhammapada/sv_dhp_209.mp3"
    },
    "verified": false
   },
@@ -298,7 +312,8 @@
      "vi": "chớ",
      "sw": "usi-, msi- (usifanye)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte (uppmaning)"
     },
     {
      "pi": "piyehi",
@@ -314,7 +329,8 @@
      "vi": "với người thương",
      "sw": "na kinachopendwa",
      "es": "a lo querido",
-     "fr": "à ce qui est cher"
+     "fr": "à ce qui est cher",
+     "sv": "med det kära"
     },
     {
      "pi": "samāgañchi",
@@ -330,7 +346,8 @@
      "vi": "gắn bó",
      "sw": "shikamana, kaa pamoja",
      "es": "te aferres, te unas",
-     "fr": "t’attache, t’associe"
+     "fr": "t’attache, t’associe",
+     "sv": "fäst dig vid"
     },
     {
      "pi": "appiyehi",
@@ -346,7 +363,8 @@
      "vi": "với kẻ không thương",
      "sw": "na kisichopendwa",
      "es": "a lo no querido",
-     "fr": "à ce qui n’est pas cher"
+     "fr": "à ce qui n’est pas cher",
+     "sv": "med det man ogillar"
     },
     {
      "pi": "kudācanaṃ",
@@ -362,7 +380,8 @@
      "vi": "bao giờ",
      "sw": "kamwe",
      "es": "nunca, jamás",
-     "fr": "jamais"
+     "fr": "jamais",
+     "sv": "någonsin"
     },
     {
      "pi": "piyānaṃ",
@@ -378,7 +397,8 @@
      "vi": "người thương",
      "sw": "cha kinachopendwa",
      "es": "de lo querido",
-     "fr": "de ce qui est cher"
+     "fr": "de ce qui est cher",
+     "sv": "det kära"
     },
     {
      "pi": "adassanaṃ",
@@ -394,7 +414,8 @@
      "vi": "không thấy",
      "sw": "bila kuona",
      "es": "sin ver",
-     "fr": "sans voir"
+     "fr": "sans voir",
+     "sv": "utan att se"
     },
     {
      "pi": "dukkhaṃ",
@@ -411,7 +432,8 @@
      "vi": "khổ đau",
      "sw": "chungu, huleta maumivu",
      "es": "doloroso",
-     "fr": "douloureux"
+     "fr": "douloureux",
+     "sv": "smärtsamt"
     },
     {
      "pi": "appiyānaṃ",
@@ -427,7 +449,8 @@
      "vi": "kẻ không thương",
      "sw": "cha kisichopendwa",
      "es": "de lo no querido",
-     "fr": "de ce qui n’est pas cher"
+     "fr": "de ce qui n’est pas cher",
+     "sv": "det man ogillar"
     },
     {
      "pi": "ca",
@@ -443,7 +466,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "dassanaṃ",
@@ -459,7 +483,8 @@
      "vi": "gặp, thấy",
      "sw": "kuona, akiona",
      "es": "ver, viendo",
-     "fr": "voir, voyant"
+     "fr": "voir, voyant",
+     "sv": "att se"
     }
    ],
    "en_literal": "Do not ever associate with the dear or with the not dear. Not seeing the dear is painful, and seeing the not dear.",
@@ -476,7 +501,8 @@
     "si": "ප්‍රිය දේට හෝ අප්‍රිය දේට කිසි දිනෙක නොඇලෙන්න. ප්‍රිය දේ නොදැකීම දුකකි; අප්‍රිය දේ දැකීම ද දුකකි.",
     "vi": "Chớ bao giờ gắn bó với người thương hay kẻ không thương. Không gặp người thương là khổ, gặp kẻ không thương cũng khổ.",
     "sw": "Usishikamane kamwe na kinachopendwa, wala na kisichopendwa. Kutokiona kinachopendwa huumiza, na kukiona kisichopendwa huumiza pia.",
-    "fr": "Ne t’attache jamais à ce qui est cher, ni à ce qui ne l’est pas. Ne pas voir ce qui est cher est douloureux, et voir ce qui ne l’est pas l’est aussi."
+    "fr": "Ne t’attache jamais à ce qui est cher, ni à ce qui ne l’est pas. Ne pas voir ce qui est cher est douloureux, et voir ce qui ne l’est pas l’est aussi.",
+    "sv": "Fäst dig aldrig vid det du håller kärt, och inte vid det du ogillar. Att inte se det kära är smärtsamt, och att se det man ogillar är också smärtsamt."
    },
    "tr_status": {
     "en": "draft",
@@ -489,7 +515,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -508,7 +535,8 @@
     "si": "dhammapada/si_dhp_210.mp3",
     "vi": "dhammapada/vi_dhp_210.mp3",
     "sw": "dhammapada/sw_dhp_210.mp3",
-    "fr": "dhammapada/fr_dhp_210.mp3"
+    "fr": "dhammapada/fr_dhp_210.mp3",
+    "sv": "dhammapada/sv_dhp_210.mp3"
    },
    "verified": false
   },
@@ -545,7 +573,8 @@
      "vi": "vì vậy",
      "sw": "kwa hiyo, basi",
      "es": "pues",
-     "fr": "donc"
+     "fr": "donc",
+     "sv": "därför"
     },
     {
      "pi": "piyaṃ",
@@ -561,7 +590,8 @@
      "vi": "được quý mến",
      "sw": "mpendwa, hupendwa",
      "es": "querido",
-     "fr": "cher"
+     "fr": "cher",
+     "sv": "kär"
     },
     {
      "pi": "na",
@@ -577,7 +607,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "kayirātha",
@@ -593,7 +624,8 @@
      "vi": "hãy tạo",
      "sw": "ajenge, afanye",
      "es": "debe hacerse",
-     "fr": "doit se faire (qu’il se fasse)"
+     "fr": "doit se faire (qu’il se fasse)",
+     "sv": "bör skapa"
     },
     {
      "pi": "piyāpāyo",
@@ -609,7 +641,8 @@
      "vi": "xa lìa điều thân yêu",
      "sw": "kupoteza kinachopendwa",
      "es": "perder lo querido",
-     "fr": "perdre ce qui est cher"
+     "fr": "perdre ce qui est cher",
+     "sv": "förlusten av det kära"
     },
     {
      "pi": "hi",
@@ -625,7 +658,8 @@
      "vi": "vì",
      "sw": "kwa maana",
      "es": "pues",
-     "fr": "car"
+     "fr": "car",
+     "sv": "för, ju"
     },
     {
      "pi": "pāpako",
@@ -641,7 +675,8 @@
      "vi": "xấu",
      "sw": "mbaya, wabaya",
      "es": "malos",
-     "fr": "mauvais"
+     "fr": "mauvais",
+     "sv": "dåliga, ond"
     },
     {
      "pi": "ganthā",
@@ -657,7 +692,8 @@
      "vi": "trói buộc",
      "sw": "vifungo",
      "es": "las ataduras",
-     "fr": "les liens"
+     "fr": "les liens",
+     "sv": "band, knutar"
     },
     {
      "pi": "tesaṃ",
@@ -673,7 +709,8 @@
      "vi": "nơi họ",
      "sw": "kwao",
      "es": "para ellos",
-     "fr": "pour eux"
+     "fr": "pour eux",
+     "sv": "för dem"
     },
     {
      "pi": "na",
@@ -689,7 +726,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "vijjanti",
@@ -705,7 +743,8 @@
      "vi": "có",
      "sw": "hupatikana, kuna",
      "es": "hay",
-     "fr": "il y a"
+     "fr": "il y a",
+     "sv": "finns"
     },
     {
      "pi": "yesaṃ",
@@ -721,7 +760,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye kwake",
      "es": "en quien, para quien",
-     "fr": "en qui, pour qui"
+     "fr": "en qui, pour qui",
+     "sv": "för vilken, för vilka"
     },
     {
      "pi": "natthi",
@@ -737,7 +777,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "piyāppiyaṃ",
@@ -753,7 +794,8 @@
      "vi": "thương và không thương",
      "sw": "kinachopendwa na kisichopendwa",
      "es": "lo querido y lo no querido",
-     "fr": "le cher et le déplaisant"
+     "fr": "le cher et le déplaisant",
+     "sv": "det kära och det man ogillar"
     }
    ],
    "en_literal": "Therefore one should not make anything dear, for separation from the dear is bad. Ties are not found for those for whom there is neither dear nor not dear.",
@@ -770,7 +812,8 @@
     "si": "එබැවින් කිසිවක් ප්‍රිය කොට නොගන්න; ප්‍රිය දෙයින් වෙන් වීම දුෂ්කර ය. ප්‍රිය දෙයක් හෝ අප්‍රිය දෙයක් නැති අයට බැඳීම් නැත.",
     "vi": "Vì vậy, chớ coi điều gì là thân yêu, vì xa lìa điều thân yêu là khổ. Ai không còn thương và không thương, người ấy không còn trói buộc.",
     "sw": "Kwa hiyo usikifanye chochote kuwa kipenzi, kwa maana kupoteza kinachopendwa ni vigumu. Hakuna vifungo kwa wale wasio na kinachopendwa wala kisichopendwa.",
-    "fr": "Ne tiens donc rien pour cher, car perdre ce qui est cher est pénible. Il n’est pas de liens pour ceux qui n’ont rien de cher ni rien de déplaisant."
+    "fr": "Ne tiens donc rien pour cher, car perdre ce qui est cher est pénible. Il n’est pas de liens pour ceux qui n’ont rien de cher ni rien de déplaisant.",
+    "sv": "Håll därför inget kärt, för det är svårt att förlora det man håller kärt. Inga band finns för dem som varken har något kärt eller något de ogillar."
    },
    "tr_status": {
     "en": "draft",
@@ -783,7 +826,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -802,7 +846,8 @@
     "si": "dhammapada/si_dhp_211.mp3",
     "vi": "dhammapada/vi_dhp_211.mp3",
     "sw": "dhammapada/sw_dhp_211.mp3",
-    "fr": "dhammapada/fr_dhp_211.mp3"
+    "fr": "dhammapada/fr_dhp_211.mp3",
+    "sv": "dhammapada/sv_dhp_211.mp3"
    },
    "verified": false
   },
@@ -844,7 +889,8 @@
      "vi": "từ thân yêu",
      "sw": "kutoka kwa kinachopendwa",
      "es": "de lo querido",
-     "fr": "de ce qui est cher"
+     "fr": "de ce qui est cher",
+     "sv": "ur det kära"
     },
     {
      "pi": "jāyatī",
@@ -860,7 +906,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "soko",
@@ -876,7 +923,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "piyato",
@@ -892,7 +940,8 @@
      "vi": "từ thân yêu",
      "sw": "kutoka kwa kinachopendwa",
      "es": "de lo querido",
-     "fr": "de ce qui est cher"
+     "fr": "de ce qui est cher",
+     "sv": "ur det kära"
     },
     {
      "pi": "jāyatī",
@@ -908,7 +957,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "bhayaṃ",
@@ -924,7 +974,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     },
     {
      "pi": "piyato",
@@ -940,7 +991,8 @@
      "vi": "từ thân yêu",
      "sw": "kutoka kwa kinachopendwa",
      "es": "de lo querido",
-     "fr": "de ce qui est cher"
+     "fr": "de ce qui est cher",
+     "sv": "ur det kära"
     },
     {
      "pi": "vippamuttassa",
@@ -957,7 +1009,8 @@
      "vi": "với người đã thoát khỏi",
      "sw": "kwa aliye huru",
      "es": "para quien está libre",
-     "fr": "pour qui est libéré"
+     "fr": "pour qui est libéré",
+     "sv": "för den som är fri"
     },
     {
      "pi": "natthi",
@@ -973,7 +1026,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "soko",
@@ -989,7 +1043,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "kuto",
@@ -1005,7 +1060,8 @@
      "vi": "từ đâu",
      "sw": "kutoka wapi",
      "es": "cómo, de dónde",
-     "fr": "d’où"
+     "fr": "d’où",
+     "sv": "varifrån"
     },
     {
      "pi": "bhayaṃ",
@@ -1021,7 +1077,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     }
    ],
    "en_literal": "From what is dear arises sorrow; from what is dear arises fear. For one freed from what is dear there is no sorrow; whence fear?",
@@ -1038,7 +1095,8 @@
     "si": "ප්‍රිය දේ නිසා ශෝකය හටගනී; ප්‍රිය දේ නිසා බිය හටගනී. ප්‍රිය දෙයින් මිදුණු කෙනෙකුට ශෝකයක් නැත; එසේ නම් බියක් කොයින් ද?",
     "vi": "Thân yêu sinh sầu muộn, thân yêu sinh sợ hãi. Ai thoát khỏi thân yêu, không còn sầu muộn, sợ hãi từ đâu đến?",
     "sw": "Kutoka kwa kinachopendwa huzuka huzuni; kutoka kwa kinachopendwa huzuka hofu. Kwa aliye huru kutoka kwa kinachopendwa hakuna huzuni, basi hofu ingetoka wapi?",
-    "fr": "De ce qui est cher naît le chagrin ; de ce qui est cher naît la peur. Pour qui est libéré de ce qui est cher, il n’est pas de chagrin ; d’où viendrait la peur ?"
+    "fr": "De ce qui est cher naît le chagrin ; de ce qui est cher naît la peur. Pour qui est libéré de ce qui est cher, il n’est pas de chagrin ; d’où viendrait la peur ?",
+    "sv": "Ur det kära föds sorg, ur det kära föds rädsla. Den som är fri från det kära har ingen sorg; varifrån skulle då rädslan komma?"
    },
    "tr_status": {
     "en": "draft",
@@ -1051,7 +1109,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1070,7 +1129,8 @@
     "si": "dhammapada/si_dhp_212.mp3",
     "vi": "dhammapada/vi_dhp_212.mp3",
     "sw": "dhammapada/sw_dhp_212.mp3",
-    "fr": "dhammapada/fr_dhp_212.mp3"
+    "fr": "dhammapada/fr_dhp_212.mp3",
+    "sv": "dhammapada/sv_dhp_212.mp3"
    },
    "verified": false
   },
@@ -1107,7 +1167,8 @@
      "vi": "từ luyến ái",
      "sw": "kutoka kwa mapenzi",
      "es": "del afecto",
-     "fr": "de l’affection"
+     "fr": "de l’affection",
+     "sv": "ur tillgivenhet"
     },
     {
      "pi": "jāyatī",
@@ -1123,7 +1184,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "soko",
@@ -1139,7 +1201,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "pemato",
@@ -1155,7 +1218,8 @@
      "vi": "từ luyến ái",
      "sw": "kutoka kwa mapenzi",
      "es": "del afecto",
-     "fr": "de l’affection"
+     "fr": "de l’affection",
+     "sv": "ur tillgivenhet"
     },
     {
      "pi": "jāyatī",
@@ -1171,7 +1235,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "bhayaṃ",
@@ -1187,7 +1252,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     },
     {
      "pi": "pemato",
@@ -1203,7 +1269,8 @@
      "vi": "từ luyến ái",
      "sw": "kutoka kwa mapenzi",
      "es": "del afecto",
-     "fr": "de l’affection"
+     "fr": "de l’affection",
+     "sv": "ur tillgivenhet"
     },
     {
      "pi": "vippamuttassa",
@@ -1220,7 +1287,8 @@
      "vi": "với người đã thoát khỏi",
      "sw": "kwa aliye huru",
      "es": "para quien está libre",
-     "fr": "pour qui est libéré"
+     "fr": "pour qui est libéré",
+     "sv": "för den som är fri"
     },
     {
      "pi": "natthi",
@@ -1236,7 +1304,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "soko",
@@ -1252,7 +1321,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "kuto",
@@ -1268,7 +1338,8 @@
      "vi": "từ đâu",
      "sw": "kutoka wapi",
      "es": "cómo, de dónde",
-     "fr": "d’où"
+     "fr": "d’où",
+     "sv": "varifrån"
     },
     {
      "pi": "bhayaṃ",
@@ -1284,7 +1355,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     }
    ],
    "en_literal": "From affection arises sorrow; from affection arises fear. For one freed from affection there is no sorrow; whence fear?",
@@ -1301,7 +1373,8 @@
     "si": "ස්නේහය නිසා ශෝකය හටගනී; ස්නේහය නිසා බිය හටගනී. ස්නේහයෙන් මිදුණු කෙනෙකුට ශෝකයක් නැත; එසේ නම් බියක් කොයින් ද?",
     "vi": "Luyến ái sinh sầu muộn, luyến ái sinh sợ hãi. Ai thoát khỏi luyến ái, không còn sầu muộn, sợ hãi từ đâu đến?",
     "sw": "Kutoka kwa mapenzi huzuka huzuni; kutoka kwa mapenzi huzuka hofu. Kwa aliye huru kutoka kwa mapenzi hakuna huzuni, basi hofu ingetoka wapi?",
-    "fr": "De l’affection naît le chagrin ; de l’affection naît la peur. Pour qui est libéré de l’affection, il n’est pas de chagrin ; d’où viendrait la peur ?"
+    "fr": "De l’affection naît le chagrin ; de l’affection naît la peur. Pour qui est libéré de l’affection, il n’est pas de chagrin ; d’où viendrait la peur ?",
+    "sv": "Ur tillgivenhet föds sorg, ur tillgivenhet föds rädsla. Den som är fri från tillgivenhet har ingen sorg; varifrån skulle då rädslan komma?"
    },
    "tr_status": {
     "en": "draft",
@@ -1314,7 +1387,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1333,7 +1407,8 @@
     "si": "dhammapada/si_dhp_213.mp3",
     "vi": "dhammapada/vi_dhp_213.mp3",
     "sw": "dhammapada/sw_dhp_213.mp3",
-    "fr": "dhammapada/fr_dhp_213.mp3"
+    "fr": "dhammapada/fr_dhp_213.mp3",
+    "sv": "dhammapada/sv_dhp_213.mp3"
    },
    "verified": false
   },
@@ -1370,7 +1445,8 @@
      "vi": "từ ưa thích",
      "sw": "kutoka kwa raha",
      "es": "del deleite",
-     "fr": "de l’attrait du plaisir"
+     "fr": "de l’attrait du plaisir",
+     "sv": "ur välbehag"
     },
     {
      "pi": "jāyatī",
@@ -1386,7 +1462,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "soko",
@@ -1402,7 +1479,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "ratiyā",
@@ -1418,7 +1496,8 @@
      "vi": "từ ưa thích",
      "sw": "kutoka kwa raha",
      "es": "del deleite",
-     "fr": "de l’attrait du plaisir"
+     "fr": "de l’attrait du plaisir",
+     "sv": "ur välbehag"
     },
     {
      "pi": "jāyatī",
@@ -1434,7 +1513,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "bhayaṃ",
@@ -1450,7 +1530,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     },
     {
      "pi": "ratiyā",
@@ -1466,7 +1547,8 @@
      "vi": "từ ưa thích",
      "sw": "kutoka kwa raha",
      "es": "del deleite",
-     "fr": "de l’attrait du plaisir"
+     "fr": "de l’attrait du plaisir",
+     "sv": "ur välbehag"
     },
     {
      "pi": "vippamuttassa",
@@ -1483,7 +1565,8 @@
      "vi": "với người đã thoát khỏi",
      "sw": "kwa aliye huru",
      "es": "para quien está libre",
-     "fr": "pour qui est libéré"
+     "fr": "pour qui est libéré",
+     "sv": "för den som är fri"
     },
     {
      "pi": "natthi",
@@ -1499,7 +1582,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "soko",
@@ -1515,7 +1599,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "kuto",
@@ -1531,7 +1616,8 @@
      "vi": "từ đâu",
      "sw": "kutoka wapi",
      "es": "cómo, de dónde",
-     "fr": "d’où"
+     "fr": "d’où",
+     "sv": "varifrån"
     },
     {
      "pi": "bhayaṃ",
@@ -1547,7 +1633,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     }
    ],
    "en_literal": "From delight arises sorrow; from delight arises fear. For one freed from delight there is no sorrow; whence fear?",
@@ -1564,7 +1651,8 @@
     "si": "ඇල්ම නිසා ශෝකය හටගනී; ඇල්ම නිසා බිය හටගනී. ඇල්මෙන් මිදුණු කෙනෙකුට ශෝකයක් නැත; එසේ නම් බියක් කොයින් ද?",
     "vi": "Ưa thích sinh sầu muộn, ưa thích sinh sợ hãi. Ai thoát khỏi ưa thích, không còn sầu muộn, sợ hãi từ đâu đến?",
     "sw": "Kutoka kwa raha huzuka huzuni; kutoka kwa raha huzuka hofu. Kwa aliye huru kutoka kwa raha hakuna huzuni, basi hofu ingetoka wapi?",
-    "fr": "De l’attrait du plaisir naît le chagrin ; de l’attrait du plaisir naît la peur. Pour qui est libéré de l’attrait du plaisir, il n’est pas de chagrin ; d’où viendrait la peur ?"
+    "fr": "De l’attrait du plaisir naît le chagrin ; de l’attrait du plaisir naît la peur. Pour qui est libéré de l’attrait du plaisir, il n’est pas de chagrin ; d’où viendrait la peur ?",
+    "sv": "Ur välbehag föds sorg, ur välbehag föds rädsla. Den som är fri från välbehag har ingen sorg; varifrån skulle då rädslan komma?"
    },
    "tr_status": {
     "en": "draft",
@@ -1577,7 +1665,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1596,7 +1685,8 @@
     "si": "dhammapada/si_dhp_214.mp3",
     "vi": "dhammapada/vi_dhp_214.mp3",
     "sw": "dhammapada/sw_dhp_214.mp3",
-    "fr": "dhammapada/fr_dhp_214.mp3"
+    "fr": "dhammapada/fr_dhp_214.mp3",
+    "sv": "dhammapada/sv_dhp_214.mp3"
    },
    "verified": false
   },
@@ -1633,7 +1723,8 @@
      "vi": "từ dục lạc",
      "sw": "kutoka kwa tamaa za hisia",
      "es": "del deseo sensual",
-     "fr": "du désir sensuel"
+     "fr": "du désir sensuel",
+     "sv": "ur sinnligt begär"
     },
     {
      "pi": "jāyatī",
@@ -1649,7 +1740,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "soko",
@@ -1665,7 +1757,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "kāmato",
@@ -1681,7 +1774,8 @@
      "vi": "từ dục lạc",
      "sw": "kutoka kwa tamaa za hisia",
      "es": "del deseo sensual",
-     "fr": "du désir sensuel"
+     "fr": "du désir sensuel",
+     "sv": "ur sinnligt begär"
     },
     {
      "pi": "jāyatī",
@@ -1697,7 +1791,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "bhayaṃ",
@@ -1713,7 +1808,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     },
     {
      "pi": "kāmato",
@@ -1729,7 +1825,8 @@
      "vi": "từ dục lạc",
      "sw": "kutoka kwa tamaa za hisia",
      "es": "del deseo sensual",
-     "fr": "du désir sensuel"
+     "fr": "du désir sensuel",
+     "sv": "ur sinnligt begär"
     },
     {
      "pi": "vippamuttassa",
@@ -1746,7 +1843,8 @@
      "vi": "với người đã thoát khỏi",
      "sw": "kwa aliye huru",
      "es": "para quien está libre",
-     "fr": "pour qui est libéré"
+     "fr": "pour qui est libéré",
+     "sv": "för den som är fri"
     },
     {
      "pi": "natthi",
@@ -1762,7 +1860,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "soko",
@@ -1778,7 +1877,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "kuto",
@@ -1794,7 +1894,8 @@
      "vi": "từ đâu",
      "sw": "kutoka wapi",
      "es": "cómo, de dónde",
-     "fr": "d’où"
+     "fr": "d’où",
+     "sv": "varifrån"
     },
     {
      "pi": "bhayaṃ",
@@ -1810,7 +1911,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     }
    ],
    "en_literal": "From sensual desire arises sorrow; from sensual desire arises fear. For one freed from sensual desire there is no sorrow; whence fear?",
@@ -1827,7 +1929,8 @@
     "si": "කාමය නිසා ශෝකය හටගනී; කාමය නිසා බිය හටගනී. කාමයෙන් මිදුණු කෙනෙකුට ශෝකයක් නැත; එසේ නම් බියක් කොයින් ද?",
     "vi": "Dục lạc sinh sầu muộn, dục lạc sinh sợ hãi. Ai thoát khỏi dục lạc, không còn sầu muộn, sợ hãi từ đâu đến?",
     "sw": "Kutoka kwa tamaa za hisia huzuka huzuni; kutoka kwa tamaa za hisia huzuka hofu. Kwa aliye huru kutoka kwa tamaa za hisia hakuna huzuni, basi hofu ingetoka wapi?",
-    "fr": "Du désir sensuel naît le chagrin ; du désir sensuel naît la peur. Pour qui est libéré du désir sensuel, il n’est pas de chagrin ; d’où viendrait la peur ?"
+    "fr": "Du désir sensuel naît le chagrin ; du désir sensuel naît la peur. Pour qui est libéré du désir sensuel, il n’est pas de chagrin ; d’où viendrait la peur ?",
+    "sv": "Ur sinnligt begär föds sorg, ur sinnligt begär föds rädsla. Den som är fri från sinnligt begär har ingen sorg; varifrån skulle då rädslan komma?"
    },
    "tr_status": {
     "en": "draft",
@@ -1840,7 +1943,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1859,7 +1963,8 @@
     "si": "dhammapada/si_dhp_215.mp3",
     "vi": "dhammapada/vi_dhp_215.mp3",
     "sw": "dhammapada/sw_dhp_215.mp3",
-    "fr": "dhammapada/fr_dhp_215.mp3"
+    "fr": "dhammapada/fr_dhp_215.mp3",
+    "sv": "dhammapada/sv_dhp_215.mp3"
    },
    "verified": false
   },
@@ -1901,7 +2006,8 @@
      "vi": "từ ái dục",
      "sw": "kutoka kwa kiu ya tamaa",
      "es": "del ansia",
-     "fr": "de la soif"
+     "fr": "de la soif",
+     "sv": "ur törst"
     },
     {
      "pi": "jāyatī",
@@ -1917,7 +2023,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "soko",
@@ -1933,7 +2040,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "taṇhāya",
@@ -1949,7 +2057,8 @@
      "vi": "từ ái dục",
      "sw": "kutoka kwa kiu ya tamaa",
      "es": "del ansia",
-     "fr": "de la soif"
+     "fr": "de la soif",
+     "sv": "ur törst"
     },
     {
      "pi": "jāyatī",
@@ -1965,7 +2074,8 @@
      "vi": "sinh khởi",
      "sw": "huzuka, hutokea",
      "es": "surge",
-     "fr": "naît, surgit"
+     "fr": "naît, surgit",
+     "sv": "uppstår"
     },
     {
      "pi": "bhayaṃ",
@@ -1981,7 +2091,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     },
     {
      "pi": "taṇhāya",
@@ -1997,7 +2108,8 @@
      "vi": "từ ái dục",
      "sw": "kutoka kwa kiu ya tamaa",
      "es": "del ansia",
-     "fr": "de la soif"
+     "fr": "de la soif",
+     "sv": "ur törst"
     },
     {
      "pi": "vippamuttassa",
@@ -2014,7 +2126,8 @@
      "vi": "với người đã thoát khỏi",
      "sw": "kwa aliye huru",
      "es": "para quien está libre",
-     "fr": "pour qui est libéré"
+     "fr": "pour qui est libéré",
+     "sv": "för den som är fri"
     },
     {
      "pi": "natthi",
@@ -2030,7 +2143,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "soko",
@@ -2046,7 +2160,8 @@
      "vi": "sầu muộn",
      "sw": "huzuni",
      "es": "la pena",
-     "fr": "le chagrin"
+     "fr": "le chagrin",
+     "sv": "sorg"
     },
     {
      "pi": "kuto",
@@ -2062,7 +2177,8 @@
      "vi": "từ đâu",
      "sw": "kutoka wapi",
      "es": "cómo, de dónde",
-     "fr": "d’où"
+     "fr": "d’où",
+     "sv": "varifrån"
     },
     {
      "pi": "bhayaṃ",
@@ -2078,7 +2194,8 @@
      "vi": "sợ hãi",
      "sw": "hofu",
      "es": "el miedo",
-     "fr": "la peur"
+     "fr": "la peur",
+     "sv": "rädsla"
     }
    ],
    "en_literal": "From craving arises sorrow; from craving arises fear. For one freed from craving there is no sorrow; whence fear?",
@@ -2095,7 +2212,8 @@
     "si": "තණ්හාව නිසා ශෝකය හටගනී; තණ්හාව නිසා බිය හටගනී. තණ්හාවෙන් මිදුණු කෙනෙකුට ශෝකයක් නැත; එසේ නම් බියක් කොයින් ද?",
     "vi": "Ái dục sinh sầu muộn, ái dục sinh sợ hãi. Ai thoát khỏi ái dục, không còn sầu muộn, sợ hãi từ đâu đến?",
     "sw": "Kutoka kwa kiu ya tamaa huzuka huzuni; kutoka kwa kiu ya tamaa huzuka hofu. Kwa aliye huru kutoka kwa kiu ya tamaa hakuna huzuni, basi hofu ingetoka wapi?",
-    "fr": "De la soif naît le chagrin ; de la soif naît la peur. Pour qui est libéré de la soif, il n’est pas de chagrin ; d’où viendrait la peur ?"
+    "fr": "De la soif naît le chagrin ; de la soif naît la peur. Pour qui est libéré de la soif, il n’est pas de chagrin ; d’où viendrait la peur ?",
+    "sv": "Ur törst föds sorg, ur törst föds rädsla. Den som är fri från törst har ingen sorg; varifrån skulle då rädslan komma?"
    },
    "tr_status": {
     "en": "draft",
@@ -2108,7 +2226,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2123,6 +2242,13 @@
      "type": "term",
      "text": "“Kiu ya tamaa” ni tafsiri ya taṇhā, neno linalomaanisha “kiu”: tamaa isiyotosheka inayoleta kuzaliwa upya na mateso.",
      "basis": "msamiati wa mradi (glossary)",
+     "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Törst” återger taṇhā: det omättliga begäret som leder till ny födelse och till lidande.",
+     "basis": "projektets ordlista",
      "by": "draft"
     }
    ],
@@ -2142,7 +2268,8 @@
     "si": "dhammapada/si_dhp_216.mp3",
     "vi": "dhammapada/vi_dhp_216.mp3",
     "sw": "dhammapada/sw_dhp_216.mp3",
-    "fr": "dhammapada/fr_dhp_216.mp3"
+    "fr": "dhammapada/fr_dhp_216.mp3",
+    "sv": "dhammapada/sv_dhp_216.mp3"
    },
    "verified": false
   },
@@ -2179,7 +2306,8 @@
      "vi": "đầy đủ giới hạnh và chánh kiến",
      "sw": "aliyekamilika katika maadili na ufahamu",
      "es": "completo en virtud y visión",
-     "fr": "accompli en vertu et en vision juste"
+     "fr": "accompli en vertu et en vision juste",
+     "sv": "fulländad i dygd och insikt"
     },
     {
      "pi": "dhammaṭṭhaṃ",
@@ -2195,7 +2323,8 @@
      "vi": "vững trú trong Pháp",
      "sw": "imara katika Dhamma",
      "es": "firme en el Dhamma",
-     "fr": "ferme dans le Dhamma"
+     "fr": "ferme dans le Dhamma",
+     "sv": "som står fast i Dhamma"
     },
     {
      "pi": "saccavedinaṃ",
@@ -2211,7 +2340,8 @@
      "vi": "nói lời chân thật",
      "sw": "mkweli",
      "es": "veraz",
-     "fr": "véridique"
+     "fr": "véridique",
+     "sv": "som talar sanning"
     },
     {
      "pi": "attano",
@@ -2228,7 +2358,8 @@
      "vi": "của chính mình",
      "sw": "yake mwenyewe",
      "es": "propio, de sí mismo",
-     "fr": "propre, de soi-même"
+     "fr": "propre, de soi-même",
+     "sv": "sin egen, sina egna"
     },
     {
      "pi": "kamma",
@@ -2244,7 +2375,8 @@
      "vi": "việc (của mình)",
      "sw": "kazi",
      "es": "la tarea",
-     "fr": "la tâche"
+     "fr": "la tâche",
+     "sv": "arbete"
     },
     {
      "pi": "kubbānaṃ",
@@ -2260,7 +2392,8 @@
      "vi": "làm",
      "sw": "wakitenda, akifanya",
      "es": "haciendo",
-     "fr": "faisant, commettant"
+     "fr": "faisant, commettant",
+     "sv": "som gör"
     },
     {
      "pi": "taṃ",
@@ -2276,7 +2409,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "jano",
@@ -2292,7 +2426,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     },
     {
      "pi": "kurute",
@@ -2308,7 +2443,8 @@
      "vi": "làm cho",
      "sw": "hufanya",
      "es": "hace",
-     "fr": "rend, fait"
+     "fr": "rend, fait",
+     "sv": "gör"
     },
     {
      "pi": "piyaṃ",
@@ -2324,7 +2460,8 @@
      "vi": "được quý mến",
      "sw": "mpendwa, hupendwa",
      "es": "querido",
-     "fr": "cher"
+     "fr": "cher",
+     "sv": "kär"
     }
    ],
    "en_literal": "One endowed with virtue and vision, established in the Dhamma, speaking the truth, doing his own work: people hold him dear.",
@@ -2341,7 +2478,8 @@
     "si": "සීලයෙන් හා අවබෝධයෙන් සම්පූර්ණ වූ, ධර්මයෙහි පිහිටි, සත්‍යවාදී, තමාගේ කටයුතු ඉටු කරන තැනැත්තාට මිනිස්සු ප්‍රිය කරති.",
     "vi": "Người đầy đủ giới hạnh và chánh kiến, vững trú trong Pháp, nói lời chân thật, làm tròn việc của mình — người đời đều quý mến người ấy.",
     "sw": "Yule aliyekamilika katika maadili na ufahamu, imara katika Dhamma, mkweli, na anayefanya kazi yake mwenyewe: watu humpenda mtu kama huyo.",
-    "fr": "Celui qui est accompli en vertu et en vision juste, ferme dans le Dhamma, véridique, et qui accomplit sa propre tâche : les gens tiennent un tel être pour cher."
+    "fr": "Celui qui est accompli en vertu et en vision juste, ferme dans le Dhamma, véridique, et qui accomplit sa propre tâche : les gens tiennent un tel être pour cher.",
+    "sv": "Den som är fulländad i dygd och insikt, står fast i Dhamma, talar sanning och gör sitt eget arbete – en sådan människa är kär för andra."
    },
    "tr_status": {
     "en": "draft",
@@ -2354,7 +2492,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2373,7 +2512,8 @@
     "si": "dhammapada/si_dhp_217.mp3",
     "vi": "dhammapada/vi_dhp_217.mp3",
     "sw": "dhammapada/sw_dhp_217.mp3",
-    "fr": "dhammapada/fr_dhp_217.mp3"
+    "fr": "dhammapada/fr_dhp_217.mp3",
+    "sv": "dhammapada/sv_dhp_217.mp3"
    },
    "verified": false
   },
@@ -2415,7 +2555,8 @@
      "vi": "khát khao",
      "sw": "anayetamani",
      "es": "quien anhela",
-     "fr": "qui aspire"
+     "fr": "qui aspire",
+     "sv": "hos vilken längtan har väckts"
     },
     {
      "pi": "anakkhāte",
@@ -2431,7 +2572,8 @@
      "vi": "điều không thể nói bằng lời (Niết-bàn)",
      "sw": "kile kisichoweza kuelezwa kwa maneno (Nibbāna)",
      "es": "lo que no puede expresarse con palabras (el Nibbāna)",
-     "fr": "à l’inexprimable (le Nibbāna)"
+     "fr": "à l’inexprimable (le Nibbāna)",
+     "sv": "efter det outsägliga"
     },
     {
      "pi": "manasā",
@@ -2448,7 +2590,8 @@
      "vi": "bằng tâm",
      "sw": "kwa moyo",
      "es": "con la mente",
-     "fr": "par l’esprit"
+     "fr": "par l’esprit",
+     "sv": "av sinnet"
     },
     {
      "pi": "ca",
@@ -2464,7 +2607,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "phuṭo",
@@ -2480,7 +2624,8 @@
      "vi": "thấm nhuần",
      "sw": "umejaa",
      "es": "llena",
-     "fr": "pénétré"
+     "fr": "pénétré",
+     "sv": "uppfylld"
     },
     {
      "pi": "siyā",
@@ -2496,7 +2641,8 @@
      "vi": "là, sẽ là",
      "sw": "angekuwa, awe",
      "es": "sería, estaría",
-     "fr": "serait"
+     "fr": "serait",
+     "sv": "skulle vara"
     },
     {
      "pi": "kāmesu",
@@ -2513,7 +2659,8 @@
      "vi": "trong dục lạc",
      "sw": "na anasa za hisia",
      "es": "a los placeres sensuales",
-     "fr": "aux plaisirs des sens"
+     "fr": "aux plaisirs des sens",
+     "sv": "vid sinnenas njutningar"
     },
     {
      "pi": "ca",
@@ -2529,7 +2676,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "appaṭibaddhacitto",
@@ -2545,7 +2693,8 @@
      "vi": "tâm không bị trói buộc",
      "sw": "ambaye moyo wake haufungwi",
      "es": "sin estar atado (de mente)",
-     "fr": "dont l’esprit n’est pas lié"
+     "fr": "dont l’esprit n’est pas lié",
+     "sv": "vars sinne inte är bundet"
     },
     {
      "pi": "uddhaṃsoto",
@@ -2561,7 +2710,8 @@
      "vi": "bậc đi ngược dòng",
      "sw": "anayepanda juu ya mkondo",
      "es": "el que va contra la corriente",
-     "fr": "celui qui remonte le courant"
+     "fr": "celui qui remonte le courant",
+     "sv": "den som går mot strömmen"
     },
     {
      "pi": "iti",
@@ -2577,7 +2727,8 @@
      "vi": "như vậy",
      "sw": "hivyo, hivi",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så, således"
     },
     {
      "pi": "vuccati",
@@ -2593,7 +2744,8 @@
      "vi": "được gọi là",
      "sw": "huitwa",
      "es": "es llamado",
-     "fr": "est appelé"
+     "fr": "est appelé",
+     "sv": "kallas"
     }
    ],
    "en_literal": "One in whom desire for the inexpressible has arisen, who is pervaded by mind, whose mind is not bound to sensual pleasures, is called 'one going upstream'.",
@@ -2610,7 +2762,8 @@
     "si": "වචනයෙන් කිව නොහැකි දෙයට (නිවනට) කැමැත්ත උපදවා, එයින් සිත පිරී, කාමයන්ට නොබැඳුණු තැනැත්තා “උඩු ගං බලා යන්නා” යැයි කියනු ලැබේ.",
     "vi": "Ai khát khao điều không thể nói bằng lời, tâm thấm nhuần điều ấy, không bị trói buộc trong dục lạc, người ấy được gọi là “bậc đi ngược dòng”.",
     "sw": "Yule anayetamani kile kisichoweza kuelezwa kwa maneno, ambaye moyo wake umejaa hilo na haufungwi na anasa za hisia, huitwa “anayepanda juu ya mkondo”.",
-    "fr": "Celui qui aspire à l’inexprimable, dont l’esprit en est pénétré et n’est pas lié aux plaisirs des sens, est appelé « celui qui remonte le courant »."
+    "fr": "Celui qui aspire à l’inexprimable, dont l’esprit en est pénétré et n’est pas lié aux plaisirs des sens, est appelé « celui qui remonte le courant ».",
+    "sv": "Den som längtar efter det outsägliga, vars sinne är uppfyllt av det och inte bundet vid sinnenas njutningar, kallas ”den som går mot strömmen”."
    },
    "tr_status": {
     "en": "draft",
@@ -2623,7 +2776,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2667,6 +2821,13 @@
      "text": "Kwa mujibu wa maelezo ya kale, “kisichoweza kuelezwa kwa maneno” ni Nibbāna, na “anayepanda juu ya mkondo” ni mfuasi aliyefikia hatua ya tatu ya njia tukufu (anāgāmī).",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "Enligt kommentaren är ”det outsägliga” Nibbāna, och ”den som går mot strömmen” är lärjungen som har nått det tredje steget på den ädla vägen (anāgāmī).",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -2685,7 +2846,8 @@
     "si": "dhammapada/si_dhp_218.mp3",
     "vi": "dhammapada/vi_dhp_218.mp3",
     "sw": "dhammapada/sw_dhp_218.mp3",
-    "fr": "dhammapada/fr_dhp_218.mp3"
+    "fr": "dhammapada/fr_dhp_218.mp3",
+    "sv": "dhammapada/sv_dhp_218.mp3"
    },
    "verified": false
   },
@@ -2722,7 +2884,8 @@
      "vi": "đi xa lâu ngày",
      "sw": "aliyekuwa mbali kwa muda mrefu",
      "es": "que ha estado fuera mucho tiempo",
-     "fr": "longtemps absent"
+     "fr": "longtemps absent",
+     "sv": "länge borta"
     },
     {
      "pi": "purisaṃ",
@@ -2738,7 +2901,8 @@
      "vi": "người",
      "sw": "mtu",
      "es": "una persona, alguien",
-     "fr": "une personne, quelqu’un"
+     "fr": "une personne, quelqu’un",
+     "sv": "en människa, en man"
     },
     {
      "pi": "dūrato",
@@ -2754,7 +2918,8 @@
      "vi": "từ xa",
      "sw": "kutoka mbali",
      "es": "de lejos",
-     "fr": "de loin"
+     "fr": "de loin",
+     "sv": "från fjärran, på långt håll"
     },
     {
      "pi": "sotthiṃ",
@@ -2770,7 +2935,8 @@
      "vi": "bình an",
      "sw": "salama",
      "es": "a salvo",
-     "fr": "sain et sauf"
+     "fr": "sain et sauf",
+     "sv": "välbehållen"
     },
     {
      "pi": "āgataṃ",
@@ -2786,7 +2952,8 @@
      "vi": "hãy đến",
      "sw": "njoo, njooni",
      "es": "ven, venid",
-     "fr": "venez, viens"
+     "fr": "venez, viens",
+     "sv": "kom, som har kommit"
     },
     {
      "pi": "ñātimittā",
@@ -2802,7 +2969,8 @@
      "vi": "bà con, bạn bè",
      "sw": "jamaa na marafiki",
      "es": "la familia y los amigos",
-     "fr": "parents et amis"
+     "fr": "parents et amis",
+     "sv": "släktingar och vänner"
     },
     {
      "pi": "suhajjā",
@@ -2818,7 +2986,8 @@
      "vi": "những người thương mến",
      "sw": "wanaomtakia mema",
      "es": "los que le quieren bien",
-     "fr": "les proches (qui lui veulent du bien)"
+     "fr": "les proches (qui lui veulent du bien)",
+     "sv": "de som vill en väl"
     },
     {
      "pi": "ca",
@@ -2834,7 +3003,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "abhinandanti",
@@ -2850,7 +3020,8 @@
      "vi": "vui mừng đón tiếp",
      "sw": "humkaribisha",
      "es": "le dan la bienvenida",
-     "fr": "accueillent"
+     "fr": "accueillent",
+     "sv": "välkomnar"
     },
     {
      "pi": "āgataṃ",
@@ -2866,7 +3037,8 @@
      "vi": "người trở về",
      "sw": "aliyerudi",
      "es": "al que llega",
-     "fr": "celui qui revient"
+     "fr": "celui qui revient",
+     "sv": "den som har kommit"
     }
    ],
    "en_literal": "When a man long absent has come back safely from afar, relatives, friends and well-wishers welcome him who has come.",
@@ -2883,7 +3055,8 @@
     "si": "දිගු කලක් ඈත පෙදෙසක සිට යමෙක් සුවසේ ආපසු නිවසට පැමිණි විට, ඥාතීන්, මිතුරන් හා හිතවත්තු ඔහු සතුටින් පිළිගනිති.",
     "vi": "Khi một người đi xa lâu ngày trở về bình an, bà con, bạn bè và những người thương mến đều vui mừng đón tiếp.",
     "sw": "Mtu aliyekuwa mbali kwa muda mrefu anaporudi nyumbani salama kutoka mbali, jamaa, marafiki na wanaomtakia mema humkaribisha.",
-    "fr": "Quand quelqu’un longtemps absent revient sain et sauf de loin, parents, amis et proches l’accueillent à son retour."
+    "fr": "Quand quelqu’un longtemps absent revient sain et sauf de loin, parents, amis et proches l’accueillent à son retour.",
+    "sv": "När någon som länge har varit borta kommer hem välbehållen från fjärran, välkomnas den av släktingar, vänner och alla som vill den väl."
    },
    "tr_status": {
     "en": "draft",
@@ -2896,7 +3069,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2915,7 +3089,8 @@
     "si": "dhammapada/si_dhp_219.mp3",
     "vi": "dhammapada/vi_dhp_219.mp3",
     "sw": "dhammapada/sw_dhp_219.mp3",
-    "fr": "dhammapada/fr_dhp_219.mp3"
+    "fr": "dhammapada/fr_dhp_219.mp3",
+    "sv": "dhammapada/sv_dhp_219.mp3"
    },
    "verified": false
   },
@@ -2952,7 +3127,8 @@
      "vi": "cũng vậy",
      "sw": "ndivyo, hivyo",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så"
     },
     {
      "pi": "eva",
@@ -2968,7 +3144,8 @@
      "vi": "chính, ngay",
      "sw": "tu, hasa",
      "es": "solo, mismo",
-     "fr": "seulement, même"
+     "fr": "seulement, même",
+     "sv": "just"
     },
     {
      "pi": "katapuññaṃ",
@@ -2984,7 +3161,8 @@
      "vi": "người làm điều lành",
      "sw": "aliyetenda mema",
      "es": "quien ha obrado bien",
-     "fr": "celui qui a fait le bien"
+     "fr": "celui qui a fait le bien",
+     "sv": "den som har gjort gott"
     },
     {
      "pi": "pi",
@@ -3000,7 +3178,8 @@
      "vi": "cũng",
      "sw": "pia",
      "es": "también",
-     "fr": "aussi"
+     "fr": "aussi",
+     "sv": "också"
     },
     {
      "pi": "asmā",
@@ -3016,7 +3195,8 @@
      "vi": "từ (đời) này",
      "sw": "kutoka hii",
      "es": "de este (mundo)",
-     "fr": "de ce (monde)"
+     "fr": "de ce (monde)",
+     "sv": "från denna"
     },
     {
      "pi": "lokā",
@@ -3032,7 +3212,8 @@
      "vi": "thế gian, đời",
      "sw": "dunia, ulimwengu",
      "es": "el mundo",
-     "fr": "le monde"
+     "fr": "le monde",
+     "sv": "värld"
     },
     {
      "pi": "paraṃ",
@@ -3048,7 +3229,8 @@
      "vi": "sang đời sau",
      "sw": "kwenda ile ijayo",
      "es": "al siguiente",
-     "fr": "à l’autre"
+     "fr": "à l’autre",
+     "sv": "till nästa (värld)"
     },
     {
      "pi": "gataṃ",
@@ -3064,7 +3246,8 @@
      "vi": "đã đi đến",
      "sw": "aliyekwenda, aliyefikia",
      "es": "ido, llegado",
-     "fr": "parvenu, allé"
+     "fr": "parvenu, allé",
+     "sv": "som har gått till"
     },
     {
      "pi": "puññāni",
@@ -3080,7 +3263,8 @@
      "vi": "phước báu",
      "sw": "matendo mema",
      "es": "las buenas acciones (los méritos)",
-     "fr": "les bonnes actions (les mérites)"
+     "fr": "les bonnes actions (les mérites)",
+     "sv": "goda gärningar"
     },
     {
      "pi": "paṭigaṇhanti",
@@ -3096,7 +3280,8 @@
      "vi": "đón tiếp",
      "sw": "humpokea, humkaribisha",
      "es": "reciben",
-     "fr": "accueillent"
+     "fr": "accueillent",
+     "sv": "tar emot"
     },
     {
      "pi": "piyaṃ",
@@ -3112,7 +3297,8 @@
      "vi": "người thân",
      "sw": "mpendwa",
      "es": "a un ser querido",
-     "fr": "un être cher"
+     "fr": "un être cher",
+     "sv": "en kär anhörig"
     },
     {
      "pi": "ñātī",
@@ -3128,7 +3314,8 @@
      "vi": "họ hàng thân thích",
      "sw": "ndugu, jamaa",
      "es": "los parientes",
-     "fr": "les parents (la famille)"
+     "fr": "les parents (la famille)",
+     "sv": "släktingar"
     },
     {
      "pi": "iva",
@@ -3144,7 +3331,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "āgataṃ",
@@ -3160,7 +3348,8 @@
      "vi": "trở về",
      "sw": "aliyerudi",
      "es": "que llega",
-     "fr": "qui arrive"
+     "fr": "qui arrive",
+     "sv": "som har kommit"
     }
    ],
    "en_literal": "Just so, when one who has done good has gone from this world to the next, his merits receive him, as relatives (receive) a dear one who has come.",
@@ -3177,7 +3366,8 @@
     "si": "එලෙසම, පින් කළ තැනැත්තා මෙලොවින් පරලොවට ගිය විට, ඥාතීන් ප්‍රිය කෙනෙකු පිළිගන්නාක් මෙන්, ඔහුගේ පින් ඔහු පිළිගනී.",
     "vi": "Cũng vậy, khi người đã làm điều lành rời đời này sang đời sau, phước báu sẽ đón tiếp người ấy, như bà con đón người thân trở về.",
     "sw": "Vivyo hivyo, mtu aliyetenda mema anapotoka katika dunia hii kwenda ile ijayo, matendo yake mema humkaribisha, kama jamaa wanavyomkaribisha mpendwa nyumbani.",
-    "fr": "De même, quand celui qui a fait le bien passe de ce monde à l’autre, ses bonnes actions l’accueillent, comme les parents accueillent un être cher à la maison."
+    "fr": "De même, quand celui qui a fait le bien passe de ce monde à l’autre, ses bonnes actions l’accueillent, comme les parents accueillent un être cher à la maison.",
+    "sv": "På samma sätt, när den som har gjort gott går från denna värld till nästa, välkomnas den av sina goda gärningar, som en kär anhörig välkomnas hem av sina närmaste."
    },
    "tr_status": {
     "en": "draft",
@@ -3190,7 +3380,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3209,7 +3400,8 @@
     "si": "dhammapada/si_dhp_220.mp3",
     "vi": "dhammapada/vi_dhp_220.mp3",
     "sw": "dhammapada/sw_dhp_220.mp3",
-    "fr": "dhammapada/fr_dhp_220.mp3"
+    "fr": "dhammapada/fr_dhp_220.mp3",
+    "sv": "dhammapada/sv_dhp_220.mp3"
    },
    "verified": false
   }

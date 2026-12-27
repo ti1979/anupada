@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 2,
  "range": "21-32",
@@ -57,7 +57,8 @@
      "vi": "không phóng dật",
      "sw": "uangalifu",
      "es": "la vigilancia (atención vigilante)",
-     "fr": "la vigilance"
+     "fr": "la vigilance",
+     "sv": "vaksamhet"
     },
     {
      "pi": "amatapadaṃ",
@@ -74,7 +75,8 @@
      "vi": "con đường đến bất tử",
      "sw": "njia ya kutokufa",
      "es": "el camino a lo inmortal",
-     "fr": "le chemin de l’Immortel"
+     "fr": "le chemin de l’Immortel",
+     "sv": "vägen till det dödlösa"
     },
     {
      "pi": "pamādo",
@@ -91,7 +93,8 @@
      "vi": "phóng dật",
      "sw": "uzembe",
      "es": "la negligencia",
-     "fr": "la négligence"
+     "fr": "la négligence",
+     "sv": "försumlighet"
     },
     {
      "pi": "maccuno",
@@ -107,7 +110,8 @@
      "vi": "của cái chết",
      "sw": "ya kifo",
      "es": "de la muerte",
-     "fr": "de la mort"
+     "fr": "de la mort",
+     "sv": "dödens"
     },
     {
      "pi": "padaṃ",
@@ -123,7 +127,8 @@
      "vi": "con đường",
      "sw": "njia",
      "es": "el camino",
-     "fr": "le chemin"
+     "fr": "le chemin",
+     "sv": "väg"
     },
     {
      "pi": "appamattā",
@@ -140,7 +145,8 @@
      "vi": "những người không phóng dật",
      "sw": "walio waangalifu",
      "es": "los vigilantes",
-     "fr": "les vigilants"
+     "fr": "les vigilants",
+     "sv": "de vaksamma"
     },
     {
      "pi": "na",
@@ -156,7 +162,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "mīyanti",
@@ -172,7 +179,8 @@
      "vi": "chết",
      "sw": "hufa",
      "es": "mueren",
-     "fr": "meurent"
+     "fr": "meurent",
+     "sv": "dör"
     },
     {
      "pi": "ye",
@@ -188,7 +196,8 @@
      "vi": "những ai",
      "sw": "wale ambao",
      "es": "quienes, los que",
-     "fr": "ceux qui"
+     "fr": "ceux qui",
+     "sv": "de som"
     },
     {
      "pi": "pamattā",
@@ -205,7 +214,8 @@
      "vi": "phóng dật",
      "sw": "mzembe",
      "es": "negligente",
-     "fr": "négligent"
+     "fr": "négligent",
+     "sv": "försumlig"
     },
     {
      "pi": "yathā",
@@ -221,7 +231,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som, liksom"
     },
     {
      "pi": "matā",
@@ -237,7 +248,8 @@
      "vi": "người đã chết",
      "sw": "waliokufa",
      "es": "muertos",
-     "fr": "morts"
+     "fr": "morts",
+     "sv": "döda"
     }
    ],
    "en_literal": "Heedfulness is the path to the deathless; heedlessness is the path of death. The heedful do not die; those who are heedless are as if dead.",
@@ -254,7 +266,8 @@
     "si": "අප්‍රමාදය අමෘතයට මඟයි; ප්‍රමාදය මරණයට මඟයි. අප්‍රමාදීහු නොමැරෙති; ප්‍රමාදීහු මළවුන් හා සමානයහ.",
     "vi": "Không phóng dật là con đường đến bất tử; phóng dật là con đường đến cái chết. Người không phóng dật thì không chết; kẻ phóng dật thì như đã chết rồi.",
     "sw": "Uangalifu ni njia ya kutokufa; uzembe ni njia ya kifo. Walio waangalifu hawafi; walio wazembe ni kama wamekwisha kufa.",
-    "fr": "La vigilance est le chemin de l’Immortel ; la négligence, le chemin de la mort. Les vigilants ne meurent pas ; les négligents sont comme déjà morts."
+    "fr": "La vigilance est le chemin de l’Immortel ; la négligence, le chemin de la mort. Les vigilants ne meurent pas ; les négligents sont comme déjà morts.",
+    "sv": "Vaksamhet är vägen till det dödlösa; försumlighet är vägen till döden. De vaksamma dör inte; de försumliga är som redan döda."
    },
    "tr_status": {
     "en": "draft",
@@ -267,7 +280,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -332,6 +346,13 @@
      "text": "“Uangalifu” ni tafsiri ya appamāda: kuwa macho na kutozembea katika kutenda mema. “Kutokufa” (amata) ni jina la Nibbāna; si uzima wa kimwili usio na mwisho.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Vaksamhet” återger appamāda: att hålla sig vaken och inte slappna av i det goda. ”Det dödlösa” (amata) är ett namn på Nibbāna, inte ett oändligt kroppsligt liv.",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -350,7 +371,8 @@
     "si": "dhammapada/si_dhp_021.mp3",
     "vi": "dhammapada/vi_dhp_021.mp3",
     "sw": "dhammapada/sw_dhp_021.mp3",
-    "fr": "dhammapada/fr_dhp_021.mp3"
+    "fr": "dhammapada/fr_dhp_021.mp3",
+    "sv": "dhammapada/sv_dhp_021.mp3"
    },
    "verified": false
   },
@@ -392,7 +414,8 @@
      "vi": "như vậy",
      "sw": "hivyo, hivi",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så, således"
     },
     {
      "pi": "visesato",
@@ -408,7 +431,8 @@
      "vi": "rõ ràng",
      "sw": "wazi, kwa uwazi",
      "es": "con claridad",
-     "fr": "clairement"
+     "fr": "clairement",
+     "sv": "klart, tydligt"
     },
     {
      "pi": "ñatvā",
@@ -424,7 +448,8 @@
      "vi": "đã biết",
      "sw": "wakijua, baada ya kujua",
      "es": "habiendo conocido, sabiendo",
-     "fr": "ayant connu, connaissant"
+     "fr": "ayant connu, connaissant",
+     "sv": "efter att ha förstått"
     },
     {
      "pi": "appamādamhi",
@@ -441,7 +466,8 @@
      "vi": "trong không phóng dật",
      "sw": "katika uangalifu",
      "es": "en la vigilancia",
-     "fr": "dans la vigilance"
+     "fr": "dans la vigilance",
+     "sv": "i vaksamhet"
     },
     {
      "pi": "paṇḍitā",
@@ -458,7 +484,8 @@
      "vi": "bậc trí",
      "sw": "wenye hekima",
      "es": "los sabios",
-     "fr": "les sages"
+     "fr": "les sages",
+     "sv": "de visa"
     },
     {
      "pi": "appamāde",
@@ -475,7 +502,8 @@
      "vi": "trong không phóng dật",
      "sw": "katika uangalifu",
      "es": "en la vigilancia",
-     "fr": "dans la vigilance"
+     "fr": "dans la vigilance",
+     "sv": "i vaksamhet"
     },
     {
      "pi": "pamodanti",
@@ -491,7 +519,8 @@
      "vi": "hoan hỷ",
      "sw": "hufurahia",
      "es": "se alegran",
-     "fr": "se réjouissent"
+     "fr": "se réjouissent",
+     "sv": "gläds"
     },
     {
      "pi": "ariyānaṃ",
@@ -508,7 +537,8 @@
      "vi": "của các bậc Thánh",
      "sw": "ya watukufu",
      "es": "de los nobles",
-     "fr": "des nobles"
+     "fr": "des nobles",
+     "sv": "de ädlas"
     },
     {
      "pi": "gocare",
@@ -524,7 +554,8 @@
      "vi": "trong cảnh giới",
      "sw": "katika eneo",
      "es": "en el ámbito",
-     "fr": "dans le domaine"
+     "fr": "dans le domaine",
+     "sv": "i området, världen"
     },
     {
      "pi": "ratā",
@@ -540,7 +571,8 @@
      "vi": "vui thích",
      "sw": "wanaofurahia, akifurahia",
      "es": "que se deleitan",
-     "fr": "qui se plaisent"
+     "fr": "qui se plaisent",
+     "sv": "som trivs, gläds"
     }
    ],
    "en_literal": "Having known this clearly, the wise in heedfulness rejoice in heedfulness, delighting in the domain of the noble ones.",
@@ -557,7 +589,8 @@
     "si": "මෙය පැහැදිලිව දැන, අප්‍රමාදයෙහි පිහිටි නුවණැත්තෝ අප්‍රමාදයෙහි සතුටු වෙති; ආර්‍යයන්ගේ ගොදුරෙහි ඇලී සිටිති.",
     "vi": "Hiểu rõ điều này, bậc trí sống không phóng dật, hoan hỷ trong không phóng dật và vui thích trong cảnh giới của các bậc Thánh.",
     "sw": "Wakijua hili wazi, wenye hekima, wakiwa imara katika uangalifu, hufurahia uangalifu na huchangamka katika eneo la watukufu.",
-    "fr": "Ayant clairement compris cela, les sages, établis dans la vigilance, se réjouissent de la vigilance et se plaisent dans le domaine des nobles."
+    "fr": "Ayant clairement compris cela, les sages, établis dans la vigilance, se réjouissent de la vigilance et se plaisent dans le domaine des nobles.",
+    "sv": "De visa, som klart har förstått detta och är grundade i vaksamhet, gläds åt vaksamheten och trivs i de ädlas värld."
    },
    "tr_status": {
     "en": "draft",
@@ -570,7 +603,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -597,7 +631,8 @@
     "si": "dhammapada/si_dhp_022.mp3",
     "vi": "dhammapada/vi_dhp_022.mp3",
     "sw": "dhammapada/sw_dhp_022.mp3",
-    "fr": "dhammapada/fr_dhp_022.mp3"
+    "fr": "dhammapada/fr_dhp_022.mp3",
+    "sv": "dhammapada/sv_dhp_022.mp3"
    },
    "verified": false
   },
@@ -634,7 +669,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     },
     {
      "pi": "jhāyino",
@@ -651,7 +687,8 @@
      "vi": "thiền định",
      "sw": "wakitafakari, anayetafakari",
      "es": "meditando",
-     "fr": "méditant"
+     "fr": "méditant",
+     "sv": "mediterande"
     },
     {
      "pi": "sātatikā",
@@ -667,7 +704,8 @@
      "vi": "kiên trì",
      "sw": "wenye kuvumilia",
      "es": "perseverantes",
-     "fr": "persévérants"
+     "fr": "persévérants",
+     "sv": "uthålliga"
     },
     {
      "pi": "niccaṃ",
@@ -683,7 +721,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "daḷhaparakkamā",
@@ -699,7 +738,8 @@
      "vi": "vững vàng tinh tấn",
      "sw": "imara katika juhudi",
      "es": "firmes en el esfuerzo",
-     "fr": "fermes dans l’effort"
+     "fr": "fermes dans l’effort",
+     "sv": "fasta i sin strävan"
     },
     {
      "pi": "phusanti",
@@ -715,7 +755,8 @@
      "vi": "chạm đến",
      "sw": "hugusa, hufikia",
      "es": "tocan, alcanzan",
-     "fr": "touchent, atteignent"
+     "fr": "touchent, atteignent",
+     "sv": "berör, når"
     },
     {
      "pi": "dhīrā",
@@ -731,7 +772,8 @@
      "vi": "bậc trí (người kiên định)",
      "sw": "wenye hekima, thabiti",
      "es": "los sabios, firmes",
-     "fr": "les sages, fermes"
+     "fr": "les sages, fermes",
+     "sv": "de visa, ståndaktiga"
     },
     {
      "pi": "nibbānaṃ",
@@ -748,7 +790,8 @@
      "vi": "Niết-bàn",
      "sw": "Nibbāna",
      "es": "el Nibbāna",
-     "fr": "le Nibbāna"
+     "fr": "le Nibbāna",
+     "sv": "Nibbāna"
     },
     {
      "pi": "yogakkhemaṃ",
@@ -765,7 +808,8 @@
      "vi": "sự an ổn khỏi trói buộc (an ổn khỏi các ách)",
      "sw": "usalama kutoka kwa vifungo",
      "es": "la liberación de toda atadura",
-     "fr": "la délivrance des liens"
+     "fr": "la délivrance des liens",
+     "sv": "friheten från banden"
     },
     {
      "pi": "anuttaraṃ",
@@ -781,7 +825,8 @@
      "vi": "tối thượng, vô thượng",
      "sw": "usio na kifani",
      "es": "suprema, insuperable",
-     "fr": "suprême, insurpassable"
+     "fr": "suprême, insurpassable",
+     "sv": "oöverträffad"
     }
    ],
    "en_literal": "Those meditators, persevering, always firm in effort, the wise touch Nibbāna, the unsurpassed security from bondage.",
@@ -798,7 +843,8 @@
     "si": "ධ්‍යාන වඩන, නොකඩවා වෙර දරන, නිරතුරුව දැඩි වීර්‍යයෙන් යුත් ඒ නුවණැත්තෝ, බැඳීම්වලින් අනුත්තර නිදහස වන නිවන ස්පර්ශ කරති.",
     "vi": "Thiền định, kiên trì, luôn vững vàng tinh tấn, bậc trí chạm đến Niết-bàn, sự an ổn tối thượng khỏi mọi trói buộc.",
     "sw": "Wakitafakari, wakivumilia, daima imara katika juhudi, wenye hekima huigusa Nibbāna, usalama usio na kifani kutoka kwa vifungo.",
-    "fr": "Méditant, persévérants, toujours fermes dans l’effort, les sages touchent le Nibbāna, la suprême délivrance des liens."
+    "fr": "Méditant, persévérants, toujours fermes dans l’effort, les sages touchent le Nibbāna, la suprême délivrance des liens.",
+    "sv": "Mediterande, uthålliga och alltid fasta i sin strävan når de visa Nibbāna, den högsta friheten från alla band."
    },
    "tr_status": {
     "en": "draft",
@@ -811,7 +857,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -841,6 +888,13 @@
      "text": "Nibbāna ni kuzimika kwa tamaa, chuki na ujinga; ni amani kamili. Neno hili linaachwa katika Kipali.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "Nibbāna är utslocknandet av begär, hat och villfarelse: den fullkomliga friden. Ordet behålls på pali (sanskrit: nirvāṇa, på svenska ofta nirvana).",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -859,7 +913,8 @@
     "si": "dhammapada/si_dhp_023.mp3",
     "vi": "dhammapada/vi_dhp_023.mp3",
     "sw": "dhammapada/sw_dhp_023.mp3",
-    "fr": "dhammapada/fr_dhp_023.mp3"
+    "fr": "dhammapada/fr_dhp_023.mp3",
+    "sv": "dhammapada/sv_dhp_023.mp3"
    },
    "verified": false
   },
@@ -905,7 +960,8 @@
      "vi": "của người tinh tấn",
      "sw": "wa mwenye juhudi",
      "es": "del enérgico",
-     "fr": "de celui qui est énergique"
+     "fr": "de celui qui est énergique",
+     "sv": "av den som är energisk"
     },
     {
      "pi": "satīmato",
@@ -922,7 +978,8 @@
      "vi": "của người có chánh niệm",
      "sw": "wa mwenye umakini",
      "es": "del atento",
-     "fr": "de celui qui est attentif"
+     "fr": "de celui qui est attentif",
+     "sv": "av den som är uppmärksam"
     },
     {
      "pi": "sucikammassa",
@@ -938,7 +995,8 @@
      "vi": "của người hành động trong sạch",
      "sw": "wa aliye safi katika matendo",
      "es": "de quien es puro en sus actos",
-     "fr": "de celui qui est pur dans ses actes"
+     "fr": "de celui qui est pur dans ses actes",
+     "sv": "av den vars gärningar är rena"
     },
     {
      "pi": "nisammakārino",
@@ -954,7 +1012,8 @@
      "vi": "của người làm việc có cân nhắc",
      "sw": "wa anayetenda kwa kufikiri",
      "es": "de quien obra con cuidado (tras reflexionar)",
-     "fr": "de celui qui agit avec soin (après réflexion)"
+     "fr": "de celui qui agit avec soin (après réflexion)",
+     "sv": "av den som handlar med eftertanke"
     },
     {
      "pi": "saññatassa",
@@ -970,7 +1029,8 @@
      "vi": "của người biết tự chế",
      "sw": "wa anayejizuia",
      "es": "del contenido",
-     "fr": "de celui qui est maître de lui"
+     "fr": "de celui qui est maître de lui",
+     "sv": "av den som behärskar sig"
     },
     {
      "pi": "dhammajīvino",
@@ -986,7 +1046,8 @@
      "vi": "của người sống theo Pháp",
      "sw": "wa anayeishi kwa Dhamma",
      "es": "de quien vive según el Dhamma",
-     "fr": "de celui qui vit selon le Dhamma"
+     "fr": "de celui qui vit selon le Dhamma",
+     "sv": "av den som lever efter Dhamma"
     },
     {
      "pi": "appamattassa",
@@ -1003,7 +1064,8 @@
      "vi": "của người không phóng dật",
      "sw": "wa mwangalifu",
      "es": "del vigilante",
-     "fr": "de celui qui est vigilant"
+     "fr": "de celui qui est vigilant",
+     "sv": "av den vaksamma"
     },
     {
      "pi": "yaso",
@@ -1019,7 +1081,8 @@
      "vi": "danh thơm",
      "sw": "sifa njema, heshima",
      "es": "el buen nombre, la honra",
-     "fr": "la renommée, l’honneur"
+     "fr": "la renommée, l’honneur",
+     "sv": "gott anseende, ära"
     },
     {
      "pi": "abhivaḍḍhati",
@@ -1035,7 +1098,8 @@
      "vi": "tăng trưởng",
      "sw": "hukua, huongezeka",
      "es": "crece",
-     "fr": "grandit"
+     "fr": "grandit",
+     "sv": "växer"
     }
    ],
    "en_literal": "Of one who is energetic, mindful, pure in deeds, acting after reflection, restrained, living by the Dhamma, heedful: the good name increases.",
@@ -1052,7 +1116,8 @@
     "si": "උත්සාහවන්ත, සිහි ඇති, පිරිසිදු ක්‍රියා ඇති, සලකා බලා ක්‍රියා කරන, සංයමයෙන් යුත්, ධර්මයෙන් ජීවත් වන, අප්‍රමාදී තැනැත්තාගේ කීර්තිය වැඩෙයි.",
     "vi": "Ai tinh tấn, có chánh niệm, hành động trong sạch, làm việc có cân nhắc, biết tự chế, sống theo Pháp và không phóng dật — danh thơm của người ấy ngày càng tăng.",
     "sw": "Mtu mwenye juhudi na umakini, safi katika matendo, anayetenda kwa uangalifu, anayejizuia, anayeishi kwa Dhamma na mwangalifu — sifa yake njema hukua.",
-    "fr": "Celui qui est énergique et attentif, pur dans ses actes et agissant avec soin, maître de lui, vivant selon le Dhamma et vigilant, sa renommée grandit."
+    "fr": "Celui qui est énergique et attentif, pur dans ses actes et agissant avec soin, maître de lui, vivant selon le Dhamma et vigilant, sa renommée grandit.",
+    "sv": "Den som är energisk och uppmärksam, som är ren i sina gärningar och handlar med eftertanke, som behärskar sig, lever efter Dhamma och är vaksam, får ett allt bättre anseende."
    },
    "tr_status": {
     "en": "draft",
@@ -1065,7 +1130,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1092,7 +1158,8 @@
     "si": "dhammapada/si_dhp_024.mp3",
     "vi": "dhammapada/vi_dhp_024.mp3",
     "sw": "dhammapada/sw_dhp_024.mp3",
-    "fr": "dhammapada/fr_dhp_024.mp3"
+    "fr": "dhammapada/fr_dhp_024.mp3",
+    "sv": "dhammapada/sv_dhp_024.mp3"
    },
    "verified": false
   },
@@ -1129,7 +1196,8 @@
      "vi": "bằng tinh tấn",
      "sw": "kwa juhudi",
      "es": "con esfuerzo",
-     "fr": "par l’effort"
+     "fr": "par l’effort",
+     "sv": "genom strävan"
     },
     {
      "pi": "appamādena",
@@ -1146,7 +1214,8 @@
      "vi": "bằng không phóng dật",
      "sw": "kwa uangalifu",
      "es": "con vigilancia",
-     "fr": "par la vigilance"
+     "fr": "par la vigilance",
+     "sv": "genom vaksamhet"
     },
     {
      "pi": "saṃyamena",
@@ -1162,7 +1231,8 @@
      "vi": "bằng phòng hộ",
      "sw": "kwa kujizuia",
      "es": "con contención",
-     "fr": "par la retenue"
+     "fr": "par la retenue",
+     "sv": "genom återhållsamhet"
     },
     {
      "pi": "damena",
@@ -1179,7 +1249,8 @@
      "vi": "bằng tự chế (điều phục)",
      "sw": "kwa kujitawala",
      "es": "con autodominio",
-     "fr": "par la maîtrise de soi (le domptage)"
+     "fr": "par la maîtrise de soi (le domptage)",
+     "sv": "genom självbehärskning (tämjande)"
     },
     {
      "pi": "ca",
@@ -1195,7 +1266,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "dīpaṃ",
@@ -1212,7 +1284,8 @@
      "vi": "hòn đảo",
      "sw": "kisiwa",
      "es": "una isla",
-     "fr": "une île"
+     "fr": "une île",
+     "sv": "ö"
     },
     {
      "pi": "kayirātha",
@@ -1228,7 +1301,8 @@
      "vi": "hãy tạo",
      "sw": "ajenge, afanye",
      "es": "debe hacerse",
-     "fr": "doit se faire (qu’il se fasse)"
+     "fr": "doit se faire (qu’il se fasse)",
+     "sv": "bör skapa"
     },
     {
      "pi": "medhāvī",
@@ -1244,7 +1318,8 @@
      "vi": "bậc trí",
      "sw": "mwenye hekima",
      "es": "el sabio",
-     "fr": "le sage"
+     "fr": "le sage",
+     "sv": "den visa"
     },
     {
      "pi": "yaṃ",
@@ -1260,7 +1335,8 @@
      "vi": "mà, cái mà",
      "sw": "ambayo (amba-)",
      "es": "que, la cual",
-     "fr": "que, qui"
+     "fr": "que, qui",
+     "sv": "som, vilken"
     },
     {
      "pi": "ogho",
@@ -1276,7 +1352,8 @@
      "vi": "nước lũ (bộc lưu)",
      "sw": "mafuriko",
      "es": "la inundación",
-     "fr": "la crue"
+     "fr": "la crue",
+     "sv": "översvämning, flod"
     },
     {
      "pi": "na",
@@ -1292,7 +1369,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "abhikīrati",
@@ -1308,7 +1386,8 @@
      "vi": "nhấn chìm",
      "sw": "hufunika, huzamisha",
      "es": "arrasa",
-     "fr": "submerge"
+     "fr": "submerge",
+     "sv": "dränker"
     }
    ],
    "en_literal": "By rousing effort, by heedfulness, by restraint and by self-control, the wise one should make an island which the flood does not overwhelm.",
@@ -1325,7 +1404,8 @@
     "si": "උත්සාහයෙන්, අප්‍රමාදයෙන්, සංයමයෙන් හා දමනයෙන් නුවණැත්තා ගංවතුරකින් යට කළ නොහැකි දිවයිනක් තමාට සාදා ගත යුතුය.",
     "vi": "Bằng tinh tấn, không phóng dật, phòng hộ và tự chế, bậc trí hãy tự xây cho mình một hòn đảo mà nước lũ không thể nhấn chìm.",
     "sw": "Kwa juhudi, uangalifu, kujizuia na kujitawala, mwenye hekima ajenge kisiwa ambacho hakuna mafuriko yanayoweza kukifunika.",
-    "fr": "Par l’effort, la vigilance, la retenue et la maîtrise de soi, que le sage se fasse une île qu’aucune crue ne peut submerger."
+    "fr": "Par l’effort, la vigilance, la retenue et la maîtrise de soi, que le sage se fasse une île qu’aucune crue ne peut submerger.",
+    "sv": "Genom strävan, vaksamhet, återhållsamhet och självbehärskning bör de visa skapa sig en ö som ingen översvämning kan dränka."
    },
    "tr_status": {
     "en": "draft",
@@ -1338,7 +1418,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1379,7 +1460,8 @@
     "si": "dhammapada/si_dhp_025.mp3",
     "vi": "dhammapada/vi_dhp_025.mp3",
     "sw": "dhammapada/sw_dhp_025.mp3",
-    "fr": "dhammapada/fr_dhp_025.mp3"
+    "fr": "dhammapada/fr_dhp_025.mp3",
+    "sv": "dhammapada/sv_dhp_025.mp3"
    },
    "verified": false
   },
@@ -1417,7 +1499,8 @@
      "vi": "phóng dật",
      "sw": "uzembe",
      "es": "la negligencia",
-     "fr": "la négligence"
+     "fr": "la négligence",
+     "sv": "försumlighet"
     },
     {
      "pi": "anuyuñjanti",
@@ -1433,7 +1516,8 @@
      "vi": "buông mình theo",
      "sw": "hujitoa kwa",
      "es": "se entregan a",
-     "fr": "s’abandonnent à"
+     "fr": "s’abandonnent à",
+     "sv": "hänger sig åt"
     },
     {
      "pi": "bālā",
@@ -1450,7 +1534,8 @@
      "vi": "ngu si",
      "sw": "wapumbavu",
      "es": "necias",
-     "fr": "insensés"
+     "fr": "insensés",
+     "sv": "dåraktiga"
     },
     {
      "pi": "dummedhino",
@@ -1466,7 +1551,8 @@
      "vi": "thiếu trí tuệ",
      "sw": "wasio na hekima",
      "es": "sin juicio",
-     "fr": "dépourvus de sagesse"
+     "fr": "dépourvus de sagesse",
+     "sv": "oförståndiga"
     },
     {
      "pi": "janā",
@@ -1482,7 +1568,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     },
     {
      "pi": "appamādaṃ",
@@ -1499,7 +1586,8 @@
      "vi": "không phóng dật",
      "sw": "uangalifu",
      "es": "la vigilancia (atención vigilante)",
-     "fr": "la vigilance"
+     "fr": "la vigilance",
+     "sv": "vaksamhet"
     },
     {
      "pi": "ca",
@@ -1515,7 +1603,8 @@
      "vi": "còn, nhưng",
      "sw": "lakini",
      "es": "pero",
-     "fr": "mais"
+     "fr": "mais",
+     "sv": "men"
     },
     {
      "pi": "medhāvī",
@@ -1531,7 +1620,8 @@
      "vi": "bậc trí",
      "sw": "mwenye hekima",
      "es": "el sabio",
-     "fr": "le sage"
+     "fr": "le sage",
+     "sv": "den visa"
     },
     {
      "pi": "dhanaṃ",
@@ -1547,7 +1637,8 @@
      "vi": "tài sản",
      "sw": "hazina, mali",
      "es": "la riqueza, el tesoro",
-     "fr": "la richesse, le trésor"
+     "fr": "la richesse, le trésor",
+     "sv": "rikedom, skatt"
     },
     {
      "pi": "seṭṭhaṃ",
@@ -1563,7 +1654,8 @@
      "vi": "quý nhất, tối thượng",
      "sw": "bora, kuu",
      "es": "el mayor, el mejor",
-     "fr": "le plus grand, le meilleur"
+     "fr": "le plus grand, le meilleur",
+     "sv": "bäst, främst"
     },
     {
      "pi": "iva",
@@ -1579,7 +1671,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "rakkhati",
@@ -1595,7 +1688,8 @@
      "vi": "gìn giữ",
      "sw": "hulinda",
      "es": "guarda",
-     "fr": "garde"
+     "fr": "garde",
+     "sv": "vaktar, vårdar"
     }
    ],
    "en_literal": "Foolish, unwise people devote themselves to heedlessness; but the wise one guards heedfulness like the best treasure.",
@@ -1612,7 +1706,8 @@
     "si": "අඥාන, නුවණ නැති ජනයෝ ප්‍රමාදයෙහි යෙදෙති; නුවණැත්තා වනාහි අප්‍රමාදය උතුම් ධනයක් සේ රකියි.",
     "vi": "Người ngu si, thiếu trí tuệ thì buông mình trong phóng dật; còn bậc trí gìn giữ không phóng dật như gìn giữ tài sản quý nhất.",
     "sw": "Watu wapumbavu, wasio na hekima, hujitoa kwa uzembe; lakini mwenye hekima hulinda uangalifu kama hazina yake kuu.",
-    "fr": "Les insensés, dépourvus de sagesse, s’abandonnent à la négligence ; mais le sage garde la vigilance comme son plus grand trésor."
+    "fr": "Les insensés, dépourvus de sagesse, s’abandonnent à la négligence ; mais le sage garde la vigilance comme son plus grand trésor.",
+    "sv": "Dåraktiga människor utan vishet hänger sig åt försumlighet, men de visa vårdar vaksamheten som sin främsta skatt."
    },
    "tr_status": {
     "en": "draft",
@@ -1625,7 +1720,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1652,7 +1748,8 @@
     "si": "dhammapada/si_dhp_026.mp3",
     "vi": "dhammapada/vi_dhp_026.mp3",
     "sw": "dhammapada/sw_dhp_026.mp3",
-    "fr": "dhammapada/fr_dhp_026.mp3"
+    "fr": "dhammapada/fr_dhp_026.mp3",
+    "sv": "dhammapada/sv_dhp_026.mp3"
    },
    "verified": false
   },
@@ -1694,7 +1791,8 @@
      "vi": "chớ",
      "sw": "usi-, msi- (usifanye)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte (uppmaning)"
     },
     {
      "pi": "pamādaṃ",
@@ -1711,7 +1809,8 @@
      "vi": "phóng dật",
      "sw": "uzembe",
      "es": "la negligencia",
-     "fr": "la négligence"
+     "fr": "la négligence",
+     "sv": "försumlighet"
     },
     {
      "pi": "anuyuñjetha",
@@ -1727,7 +1826,8 @@
      "vi": "buông mình theo",
      "sw": "mjitoe",
      "es": "te entregues",
-     "fr": "vous abandonnez"
+     "fr": "vous abandonnez",
+     "sv": "häng er åt"
     },
     {
      "pi": "mā",
@@ -1743,7 +1843,8 @@
      "vi": "chớ",
      "sw": "usi-, msi- (usifanye)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte (uppmaning)"
     },
     {
      "pi": "kāmaratisanthavaṃ",
@@ -1760,7 +1861,8 @@
      "vi": "đắm say dục lạc",
      "sw": "kuzoeana na anasa za hisia",
      "es": "el apego al placer de los sentidos",
-     "fr": "l’intimité des plaisirs des sens"
+     "fr": "l’intimité des plaisirs des sens",
+     "sv": "förtrolighet med sinnenas njutningar"
     },
     {
      "pi": "appamatto",
@@ -1777,7 +1879,8 @@
      "vi": "người không phóng dật",
      "sw": "mwangalifu",
      "es": "quien es vigilante",
-     "fr": "celui qui est vigilant"
+     "fr": "celui qui est vigilant",
+     "sv": "den vaksamma"
     },
     {
      "pi": "hi",
@@ -1793,7 +1896,8 @@
      "vi": "vì",
      "sw": "kwa maana",
      "es": "pues",
-     "fr": "car"
+     "fr": "car",
+     "sv": "för, ju"
     },
     {
      "pi": "jhāyanto",
@@ -1810,7 +1914,8 @@
      "vi": "thiền định",
      "sw": "wakitafakari, anayetafakari",
      "es": "meditando",
-     "fr": "méditant"
+     "fr": "méditant",
+     "sv": "mediterande"
     },
     {
      "pi": "pappoti",
@@ -1826,7 +1931,8 @@
      "vi": "đạt được",
      "sw": "hupata, hufikia",
      "es": "alcanza",
-     "fr": "atteint"
+     "fr": "atteint",
+     "sv": "når, vinner"
     },
     {
      "pi": "vipulaṃ",
@@ -1842,7 +1948,8 @@
      "vi": "lớn lao",
      "sw": "tele, nyingi",
      "es": "abundante",
-     "fr": "abondant"
+     "fr": "abondant",
+     "sv": "stor, riklig"
     },
     {
      "pi": "sukhaṃ",
@@ -1859,7 +1966,8 @@
      "vi": "an lạc",
      "sw": "furaha",
      "es": "la felicidad",
-     "fr": "le bonheur"
+     "fr": "le bonheur",
+     "sv": "lycka"
     }
    ],
    "en_literal": "Do not devote yourselves to heedlessness, nor to intimacy with sensual delight; for the heedful one, meditating, attains abundant happiness.",
@@ -1876,7 +1984,8 @@
     "si": "ප්‍රමාදයෙහි නොයෙදෙන්න; කාම රතියෙහි නොඇලෙන්න. අප්‍රමාදීව ධ්‍යාන වඩන්නා මහත් සැපයක් ලබයි.",
     "vi": "Chớ buông mình trong phóng dật, chớ đắm say dục lạc. Người không phóng dật và thiền định sẽ đạt được an lạc lớn lao.",
     "sw": "Msijitoe kwa uzembe, wala kwa kuzoeana na anasa za hisia. Kwa maana mwangalifu anayetafakari hupata furaha tele.",
-    "fr": "Ne vous abandonnez pas à la négligence, ni à l’intimité des plaisirs des sens. Car celui qui est vigilant et médite atteint un bonheur abondant."
+    "fr": "Ne vous abandonnez pas à la négligence, ni à l’intimité des plaisirs des sens. Car celui qui est vigilant et médite atteint un bonheur abondant.",
+    "sv": "Häng er inte åt försumlighet, och inte åt förtrolighet med sinnenas njutningar. Den som är vaksam och mediterar når stor lycka."
    },
    "tr_status": {
     "en": "draft",
@@ -1889,7 +1998,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1916,7 +2026,8 @@
     "si": "dhammapada/si_dhp_027.mp3",
     "vi": "dhammapada/vi_dhp_027.mp3",
     "sw": "dhammapada/sw_dhp_027.mp3",
-    "fr": "dhammapada/fr_dhp_027.mp3"
+    "fr": "dhammapada/fr_dhp_027.mp3",
+    "sv": "dhammapada/sv_dhp_027.mp3"
    },
    "verified": false
   },
@@ -1960,7 +2071,8 @@
      "vi": "phóng dật",
      "sw": "uzembe",
      "es": "la negligencia",
-     "fr": "la négligence"
+     "fr": "la négligence",
+     "sv": "försumlighet"
     },
     {
      "pi": "appamādena",
@@ -1977,7 +2089,8 @@
      "vi": "bằng không phóng dật",
      "sw": "kwa uangalifu",
      "es": "con vigilancia",
-     "fr": "par la vigilance"
+     "fr": "par la vigilance",
+     "sv": "genom vaksamhet"
     },
     {
      "pi": "yadā",
@@ -1993,7 +2106,8 @@
      "vi": "khi",
      "sw": "anapo-, wakati",
      "es": "cuando",
-     "fr": "quand"
+     "fr": "quand",
+     "sv": "när"
     },
     {
      "pi": "nudati",
@@ -2009,7 +2123,8 @@
      "vi": "đẩy lùi",
      "sw": "hufukuza",
      "es": "expulsa",
-     "fr": "chasse"
+     "fr": "chasse",
+     "sv": "driver ut"
     },
     {
      "pi": "paṇḍito",
@@ -2026,7 +2141,8 @@
      "vi": "bậc trí",
      "sw": "mwenye hekima",
      "es": "el sabio",
-     "fr": "le sage"
+     "fr": "le sage",
+     "sv": "den visa"
     },
     {
      "pi": "paññāpāsādaṃ",
@@ -2043,7 +2159,8 @@
      "vi": "lầu cao trí tuệ",
      "sw": "mnara wa hekima",
      "es": "la torre de la sabiduría",
-     "fr": "la tour de la sagesse"
+     "fr": "la tour de la sagesse",
+     "sv": "vishetens torn"
     },
     {
      "pi": "āruyha",
@@ -2059,7 +2176,8 @@
      "vi": "bước lên",
      "sw": "akiwa amepanda",
      "es": "habiendo subido",
-     "fr": "ayant gravi"
+     "fr": "ayant gravi",
+     "sv": "efter att ha stigit upp i"
     },
     {
      "pi": "asoko",
@@ -2075,7 +2193,8 @@
      "vi": "không còn sầu muộn",
      "sw": "bila huzuni",
      "es": "libre de pesar",
-     "fr": "libre de chagrin"
+     "fr": "libre de chagrin",
+     "sv": "fri från sorg"
     },
     {
      "pi": "sokiniṃ",
@@ -2091,7 +2210,8 @@
      "vi": "đang sầu muộn",
      "sw": "wenye huzuni",
      "es": "afligida",
-     "fr": "qui s’affligent"
+     "fr": "qui s’affligent",
+     "sv": "sörjande"
     },
     {
      "pi": "pajaṃ",
@@ -2107,7 +2227,8 @@
      "vi": "chúng sinh, người đời",
      "sw": "watu, viumbe",
      "es": "la gente, los seres",
-     "fr": "les gens, les êtres"
+     "fr": "les gens, les êtres",
+     "sv": "människor, varelser"
     },
     {
      "pi": "pabbataṭṭho",
@@ -2123,7 +2244,8 @@
      "vi": "người đứng trên núi",
      "sw": "aliye mlimani",
      "es": "quien está en la montaña",
-     "fr": "celui qui est sur la montagne"
+     "fr": "celui qui est sur la montagne",
+     "sv": "den som står på ett berg"
     },
     {
      "pi": "iva",
@@ -2139,7 +2261,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "bhūmaṭṭhe",
@@ -2155,7 +2278,8 @@
      "vi": "người dưới đồng bằng",
      "sw": "walio uwandani",
      "es": "los que están en la llanura",
-     "fr": "ceux de la plaine"
+     "fr": "ceux de la plaine",
+     "sv": "de som står på marken"
     },
     {
      "pi": "dhīro",
@@ -2171,7 +2295,8 @@
      "vi": "bậc trí",
      "sw": "mwenye hekima",
      "es": "el sabio",
-     "fr": "le sage"
+     "fr": "le sage",
+     "sv": "den visa"
     },
     {
      "pi": "bāle",
@@ -2188,7 +2313,8 @@
      "vi": "kẻ ngu",
      "sw": "wapumbavu",
      "es": "los necios",
-     "fr": "les insensés"
+     "fr": "les insensés",
+     "sv": "de dåraktiga"
     },
     {
      "pi": "avekkhati",
@@ -2204,7 +2330,8 @@
      "vi": "nhìn xuống",
      "sw": "huwatazama",
      "es": "contempla",
-     "fr": "regarde, contemple"
+     "fr": "regarde, contemple",
+     "sv": "ser på, överblickar"
     }
    ],
    "en_literal": "When the wise one drives away heedlessness by heedfulness, having climbed the tower of wisdom, free from sorrow, (he looks upon) the sorrowing people; as one standing on a mountain (looks upon) those on the ground, the wise one surveys the foolish.",
@@ -2221,7 +2348,8 @@
     "si": "නුවණැත්තා අප්‍රමාදයෙන් ප්‍රමාදය දුරු කරන කල, ප්‍රඥා නමැති ප්‍රාසාදයට නැගී, ශෝක රහිතව, ශෝක කරන ජනයා දෙස බලයි — පර්වතයක සිටින්නා බිම සිටින්නන් දෙස බලන්නාක් මෙන්, නුවණැත්තා අඥානයන් දෙස බලයි.",
     "vi": "Khi bậc trí dùng không phóng dật để đẩy lùi phóng dật, họ bước lên lầu cao trí tuệ, không còn sầu muộn mà nhìn xuống những người đang sầu muộn — như người đứng trên núi nhìn xuống người dưới đồng bằng, bậc trí nhìn xuống kẻ ngu.",
     "sw": "Mwenye hekima anapofukuza uzembe kwa uangalifu, hupanda mnara wa hekima na, bila huzuni, huwatazama watu wenye huzuni — kama mtu aliye mlimani anavyowatazama walio uwandani, mwenye hekima huwatazama wapumbavu.",
-    "fr": "Quand le sage chasse la négligence par la vigilance, il gravit la tour de la sagesse et, libre de chagrin, regarde les gens qui s’affligent ; comme celui qui est sur la montagne regarde ceux de la plaine, le sage regarde les insensés."
+    "fr": "Quand le sage chasse la négligence par la vigilance, il gravit la tour de la sagesse et, libre de chagrin, regarde les gens qui s’affligent ; comme celui qui est sur la montagne regarde ceux de la plaine, le sage regarde les insensés.",
+    "sv": "När de visa driver ut försumlighet med vaksamhet stiger de upp i vishetens torn. Fria från sorg ser de på de sörjande människorna. Som den som står på ett berg ser på dem som står på marken, så ser de visa på de dåraktiga."
    },
    "tr_status": {
     "en": "draft",
@@ -2234,7 +2362,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2261,7 +2390,8 @@
     "si": "dhammapada/si_dhp_028.mp3",
     "vi": "dhammapada/vi_dhp_028.mp3",
     "sw": "dhammapada/sw_dhp_028.mp3",
-    "fr": "dhammapada/fr_dhp_028.mp3"
+    "fr": "dhammapada/fr_dhp_028.mp3",
+    "sv": "dhammapada/sv_dhp_028.mp3"
    },
    "verified": false
   },
@@ -2299,7 +2429,8 @@
      "vi": "không phóng dật",
      "sw": "mwangalifu",
      "es": "vigilante",
-     "fr": "vigilant"
+     "fr": "vigilant",
+     "sv": "vaksam"
     },
     {
      "pi": "pamattesu",
@@ -2316,7 +2447,8 @@
      "vi": "giữa những người phóng dật",
      "sw": "kati ya wazembe",
      "es": "entre los negligentes",
-     "fr": "parmi les négligents"
+     "fr": "parmi les négligents",
+     "sv": "bland de försumliga"
     },
     {
      "pi": "suttesu",
@@ -2332,7 +2464,8 @@
      "vi": "giữa những người ngủ say",
      "sw": "kati ya waliolala",
      "es": "entre los dormidos",
-     "fr": "parmi les endormis"
+     "fr": "parmi les endormis",
+     "sv": "bland de sovande"
     },
     {
      "pi": "bahujāgaro",
@@ -2348,7 +2481,8 @@
      "vi": "tỉnh thức",
      "sw": "macho kabisa",
      "es": "bien despierto",
-     "fr": "bien éveillé"
+     "fr": "bien éveillé",
+     "sv": "klarvaken"
     },
     {
      "pi": "abalassaṃ",
@@ -2364,7 +2498,8 @@
      "vi": "con ngựa yếu",
      "sw": "farasi dhaifu",
      "es": "un caballo débil",
-     "fr": "un cheval faible"
+     "fr": "un cheval faible",
+     "sv": "en svag häst"
     },
     {
      "pi": "iva",
@@ -2380,7 +2515,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "sīghasso",
@@ -2396,7 +2532,8 @@
      "vi": "con tuấn mã",
      "sw": "farasi mwepesi",
      "es": "un caballo veloz",
-     "fr": "un cheval rapide"
+     "fr": "un cheval rapide",
+     "sv": "en snabb häst"
     },
     {
      "pi": "hitvā",
@@ -2412,7 +2549,8 @@
      "vi": "bỏ lại",
      "sw": "akiwa ameacha nyuma",
      "es": "dejando atrás",
-     "fr": "laissant derrière lui"
+     "fr": "laissant derrière lui",
+     "sv": "efter att ha lämnat bakom sig"
     },
     {
      "pi": "yāti",
@@ -2428,7 +2566,8 @@
      "vi": "đi, tiến lên",
      "sw": "huenda, husonga mbele",
      "es": "va, avanza",
-     "fr": "va, avance"
+     "fr": "va, avance",
+     "sv": "går"
     },
     {
      "pi": "sumedhaso",
@@ -2444,7 +2583,8 @@
      "vi": "bậc đại trí",
      "sw": "mwenye hekima kuu",
      "es": "el muy sabio",
-     "fr": "le très sage"
+     "fr": "le très sage",
+     "sv": "den mycket visa"
     }
    ],
    "en_literal": "Heedful among the heedless, wide awake among the sleeping, the very wise one goes on, having left (them) behind, as a swift horse a weak horse.",
@@ -2461,7 +2601,8 @@
     "si": "ප්‍රමාදීන් අතර අප්‍රමාදීව, නිදන්නන් අතර බෙහෙවින් අවදිව සිටින නුවණැත්තා, වේගවත් අශ්වයෙක් දුර්වල අශ්වයා පසු කර යන්නාක් මෙන් ඉදිරියට යයි.",
     "vi": "Không phóng dật giữa những người phóng dật, tỉnh thức giữa những người ngủ say, bậc trí tiến lên phía trước, như con tuấn mã bỏ lại con ngựa yếu phía sau.",
     "sw": "Mwangalifu kati ya wazembe, macho kabisa kati ya waliolala, mwenye hekima husonga mbele, kama farasi mwepesi anavyomwacha nyuma farasi dhaifu.",
-    "fr": "Vigilant parmi les négligents, bien éveillé parmi les endormis, le sage avance, comme un cheval rapide laisse derrière lui un cheval faible."
+    "fr": "Vigilant parmi les négligents, bien éveillé parmi les endormis, le sage avance, comme un cheval rapide laisse derrière lui un cheval faible.",
+    "sv": "Vaksamma bland försumliga, klarvakna bland sovande går de visa framåt, som en snabb häst lämnar en svag häst bakom sig."
    },
    "tr_status": {
     "en": "draft",
@@ -2474,7 +2615,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2493,7 +2635,8 @@
     "si": "dhammapada/si_dhp_029.mp3",
     "vi": "dhammapada/vi_dhp_029.mp3",
     "sw": "dhammapada/sw_dhp_029.mp3",
-    "fr": "dhammapada/fr_dhp_029.mp3"
+    "fr": "dhammapada/fr_dhp_029.mp3",
+    "sv": "dhammapada/sv_dhp_029.mp3"
    },
    "verified": false
   },
@@ -2531,7 +2674,8 @@
      "vi": "bằng không phóng dật",
      "sw": "kwa uangalifu",
      "es": "con vigilancia",
-     "fr": "par la vigilance"
+     "fr": "par la vigilance",
+     "sv": "genom vaksamhet"
     },
     {
      "pi": "maghavā",
@@ -2547,7 +2691,8 @@
      "vi": "Maghavā (Đế Thích, vua chư thiên)",
      "sw": "Maghavā (Sakka, mkuu wa miungu)",
      "es": "Maghavā (Sakka, señor de los dioses)",
-     "fr": "Maghavā (Sakka, seigneur des dieux)"
+     "fr": "Maghavā (Sakka, seigneur des dieux)",
+     "sv": "Maghavā (Sakka, gudarnas kung)"
     },
     {
      "pi": "devānaṃ",
@@ -2563,7 +2708,8 @@
      "vi": "của chư thiên",
      "sw": "wa miungu",
      "es": "de los dioses",
-     "fr": "des dieux"
+     "fr": "des dieux",
+     "sv": "gudarnas"
     },
     {
      "pi": "seṭṭhataṃ",
@@ -2579,7 +2725,8 @@
      "vi": "địa vị tối thượng",
      "sw": "ukuu",
      "es": "la supremacía, el señorío",
-     "fr": "la souveraineté, la suprématie"
+     "fr": "la souveraineté, la suprématie",
+     "sv": "den högsta platsen"
     },
     {
      "pi": "gato",
@@ -2595,7 +2742,8 @@
      "vi": "đã đạt đến",
      "sw": "alifikia",
      "es": "llegó, alcanzado",
-     "fr": "parvint, atteint"
+     "fr": "parvint, atteint",
+     "sv": "som har nått"
     },
     {
      "pi": "appamādaṃ",
@@ -2612,7 +2760,8 @@
      "vi": "không phóng dật",
      "sw": "uangalifu",
      "es": "la vigilancia (atención vigilante)",
-     "fr": "la vigilance"
+     "fr": "la vigilance",
+     "sv": "vaksamhet"
     },
     {
      "pi": "pasaṃsanti",
@@ -2628,7 +2777,8 @@
      "vi": "(người ta) tán thán",
      "sw": "(watu) husifu",
      "es": "(la gente) alaba",
-     "fr": "(on) loue"
+     "fr": "(on) loue",
+     "sv": "(man) prisar"
     },
     {
      "pi": "pamādo",
@@ -2645,7 +2795,8 @@
      "vi": "phóng dật",
      "sw": "uzembe",
      "es": "la negligencia",
-     "fr": "la négligence"
+     "fr": "la négligence",
+     "sv": "försumlighet"
     },
     {
      "pi": "garahito",
@@ -2661,7 +2812,8 @@
      "vi": "bị chê trách",
      "sw": "hulaumiwa",
      "es": "reprobada, censurada",
-     "fr": "blâmée"
+     "fr": "blâmée",
+     "sv": "klandrad"
     },
     {
      "pi": "sadā",
@@ -2677,7 +2829,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     }
    ],
    "en_literal": "By heedfulness Maghavā went to supremacy among the gods. (People) praise heedfulness; heedlessness is always blamed.",
@@ -2694,7 +2847,8 @@
     "si": "අප්‍රමාදය නිසා මඝවා (ශක්‍රයා) දෙවියන් අතර ශ්‍රේෂ්ඨත්වයට පත් විය. අප්‍රමාදය ප්‍රශංසා ලබයි; ප්‍රමාදය සැමදා ගර්හාවට ලක් වෙයි.",
     "vi": "Nhờ không phóng dật, Maghavā đã trở thành vua của chư thiên. Không phóng dật được tán thán; phóng dật luôn bị chê trách.",
     "sw": "Kwa uangalifu, Maghavā alipanda hadi kuwa mkuu wa miungu. Uangalifu husifiwa; uzembe hulaumiwa daima.",
-    "fr": "Par la vigilance, Maghavā s’éleva à la souveraineté sur les dieux. La vigilance est louée ; la négligence est toujours blâmée."
+    "fr": "Par la vigilance, Maghavā s’éleva à la souveraineté sur les dieux. La vigilance est louée ; la négligence est toujours blâmée.",
+    "sv": "Genom vaksamhet steg Maghavā till den högsta platsen bland gudarna. Vaksamhet prisas; försumlighet klandras alltid."
    },
    "tr_status": {
     "en": "draft",
@@ -2707,7 +2861,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2751,6 +2906,13 @@
      "text": "Maghavā ni jina la Sakka, mkuu wa devā. Devā (hapa: “miungu”) ni viumbe wa ulimwengu wa juu; nao pia huzaliwa na kufa. Kwa mujibu wa maelezo ya kale, Sakka alipata cheo hicho kwa matendo mema aliyoyafanya kwa uangalifu alipokuwa binadamu.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "context",
+     "text": "Maghavā är ett namn på Sakka, gudarnas (devā) kung. Buddhismens gudar är varelser i högre världar som också föds och dör. Enligt kommentaren nådde Sakka sin ställning genom de goda gärningar han gjorde med vaksamhet när han var människa.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -2769,7 +2931,8 @@
     "si": "dhammapada/si_dhp_030.mp3",
     "vi": "dhammapada/vi_dhp_030.mp3",
     "sw": "dhammapada/sw_dhp_030.mp3",
-    "fr": "dhammapada/fr_dhp_030.mp3"
+    "fr": "dhammapada/fr_dhp_030.mp3",
+    "sv": "dhammapada/sv_dhp_030.mp3"
    },
    "verified": false
   },
@@ -2807,7 +2970,8 @@
      "vi": "ưa thích không phóng dật",
      "sw": "anayefurahia uangalifu",
      "es": "que se deleita en la vigilancia",
-     "fr": "qui se réjouit de la vigilance"
+     "fr": "qui se réjouit de la vigilance",
+     "sv": "som gläds åt vaksamhet"
     },
     {
      "pi": "bhikkhu",
@@ -2824,7 +2988,8 @@
      "vi": "tỳ-khưu",
      "sw": "bhikkhu (mtawa)",
      "es": "el monje",
-     "fr": "le moine"
+     "fr": "le moine",
+     "sv": "munk"
     },
     {
      "pi": "pamāde",
@@ -2841,7 +3006,8 @@
      "vi": "trong phóng dật",
      "sw": "katika uzembe",
      "es": "en la negligencia",
-     "fr": "dans la négligence"
+     "fr": "dans la négligence",
+     "sv": "i försumlighet"
     },
     {
      "pi": "bhayadassi",
@@ -2857,7 +3023,8 @@
      "vi": "thấy hiểm họa",
      "sw": "anayeona hatari",
      "es": "que ve peligro",
-     "fr": "qui voit le danger"
+     "fr": "qui voit le danger",
+     "sv": "som ser faran"
     },
     {
      "pi": "vā",
@@ -2873,7 +3040,8 @@
      "vi": "hay, và",
      "sw": "na, au",
      "es": "y, o",
-     "fr": "et, ou"
+     "fr": "et, ou",
+     "sv": "och, eller"
     },
     {
      "pi": "saṃyojanaṃ",
@@ -2890,7 +3058,8 @@
      "vi": "kiết sử",
      "sw": "kifungo",
      "es": "la atadura",
-     "fr": "l’entrave"
+     "fr": "l’entrave",
+     "sv": "boja"
     },
     {
      "pi": "aṇuṃ",
@@ -2906,7 +3075,8 @@
      "vi": "nhỏ, vi tế",
      "sw": "kidogo, kifiche",
      "es": "sutil",
-     "fr": "subtile"
+     "fr": "subtile",
+     "sv": "fin, liten"
     },
     {
      "pi": "thūlaṃ",
@@ -2922,7 +3092,8 @@
      "vi": "lớn, thô",
      "sw": "kikubwa",
      "es": "burda",
-     "fr": "grossière"
+     "fr": "grossière",
+     "sv": "grov, stor"
     },
     {
      "pi": "ḍahaṃ",
@@ -2938,7 +3109,8 @@
      "vi": "thiêu đốt",
      "sw": "akiteketeza, unaowaka",
      "es": "quemando, ardiendo",
-     "fr": "brûlant"
+     "fr": "brûlant",
+     "sv": "som bränner"
     },
     {
      "pi": "aggi",
@@ -2954,7 +3126,8 @@
      "vi": "lửa",
      "sw": "moto",
      "es": "el fuego",
-     "fr": "le feu"
+     "fr": "le feu",
+     "sv": "eld"
     },
     {
      "pi": "iva",
@@ -2970,7 +3143,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "gacchati",
@@ -2986,7 +3160,8 @@
      "vi": "đi, tiến lên",
      "sw": "huenda, husonga mbele",
      "es": "va, avanza",
-     "fr": "va, avance"
+     "fr": "va, avance",
+     "sv": "går"
     }
    ],
    "en_literal": "The monk who delights in heedfulness or sees danger in heedlessness goes like a fire, burning the fetter, subtle and gross.",
@@ -3003,7 +3178,8 @@
     "si": "අප්‍රමාදයෙහි ඇලුණු, ප්‍රමාදයෙහි බිය දක්නා භික්ෂුව, කුඩා මහත් සියලු සංයෝජන දවමින් ගින්නක් මෙන් ඉදිරියට යයි.",
     "vi": "Tỳ-khưu ưa thích không phóng dật, thấy hiểm họa trong phóng dật, tiến bước như ngọn lửa, thiêu đốt mọi kiết sử, dù nhỏ hay lớn.",
     "sw": "Bhikkhu anayefurahia uangalifu na kuona hatari katika uzembe husonga mbele kama moto, akiteketeza kila kifungo, kidogo au kikubwa.",
-    "fr": "Le moine qui se réjouit de la vigilance et voit le danger dans la négligence avance comme un feu, brûlant toute entrave, subtile ou grossière."
+    "fr": "Le moine qui se réjouit de la vigilance et voit le danger dans la négligence avance comme un feu, brûlant toute entrave, subtile ou grossière.",
+    "sv": "En munk som gläds åt vaksamhet och ser faran i försumlighet går fram som en eld och bränner varje boja, fin eller grov."
    },
    "tr_status": {
     "en": "draft",
@@ -3016,7 +3192,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -3039,6 +3216,13 @@
      "text": "Bhikkhu ni mtawa wa Kibuddha aliyepewa upadirisho kamili. Neno hili linaachwa katika Kipali.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Munk” återger bhikkhu: en fullt ordinerad buddhistisk munk som lever av det han får.",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -3057,7 +3241,8 @@
     "si": "dhammapada/si_dhp_031.mp3",
     "vi": "dhammapada/vi_dhp_031.mp3",
     "sw": "dhammapada/sw_dhp_031.mp3",
-    "fr": "dhammapada/fr_dhp_031.mp3"
+    "fr": "dhammapada/fr_dhp_031.mp3",
+    "sv": "dhammapada/sv_dhp_031.mp3"
    },
    "verified": false
   },
@@ -3095,7 +3280,8 @@
      "vi": "ưa thích không phóng dật",
      "sw": "anayefurahia uangalifu",
      "es": "que se deleita en la vigilancia",
-     "fr": "qui se réjouit de la vigilance"
+     "fr": "qui se réjouit de la vigilance",
+     "sv": "som gläds åt vaksamhet"
     },
     {
      "pi": "bhikkhu",
@@ -3112,7 +3298,8 @@
      "vi": "tỳ-khưu",
      "sw": "bhikkhu (mtawa)",
      "es": "el monje",
-     "fr": "le moine"
+     "fr": "le moine",
+     "sv": "munk"
     },
     {
      "pi": "pamāde",
@@ -3129,7 +3316,8 @@
      "vi": "trong phóng dật",
      "sw": "katika uzembe",
      "es": "en la negligencia",
-     "fr": "dans la négligence"
+     "fr": "dans la négligence",
+     "sv": "i försumlighet"
     },
     {
      "pi": "bhayadassi",
@@ -3145,7 +3333,8 @@
      "vi": "thấy hiểm họa",
      "sw": "anayeona hatari",
      "es": "que ve peligro",
-     "fr": "qui voit le danger"
+     "fr": "qui voit le danger",
+     "sv": "som ser faran"
     },
     {
      "pi": "vā",
@@ -3161,7 +3350,8 @@
      "vi": "hay, và",
      "sw": "na, au",
      "es": "y, o",
-     "fr": "et, ou"
+     "fr": "et, ou",
+     "sv": "och, eller"
     },
     {
      "pi": "abhabbo",
@@ -3177,7 +3367,8 @@
      "vi": "không thể",
      "sw": "hawezi",
      "es": "incapaz",
-     "fr": "incapable"
+     "fr": "incapable",
+     "sv": "oförmögen"
     },
     {
      "pi": "parihānāya",
@@ -3193,7 +3384,8 @@
      "vi": "thối đọa",
      "sw": "kuanguka, kurudi nyuma",
      "es": "de decaer",
-     "fr": "de déchoir"
+     "fr": "de déchoir",
+     "sv": "att falla tillbaka"
     },
     {
      "pi": "nibbānassa",
@@ -3210,7 +3402,8 @@
      "vi": "của Niết-bàn",
      "sw": "ya Nibbāna",
      "es": "del Nibbāna",
-     "fr": "du Nibbāna"
+     "fr": "du Nibbāna",
+     "sv": "Nibbānas"
     },
     {
      "pi": "eva",
@@ -3226,7 +3419,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "santike",
@@ -3242,7 +3436,8 @@
      "vi": "gần",
      "sw": "karibu na",
      "es": "cerca de",
-     "fr": "près de, proche de"
+     "fr": "près de, proche de",
+     "sv": "nära, i närheten av"
     }
    ],
    "en_literal": "The monk who delights in heedfulness or sees danger in heedlessness is incapable of falling away; he is indeed near Nibbāna.",
@@ -3259,7 +3454,8 @@
     "si": "අප්‍රමාදයෙහි ඇලුණු, ප්‍රමාදයෙහි බිය දක්නා භික්ෂුව පිරිහීමට නොහැකි ය; ඔහු නිවනට ළං වී සිටියි.",
     "vi": "Tỳ-khưu ưa thích không phóng dật, thấy hiểm họa trong phóng dật, sẽ không thể thối đọa: người ấy đã ở gần Niết-bàn.",
     "sw": "Bhikkhu anayefurahia uangalifu na kuona hatari katika uzembe hawezi kuanguka: yuko karibu na Nibbāna.",
-    "fr": "Le moine qui se réjouit de la vigilance et voit le danger dans la négligence ne peut déchoir : il est proche du Nibbāna."
+    "fr": "Le moine qui se réjouit de la vigilance et voit le danger dans la négligence ne peut déchoir : il est proche du Nibbāna.",
+    "sv": "En munk som gläds åt vaksamhet och ser faran i försumlighet kan inte falla tillbaka: han är nära Nibbāna."
    },
    "tr_status": {
     "en": "draft",
@@ -3272,7 +3468,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -3299,7 +3496,8 @@
     "si": "dhammapada/si_dhp_032.mp3",
     "vi": "dhammapada/vi_dhp_032.mp3",
     "sw": "dhammapada/sw_dhp_032.mp3",
-    "fr": "dhammapada/fr_dhp_032.mp3"
+    "fr": "dhammapada/fr_dhp_032.mp3",
+    "sv": "dhammapada/sv_dhp_032.mp3"
    },
    "verified": false
   }

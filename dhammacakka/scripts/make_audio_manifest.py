@@ -2,7 +2,7 @@
 """List the audio files to make for the Dhammacakkappavattana Sutta (same format as for the Dhammapada).
 
 - Pāli: the reading text, including the written-out parts, in Devanagari for a Hindi voice, with pauses between sentences.
-- Other languages: the translation, read by the voice in languages.json. Reading corrections come from
+- Other languages: the translation, read by the voice in languages.json ("tts_by_text" if this text has its own voice, else "tts"). Reading corrections come from
   dhammapada/scripts/tts_readings.json and, for this text only, scripts/tts_readings_dc.json.
 - A section too long for one request is split at a sentence end (pi_dc_19_1.mp3, pi_dc_19_2.mp3 …).
 - Sections without a translation are left out.
@@ -84,7 +84,7 @@ def items_for(s, lang):
         join = (lambda g: ''.join(g)) if lang == 'ja' else (lambda g: ' '.join(g))
         mk = lambda g, part: {'no': num, 'lang': lang, 'kind': 'examples', 'id': s['id'],
                               'title': f'{title} ({LANGS[lang]["name"]})' + (f' ({part})' if part else ''), 'text': join(g), 'rom': '',
-                              'tts_text': with_readings(join(g), lang), 'voice': LANGS[lang]['tts'], 'engine': LANGS[lang].get('engine', 'google'),
+                              'tts_text': with_readings(join(g), lang), 'voice': (LANGS[lang].get('tts_by_text') or {}).get('dhammacakka') or LANGS[lang]['tts'], 'engine': LANGS[lang].get('engine', 'google'),
                               'en': s['tr'].get('en') or '', 'r2_key': key(lang, num, part), 'url': f'{FILES_BASE}/{key(lang, num, part)}',
                               'tr_status': s['tr_status'].get(lang), 'verified': False}
     if len(groups) == 1: return [mk(groups[0], None)]

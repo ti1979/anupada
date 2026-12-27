@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 15,
  "range": "197-208",
@@ -51,7 +51,8 @@
      "vi": "vui thay",
      "sw": "kwa furaha kubwa",
      "es": "muy felices",
-     "fr": "très heureux"
+     "fr": "très heureux",
+     "sv": "i stor lycka"
     },
     {
      "pi": "vata",
@@ -67,7 +68,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "jīvāma",
@@ -83,7 +85,8 @@
      "vi": "chúng ta sống",
      "sw": "tunaishi",
      "es": "vivimos",
-     "fr": "nous vivons"
+     "fr": "nous vivons",
+     "sv": "vi lever"
     },
     {
      "pi": "verinesu",
@@ -99,7 +102,8 @@
      "vi": "giữa những người oán hận",
      "sw": "kati ya wenye chuki",
      "es": "entre quienes odian",
-     "fr": "parmi ceux qui haïssent"
+     "fr": "parmi ceux qui haïssent",
+     "sv": "bland de fientliga"
     },
     {
      "pi": "averino",
@@ -115,7 +119,8 @@
      "vi": "không oán hận",
      "sw": "bila chuki",
      "es": "libres de odio",
-     "fr": "sans haine"
+     "fr": "sans haine",
+     "sv": "utan hat"
     },
     {
      "pi": "verinesu",
@@ -131,7 +136,8 @@
      "vi": "giữa những người oán hận",
      "sw": "kati ya wenye chuki",
      "es": "entre quienes odian",
-     "fr": "parmi ceux qui haïssent"
+     "fr": "parmi ceux qui haïssent",
+     "sv": "bland de fientliga"
     },
     {
      "pi": "manussesu",
@@ -147,7 +153,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     },
     {
      "pi": "viharāma",
@@ -163,7 +170,8 @@
      "vi": "chúng ta sống",
      "sw": "tunaishi",
      "es": "vivimos",
-     "fr": "nous vivons"
+     "fr": "nous vivons",
+     "sv": "vi lever"
     },
     {
      "pi": "averino",
@@ -179,7 +187,8 @@
      "vi": "không oán hận",
      "sw": "bila chuki",
      "es": "libres de odio",
-     "fr": "sans haine"
+     "fr": "sans haine",
+     "sv": "utan hat"
     }
    ],
    "en_literal": "Very happily indeed we live, free from hostility among the hostile; among hostile people we dwell free from hostility.",
@@ -196,7 +205,8 @@
     "si": "වෛර කරන්නන් අතර අපි වෛරයෙන් තොරව සැබවින්ම සැපසේ වසමු; වෛර ඇති මිනිසුන් අතර අපි වෛර නැතිව වසමු.",
     "vi": "Vui thay chúng ta sống, không oán hận giữa những người oán hận; giữa những người oán hận, chúng ta sống không oán hận.",
     "sw": "Kwa kweli tunaishi kwa furaha, bila chuki kati ya wenye chuki; kati ya watu kama hawa, tunaishi bila chuki.",
-    "fr": "Vraiment, nous vivons heureux, sans haine parmi ceux qui haïssent ; parmi de tels hommes, nous vivons sans haine."
+    "fr": "Vraiment, nous vivons heureux, sans haine parmi ceux qui haïssent ; parmi de tels hommes, nous vivons sans haine.",
+    "sv": "I stor lycka lever vi, utan hat bland dem som hatar; bland hatande människor lever vi utan hat."
    },
    "tr_status": {
     "en": "draft",
@@ -209,7 +219,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -243,7 +254,8 @@
     "si": "dhammapada/si_dhp_197.mp3",
     "vi": "dhammapada/vi_dhp_197.mp3",
     "sw": "dhammapada/sw_dhp_197.mp3",
-    "fr": "dhammapada/fr_dhp_197.mp3"
+    "fr": "dhammapada/fr_dhp_197.mp3",
+    "sv": "dhammapada/sv_dhp_197.mp3"
    },
    "verified": false
   },
@@ -280,7 +292,8 @@
      "vi": "vui thay",
      "sw": "kwa furaha kubwa",
      "es": "muy felices",
-     "fr": "très heureux"
+     "fr": "très heureux",
+     "sv": "i stor lycka"
     },
     {
      "pi": "vata",
@@ -296,7 +309,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "jīvāma",
@@ -312,7 +326,8 @@
      "vi": "chúng ta sống",
      "sw": "tunaishi",
      "es": "vivimos",
-     "fr": "nous vivons"
+     "fr": "nous vivons",
+     "sv": "vi lever"
     },
     {
      "pi": "āturesu",
@@ -328,7 +343,8 @@
      "vi": "giữa những người khổ não",
      "sw": "kati ya wenye taabu",
      "es": "entre los afligidos",
-     "fr": "parmi ceux qui sont tourmentés"
+     "fr": "parmi ceux qui sont tourmentés",
+     "sv": "bland de plågade"
     },
     {
      "pi": "anāturā",
@@ -344,7 +360,8 @@
      "vi": "không khổ não",
      "sw": "bila taabu",
      "es": "sin aflicción",
-     "fr": "sans tourment"
+     "fr": "sans tourment",
+     "sv": "utan plåga"
     },
     {
      "pi": "āturesu",
@@ -360,7 +377,8 @@
      "vi": "giữa những người khổ não",
      "sw": "kati ya wenye taabu",
      "es": "entre los afligidos",
-     "fr": "parmi ceux qui sont tourmentés"
+     "fr": "parmi ceux qui sont tourmentés",
+     "sv": "bland de plågade"
     },
     {
      "pi": "manussesu",
@@ -376,7 +394,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     },
     {
      "pi": "viharāma",
@@ -392,7 +411,8 @@
      "vi": "chúng ta sống",
      "sw": "tunaishi",
      "es": "vivimos",
-     "fr": "nous vivons"
+     "fr": "nous vivons",
+     "sv": "vi lever"
     },
     {
      "pi": "anāturā",
@@ -408,7 +428,8 @@
      "vi": "không khổ não",
      "sw": "bila taabu",
      "es": "sin aflicción",
-     "fr": "sans tourment"
+     "fr": "sans tourment",
+     "sv": "utan plåga"
     }
    ],
    "en_literal": "Very happily indeed we live, unafflicted among the afflicted; among afflicted people we dwell unafflicted.",
@@ -425,7 +446,8 @@
     "si": "පීඩාවට පත් වූවන් අතර අපි පීඩාවෙන් තොරව සැබවින්ම සැපසේ වසමු; පීඩා ඇති මිනිසුන් අතර අපි පීඩා නැතිව වසමු.",
     "vi": "Vui thay chúng ta sống, không khổ não giữa những người khổ não; giữa những người khổ não, chúng ta sống không khổ não.",
     "sw": "Kwa kweli tunaishi kwa furaha, bila taabu kati ya wenye taabu; kati ya watu kama hawa, tunaishi bila taabu.",
-    "fr": "Vraiment, nous vivons heureux, sans tourment parmi ceux qui sont tourmentés ; parmi de tels hommes, nous vivons sans tourment."
+    "fr": "Vraiment, nous vivons heureux, sans tourment parmi ceux qui sont tourmentés ; parmi de tels hommes, nous vivons sans tourment.",
+    "sv": "I stor lycka lever vi, utan plåga bland de plågade; bland plågade människor lever vi utan plåga."
    },
    "tr_status": {
     "en": "draft",
@@ -438,7 +460,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -457,7 +480,8 @@
     "si": "dhammapada/si_dhp_198.mp3",
     "vi": "dhammapada/vi_dhp_198.mp3",
     "sw": "dhammapada/sw_dhp_198.mp3",
-    "fr": "dhammapada/fr_dhp_198.mp3"
+    "fr": "dhammapada/fr_dhp_198.mp3",
+    "sv": "dhammapada/sv_dhp_198.mp3"
    },
    "verified": false
   },
@@ -494,7 +518,8 @@
      "vi": "vui thay",
      "sw": "kwa furaha kubwa",
      "es": "muy felices",
-     "fr": "très heureux"
+     "fr": "très heureux",
+     "sv": "i stor lycka"
     },
     {
      "pi": "vata",
@@ -510,7 +535,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "jīvāma",
@@ -526,7 +552,8 @@
      "vi": "chúng ta sống",
      "sw": "tunaishi",
      "es": "vivimos",
-     "fr": "nous vivons"
+     "fr": "nous vivons",
+     "sv": "vi lever"
     },
     {
      "pi": "ussukesu",
@@ -542,7 +569,8 @@
      "vi": "giữa những người bôn ba",
      "sw": "kati ya wenye pupa",
      "es": "entre quienes se afanan",
-     "fr": "parmi ceux qui s’agitent"
+     "fr": "parmi ceux qui s’agitent",
+     "sv": "bland dem som jäktar"
     },
     {
      "pi": "anussukā",
@@ -558,7 +586,8 @@
      "vi": "không bôn ba",
      "sw": "bila pupa",
      "es": "libres de afán",
-     "fr": "sans agitation"
+     "fr": "sans agitation",
+     "sv": "utan jäkt"
     },
     {
      "pi": "ussukesu",
@@ -574,7 +603,8 @@
      "vi": "giữa những người bôn ba",
      "sw": "kati ya wenye pupa",
      "es": "entre quienes se afanan",
-     "fr": "parmi ceux qui s’agitent"
+     "fr": "parmi ceux qui s’agitent",
+     "sv": "bland dem som jäktar"
     },
     {
      "pi": "manussesu",
@@ -590,7 +620,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     },
     {
      "pi": "viharāma",
@@ -606,7 +637,8 @@
      "vi": "chúng ta sống",
      "sw": "tunaishi",
      "es": "vivimos",
-     "fr": "nous vivons"
+     "fr": "nous vivons",
+     "sv": "vi lever"
     },
     {
      "pi": "anussukā",
@@ -622,7 +654,8 @@
      "vi": "không bôn ba",
      "sw": "bila pupa",
      "es": "libres de afán",
-     "fr": "sans agitation"
+     "fr": "sans agitation",
+     "sv": "utan jäkt"
     }
    ],
    "en_literal": "Very happily indeed we live, not striving among the striving; among striving people we dwell not striving.",
@@ -639,7 +672,8 @@
     "si": "ආශාවෙන් වෙහෙසෙන්නන් අතර අපි එවැනි වෙහෙසකින් තොරව සැබවින්ම සැපසේ වසමු; වෙහෙසෙන මිනිසුන් අතර අපි නොවෙහෙසී වසමු.",
     "vi": "Vui thay chúng ta sống, không bôn ba giữa những người bôn ba; giữa những người bôn ba, chúng ta sống không bôn ba.",
     "sw": "Kwa kweli tunaishi kwa furaha, bila pupa kati ya wenye pupa; kati ya watu kama hawa, tunaishi bila pupa.",
-    "fr": "Vraiment, nous vivons heureux, sans agitation parmi ceux qui s’agitent ; parmi de tels hommes, nous vivons sans agitation."
+    "fr": "Vraiment, nous vivons heureux, sans agitation parmi ceux qui s’agitent ; parmi de tels hommes, nous vivons sans agitation.",
+    "sv": "I stor lycka lever vi, utan jäkt bland dem som jäktar; bland jäktande människor lever vi utan jäkt."
    },
    "tr_status": {
     "en": "draft",
@@ -652,7 +686,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -671,7 +706,8 @@
     "si": "dhammapada/si_dhp_199.mp3",
     "vi": "dhammapada/vi_dhp_199.mp3",
     "sw": "dhammapada/sw_dhp_199.mp3",
-    "fr": "dhammapada/fr_dhp_199.mp3"
+    "fr": "dhammapada/fr_dhp_199.mp3",
+    "sv": "dhammapada/sv_dhp_199.mp3"
    },
    "verified": false
   },
@@ -708,7 +744,8 @@
      "vi": "vui thay",
      "sw": "kwa furaha kubwa",
      "es": "muy felices",
-     "fr": "très heureux"
+     "fr": "très heureux",
+     "sv": "i stor lycka"
     },
     {
      "pi": "vata",
@@ -724,7 +761,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "jīvāma",
@@ -740,7 +778,8 @@
      "vi": "chúng ta sống",
      "sw": "tunaishi",
      "es": "vivimos",
-     "fr": "nous vivons"
+     "fr": "nous vivons",
+     "sv": "vi lever"
     },
     {
      "pi": "yesaṃ",
@@ -756,7 +795,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye kwake",
      "es": "en quien, para quien",
-     "fr": "en qui, pour qui"
+     "fr": "en qui, pour qui",
+     "sv": "för vilken, för vilka"
     },
     {
      "pi": "no",
@@ -772,7 +812,8 @@
      "vi": "chúng ta",
      "sw": "sisi, kwetu",
      "es": "nosotros, nos",
-     "fr": "nous"
+     "fr": "nous",
+     "sv": "vi, oss"
     },
     {
      "pi": "natthi",
@@ -788,7 +829,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "kiñcanaṃ",
@@ -804,7 +846,8 @@
      "vi": "điều gì (vướng bận)",
      "sw": "kitu chochote",
      "es": "nada",
-     "fr": "rien"
+     "fr": "rien",
+     "sv": "något"
     },
     {
      "pi": "pītibhakkhā",
@@ -820,7 +863,8 @@
      "vi": "lấy hỷ lạc làm thức ăn",
      "sw": "tunaolishwa na furaha",
      "es": "alimentándose de alegría",
-     "fr": "nous nourrissant de joie"
+     "fr": "nous nourrissant de joie",
+     "sv": "som livnär sig på glädje"
     },
     {
      "pi": "bhavissāma",
@@ -836,7 +880,8 @@
      "vi": "chúng ta sẽ như",
      "sw": "tutakuwa",
      "es": "seremos",
-     "fr": "nous serons"
+     "fr": "nous serons",
+     "sv": "vi ska vara"
     },
     {
      "pi": "devā",
@@ -852,7 +897,8 @@
      "vi": "chư thiên",
      "sw": "miungu",
      "es": "dioses",
-     "fr": "dieux"
+     "fr": "dieux",
+     "sv": "gudar"
     },
     {
      "pi": "ābhassarā",
@@ -868,7 +914,8 @@
      "vi": "Quang Âm (cõi trời ánh sáng)",
      "sw": "wenye kung’aa (miungu ya ulimwengu wa mwanga)",
      "es": "radiantes (dioses del mundo de la luz)",
-     "fr": "radieux (les dieux du monde de lumière)"
+     "fr": "radieux (les dieux du monde de lumière)",
+     "sv": "strålande (Ābhassara)"
     },
     {
      "pi": "yathā",
@@ -884,7 +931,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     }
    ],
    "en_literal": "Very happily indeed we live, we who have nothing. We shall feed on joy, like the radiant gods.",
@@ -901,7 +949,8 @@
     "si": "කිසිවක් තමාගේ යැයි නැති අපි සැබවින්ම සැපසේ වසමු. ආභස්සර දෙවියන් මෙන්, අපි ප්‍රීතිය ආහාරය කරගනිමු.",
     "vi": "Vui thay chúng ta sống, chúng ta không có gì vướng bận. Chúng ta sẽ lấy hỷ lạc làm thức ăn, như chư thiên Quang Âm.",
     "sw": "Kwa kweli tunaishi kwa furaha, sisi tusio na kitu chochote. Tutalishwa na furaha, kama miungu wenye kung’aa.",
-    "fr": "Vraiment, nous vivons heureux, nous qui ne possédons rien. Nous nous nourrirons de joie, comme les dieux radieux."
+    "fr": "Vraiment, nous vivons heureux, nous qui ne possédons rien. Nous nous nourrirons de joie, comme les dieux radieux.",
+    "sv": "I stor lycka lever vi, vi som inte äger något. Vi ska livnära oss på glädje, som de strålande gudarna."
    },
    "tr_status": {
     "en": "draft",
@@ -914,7 +963,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -958,6 +1008,13 @@
      "text": "Kwa mujibu wa maelezo ya kale, Buddha alisema mstari huu siku moja ambapo hakupata chakula kijijini. “Miungu wenye kung’aa” ni devā wa Ābhassara, wanaoishi kwa furaha badala ya chakula.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "context",
+     "text": "Enligt kommentaren uttalade Buddha versen en dag när han inte hade fått någon mat i byn. ”De strålande gudarna” är Ābhassara-gudarna, som lever av glädje i stället för mat.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -976,7 +1033,8 @@
     "si": "dhammapada/si_dhp_200.mp3",
     "vi": "dhammapada/vi_dhp_200.mp3",
     "sw": "dhammapada/sw_dhp_200.mp3",
-    "fr": "dhammapada/fr_dhp_200.mp3"
+    "fr": "dhammapada/fr_dhp_200.mp3",
+    "sv": "dhammapada/sv_dhp_200.mp3"
    },
    "verified": false
   },
@@ -1013,7 +1071,8 @@
      "vi": "chiến thắng",
      "sw": "ushindi",
      "es": "la victoria",
-     "fr": "la victoire"
+     "fr": "la victoire",
+     "sv": "seger"
     },
     {
      "pi": "veraṃ",
@@ -1030,7 +1089,8 @@
      "vi": "thù oán",
      "sw": "chuki",
      "es": "el odio",
-     "fr": "la haine"
+     "fr": "la haine",
+     "sv": "fiendskap"
     },
     {
      "pi": "pasavati",
@@ -1046,7 +1106,8 @@
      "vi": "sinh ra",
      "sw": "huzaa",
      "es": "engendra",
-     "fr": "engendre"
+     "fr": "engendre",
+     "sv": "föder"
     },
     {
      "pi": "dukkhaṃ",
@@ -1063,7 +1124,8 @@
      "vi": "trong khổ đau",
      "sw": "kwa maumivu",
      "es": "en el dolor",
-     "fr": "dans la douleur"
+     "fr": "dans la douleur",
+     "sv": "i smärta"
     },
     {
      "pi": "seti",
@@ -1079,7 +1141,8 @@
      "vi": "sống",
      "sw": "hulala, huishi",
      "es": "vive, yace",
-     "fr": "vit, gît"
+     "fr": "vit, gît",
+     "sv": "ligger, lever"
     },
     {
      "pi": "parājito",
@@ -1095,7 +1158,8 @@
      "vi": "kẻ bại",
      "sw": "aliyeshindwa",
      "es": "el vencido",
-     "fr": "le vaincu"
+     "fr": "le vaincu",
+     "sv": "den besegrade"
     },
     {
      "pi": "upasanto",
@@ -1111,7 +1175,8 @@
      "vi": "người an tịnh",
      "sw": "mwenye amani",
      "es": "quien está en paz",
-     "fr": "celui qui est apaisé"
+     "fr": "celui qui est apaisé",
+     "sv": "den fridfulla"
     },
     {
      "pi": "sukhaṃ",
@@ -1128,7 +1193,8 @@
      "vi": "an lạc",
      "sw": "kwa furaha",
      "es": "feliz",
-     "fr": "heureux"
+     "fr": "heureux",
+     "sv": "lyckligt"
     },
     {
      "pi": "seti",
@@ -1144,7 +1210,8 @@
      "vi": "sống",
      "sw": "hulala, huishi",
      "es": "vive, yace",
-     "fr": "vit, gît"
+     "fr": "vit, gît",
+     "sv": "ligger, lever"
     },
     {
      "pi": "hitvā",
@@ -1160,7 +1227,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "jayaparājayaṃ",
@@ -1176,7 +1244,8 @@
      "vi": "cả thắng lẫn bại",
      "sw": "ushindi na kushindwa",
      "es": "la victoria y la derrota",
-     "fr": "la victoire et la défaite"
+     "fr": "la victoire et la défaite",
+     "sv": "seger och nederlag"
     }
    ],
    "en_literal": "Victory begets enmity; the defeated one lies in pain. The peaceful one lies happily, having abandoned victory and defeat.",
@@ -1193,7 +1262,8 @@
     "si": "ජයග්‍රහණය වෛරය උපදවයි; පරාජිතයා දුකින් වසයි. සංසුන් වූ තැනැත්තා ජය පරාජය දෙකම අත්හැර සැපසේ වසයි.",
     "vi": "Chiến thắng sinh thù oán; kẻ bại sống trong khổ đau. Người an tịnh sống an lạc, vì đã buông bỏ cả thắng lẫn bại.",
     "sw": "Ushindi huzaa chuki; aliyeshindwa huishi kwa maumivu. Walio na amani huishi kwa furaha, wakiwa wameacha ushindi na kushindwa.",
-    "fr": "La victoire engendre la haine ; le vaincu vit dans la douleur. Les êtres apaisés vivent heureux, ayant renoncé à la victoire comme à la défaite."
+    "fr": "La victoire engendre la haine ; le vaincu vit dans la douleur. Les êtres apaisés vivent heureux, ayant renoncé à la victoire comme à la défaite.",
+    "sv": "Seger föder hat; den besegrade lever i smärta. Den fridfulla lever i lycka och har lämnat både seger och nederlag."
    },
    "tr_status": {
     "en": "draft",
@@ -1206,7 +1276,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1225,7 +1296,8 @@
     "si": "dhammapada/si_dhp_201.mp3",
     "vi": "dhammapada/vi_dhp_201.mp3",
     "sw": "dhammapada/sw_dhp_201.mp3",
-    "fr": "dhammapada/fr_dhp_201.mp3"
+    "fr": "dhammapada/fr_dhp_201.mp3",
+    "sv": "dhammapada/sv_dhp_201.mp3"
    },
    "verified": false
   },
@@ -1267,7 +1339,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "rāgasamo",
@@ -1283,7 +1356,8 @@
      "vi": "bằng tham dục",
      "sw": "kama tamaa",
      "es": "como la pasión",
-     "fr": "comme la convoitise"
+     "fr": "comme la convoitise",
+     "sv": "lik begäret"
     },
     {
      "pi": "aggi",
@@ -1299,7 +1373,8 @@
      "vi": "lửa",
      "sw": "moto",
      "es": "el fuego",
-     "fr": "le feu"
+     "fr": "le feu",
+     "sv": "eld"
     },
     {
      "pi": "natthi",
@@ -1315,7 +1390,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "dosasamo",
@@ -1331,7 +1407,8 @@
      "vi": "bằng sân hận",
      "sw": "kama chuki",
      "es": "como el odio",
-     "fr": "comme la haine"
+     "fr": "comme la haine",
+     "sv": "lik hatet"
     },
     {
      "pi": "kali",
@@ -1347,7 +1424,8 @@
      "vi": "vận rủi (thua khi gieo súc sắc)",
      "sw": "bahati mbaya (kete ya kushindwa)",
      "es": "la desgracia (la tirada perdedora en los dados)",
-     "fr": "le malheur (le coup perdant aux dés)"
+     "fr": "le malheur (le coup perdant aux dés)",
+     "sv": "olyckskast"
     },
     {
      "pi": "natthi",
@@ -1363,7 +1441,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "khandhasamā",
@@ -1379,7 +1458,8 @@
      "vi": "bằng các uẩn",
      "sw": "kama mafungu (matano)",
      "es": "como los agregados",
-     "fr": "comme les agrégats"
+     "fr": "comme les agrégats",
+     "sv": "lik tillvarons grupper"
     },
     {
      "pi": "dukkhā",
@@ -1395,7 +1475,8 @@
      "vi": "khổ",
      "sw": "mateso",
      "es": "el sufrimiento",
-     "fr": "la souffrance"
+     "fr": "la souffrance",
+     "sv": "lidanden"
     },
     {
      "pi": "natthi",
@@ -1411,7 +1492,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "santiparaṃ",
@@ -1427,7 +1509,8 @@
      "vi": "hơn sự an tịnh",
      "sw": "iliyo juu kuliko amani",
      "es": "más alta que la paz",
-     "fr": "supérieur à la paix"
+     "fr": "supérieur à la paix",
+     "sv": "högre än friden"
     },
     {
      "pi": "sukhaṃ",
@@ -1444,7 +1527,8 @@
      "vi": "an lạc",
      "sw": "furaha",
      "es": "la felicidad",
-     "fr": "le bonheur"
+     "fr": "le bonheur",
+     "sv": "lycka"
     }
    ],
    "en_literal": "There is no fire like lust, no losing throw like hatred, no sufferings like the aggregates, no happiness higher than peace.",
@@ -1461,7 +1545,8 @@
     "si": "රාගය වැනි ගින්නක් නැත; ද්වේෂය වැනි අවාසනාවක් නැත; ස්කන්ධ වැනි දුකක් නැත; සාමයට වඩා උසස් සැපයක් නැත.",
     "vi": "Không lửa nào bằng lửa tham dục, không vận rủi nào bằng sân hận, không khổ nào bằng các uẩn, không vui nào hơn sự an tịnh.",
     "sw": "Hakuna moto kama tamaa, hakuna bahati mbaya kama chuki, hakuna mateso kama mafungu matano, hakuna furaha iliyo juu kuliko amani.",
-    "fr": "Il n’est pas de feu comme la convoitise, pas de malheur comme la haine, pas de souffrance comme les agrégats, pas de bonheur supérieur à la paix."
+    "fr": "Il n’est pas de feu comme la convoitise, pas de malheur comme la haine, pas de souffrance comme les agrégats, pas de bonheur supérieur à la paix.",
+    "sv": "Ingen eld är som begäret, inget olyckskast i spelet som hatet, inget lidande som tillvarons fem grupper, ingen lycka högre än friden."
    },
    "tr_status": {
     "en": "draft",
@@ -1474,7 +1559,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1504,6 +1590,13 @@
      "text": "“Mafungu matano” (khandha) ni sehemu tano za maisha ya mtu: mwili, hisia, utambuzi, hali za moyo zilizotengenezwa na fahamu.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Tillvarons fem grupper” (khandha) är det som en levande varelse består av: kroppslig form, känsla, varseblivning, viljeformationer och medvetande.",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -1522,7 +1615,8 @@
     "si": "dhammapada/si_dhp_202.mp3",
     "vi": "dhammapada/vi_dhp_202.mp3",
     "sw": "dhammapada/sw_dhp_202.mp3",
-    "fr": "dhammapada/fr_dhp_202.mp3"
+    "fr": "dhammapada/fr_dhp_202.mp3",
+    "sv": "dhammapada/sv_dhp_202.mp3"
    },
    "verified": false
   },
@@ -1564,7 +1658,8 @@
      "vi": "đói là nặng nhất",
      "sw": "njaa ni (ugonjwa) mbaya kuliko yote",
      "es": "el hambre, la peor",
-     "fr": "la faim, la pire"
+     "fr": "la faim, la pire",
+     "sv": "med hungern som värst"
     },
     {
      "pi": "rogā",
@@ -1580,7 +1675,8 @@
      "vi": "bệnh",
      "sw": "magonjwa",
      "es": "enfermedad",
-     "fr": "des maladies"
+     "fr": "des maladies",
+     "sv": "sjukdomar"
     },
     {
      "pi": "saṅkhāraparamā",
@@ -1596,7 +1692,8 @@
      "vi": "các pháp hữu vi là lớn nhất",
      "sw": "hali zilizotengenezwa ni (mateso) makubwa kuliko yote",
      "es": "las cosas condicionadas, el peor",
-     "fr": "les formations, la pire"
+     "fr": "les formations, la pire",
+     "sv": "med det betingade som värst"
     },
     {
      "pi": "dukhā",
@@ -1612,7 +1709,8 @@
      "vi": "khổ",
      "sw": "mateso",
      "es": "el sufrimiento",
-     "fr": "la souffrance"
+     "fr": "la souffrance",
+     "sv": "lidanden"
     },
     {
      "pi": "etaṃ",
@@ -1628,7 +1726,8 @@
      "vi": "này, điều này",
      "sw": "hii, hili, huyu",
      "es": "esto, este",
-     "fr": "ceci, ce"
+     "fr": "ceci, ce",
+     "sv": "detta"
     },
     {
      "pi": "ñatvā",
@@ -1644,7 +1743,8 @@
      "vi": "đã biết",
      "sw": "wakijua, baada ya kujua",
      "es": "habiendo conocido, sabiendo",
-     "fr": "ayant connu, connaissant"
+     "fr": "ayant connu, connaissant",
+     "sv": "efter att ha förstått"
     },
     {
      "pi": "yathābhūtaṃ",
@@ -1660,7 +1760,8 @@
      "vi": "như thật",
      "sw": "kama lilivyo kweli",
      "es": "tal como es",
-     "fr": "tel que c’est vraiment"
+     "fr": "tel que c’est vraiment",
+     "sv": "som det verkligen är"
     },
     {
      "pi": "nibbānaṃ",
@@ -1677,7 +1778,8 @@
      "vi": "Niết-bàn",
      "sw": "Nibbāna",
      "es": "el Nibbāna",
-     "fr": "le Nibbāna"
+     "fr": "le Nibbāna",
+     "sv": "Nibbāna"
     },
     {
      "pi": "paramaṃ",
@@ -1693,7 +1795,8 @@
      "vi": "tối thượng",
      "sw": "kuu, bora kuliko yote",
      "es": "supremo",
-     "fr": "suprême"
+     "fr": "suprême",
+     "sv": "högst"
     },
     {
      "pi": "sukhaṃ",
@@ -1710,7 +1813,8 @@
      "vi": "an lạc",
      "sw": "furaha",
      "es": "la felicidad",
-     "fr": "le bonheur"
+     "fr": "le bonheur",
+     "sv": "lycka"
     }
    ],
    "en_literal": "Hunger is the greatest illness; conditioned things are the greatest suffering. Knowing this as it really is, nibbāna is the supreme happiness.",
@@ -1727,7 +1831,8 @@
     "si": "කුසගින්න දරුණුතම රෝගයයි; සංස්කාර දරුණුතම දුකයි. මෙය ඇති සැටියෙන් දන්නාට නිවන උතුම් සැපයයි.",
     "vi": "Đói là bệnh nặng nhất, các pháp hữu vi là khổ lớn nhất. Ai biết rõ điều này như thật, Niết-bàn là hạnh phúc tối thượng.",
     "sw": "Njaa ni ugonjwa mbaya kuliko yote, hali zilizotengenezwa ni mateso makubwa kuliko yote. Kwa yule anayejua hili kama lilivyo kweli, Nibbāna ni furaha iliyo kuu.",
-    "fr": "La faim est la pire des maladies, les formations la pire des souffrances. Pour celui qui le sait tel que c’est vraiment, le Nibbāna est le bonheur suprême."
+    "fr": "La faim est la pire des maladies, les formations la pire des souffrances. Pour celui qui le sait tel que c’est vraiment, le Nibbāna est le bonheur suprême.",
+    "sv": "Hungern är den värsta sjukdomen, det betingade är det värsta lidandet. För den som vet detta som det verkligen är, är Nibbāna den högsta lyckan."
    },
    "tr_status": {
     "en": "draft",
@@ -1740,7 +1845,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1774,7 +1880,8 @@
     "si": "dhammapada/si_dhp_203.mp3",
     "vi": "dhammapada/vi_dhp_203.mp3",
     "sw": "dhammapada/sw_dhp_203.mp3",
-    "fr": "dhammapada/fr_dhp_203.mp3"
+    "fr": "dhammapada/fr_dhp_203.mp3",
+    "sv": "dhammapada/sv_dhp_203.mp3"
    },
    "verified": false
   },
@@ -1820,7 +1927,8 @@
      "vi": "không bệnh là lớn nhất",
      "sw": "afya ni (faida) kubwa kuliko zote",
      "es": "la salud, la mayor",
-     "fr": "la santé, le plus grand"
+     "fr": "la santé, le plus grand",
+     "sv": "med hälsan som störst"
     },
     {
      "pi": "lābhā",
@@ -1836,7 +1944,8 @@
      "vi": "có được",
      "sw": "hupata",
      "es": "obtiene",
-     "fr": "obtient, trouve"
+     "fr": "obtient, trouve",
+     "sv": "vinner"
     },
     {
      "pi": "santuṭṭhiparamaṃ",
@@ -1852,7 +1961,8 @@
      "vi": "biết đủ là lớn nhất",
      "sw": "kuridhika ni (utajiri) mkubwa kuliko wote",
      "es": "el contento, la mayor",
-     "fr": "le contentement, la plus grande"
+     "fr": "le contentement, la plus grande",
+     "sv": "med förnöjsamheten som störst"
     },
     {
      "pi": "dhanaṃ",
@@ -1868,7 +1978,8 @@
      "vi": "của cải",
      "sw": "mali",
      "es": "la riqueza",
-     "fr": "la richesse"
+     "fr": "la richesse",
+     "sv": "rikedom"
     },
     {
      "pi": "vissāsaparamā",
@@ -1884,7 +1995,8 @@
      "vi": "sự tin cậy là tốt nhất",
      "sw": "kuaminiana ni (ndugu) bora kuliko wote",
      "es": "la confianza, el mejor",
-     "fr": "la confiance, le meilleur"
+     "fr": "la confiance, le meilleur",
+     "sv": "med tilliten som bäst"
     },
     {
      "pi": "ñāti",
@@ -1900,7 +2012,8 @@
      "vi": "họ hàng thân thích",
      "sw": "ndugu, jamaa",
      "es": "los parientes",
-     "fr": "les parents (la famille)"
+     "fr": "les parents (la famille)",
+     "sv": "släktingar"
     },
     {
      "pi": "nibbānaṃ",
@@ -1917,7 +2030,8 @@
      "vi": "Niết-bàn",
      "sw": "Nibbāna",
      "es": "el Nibbāna",
-     "fr": "le Nibbāna"
+     "fr": "le Nibbāna",
+     "sv": "Nibbāna"
     },
     {
      "pi": "paramaṃ",
@@ -1933,7 +2047,8 @@
      "vi": "tối thượng",
      "sw": "kuu, bora kuliko yote",
      "es": "supremo",
-     "fr": "suprême"
+     "fr": "suprême",
+     "sv": "högst"
     },
     {
      "pi": "sukhaṃ",
@@ -1950,7 +2065,8 @@
      "vi": "an lạc",
      "sw": "furaha",
      "es": "la felicidad",
-     "fr": "le bonheur"
+     "fr": "le bonheur",
+     "sv": "lycka"
     }
    ],
    "en_literal": "Health is the greatest gain; contentment is the greatest wealth; trust is the best relative; nibbāna is the supreme happiness.",
@@ -1967,7 +2083,8 @@
     "si": "නීරෝගී බව උතුම් ලාභයයි; සෑහීම උතුම් ධනයයි; විශ්වාසය උතුම් ඥාතියායි; නිවන උතුම් සැපයයි.",
     "vi": "Không bệnh là lợi ích lớn nhất, biết đủ là tài sản lớn nhất, sự tin cậy là người thân tốt nhất, Niết-bàn là hạnh phúc tối thượng.",
     "sw": "Afya ni faida kubwa kuliko zote, kuridhika ni utajiri mkubwa kuliko wote, kuaminiana ni ndugu bora kuliko wote, Nibbāna ni furaha iliyo kuu.",
-    "fr": "La santé est le plus grand des gains, le contentement la plus grande des richesses, la confiance le meilleur des parents, le Nibbāna le bonheur suprême."
+    "fr": "La santé est le plus grand des gains, le contentement la plus grande des richesses, la confiance le meilleur des parents, le Nibbāna le bonheur suprême.",
+    "sv": "Hälsa är den största vinsten, förnöjsamhet den största rikedomen, tillit den bästa släktingen, Nibbāna den högsta lyckan."
    },
    "tr_status": {
     "en": "draft",
@@ -1980,7 +2097,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2028,7 +2146,8 @@
     "si": "dhammapada/si_dhp_204.mp3",
     "vi": "dhammapada/vi_dhp_204.mp3",
     "sw": "dhammapada/sw_dhp_204.mp3",
-    "fr": "dhammapada/fr_dhp_204.mp3"
+    "fr": "dhammapada/fr_dhp_204.mp3",
+    "sv": "dhammapada/sv_dhp_204.mp3"
    },
    "verified": false
   },
@@ -2070,7 +2189,8 @@
      "vi": "vị độc cư",
      "sw": "ladha ya upweke",
      "es": "el sabor de la soledad",
-     "fr": "la saveur de la solitude"
+     "fr": "la saveur de la solitude",
+     "sv": "avskildhetens smak"
     },
     {
      "pi": "pitvā",
@@ -2086,7 +2206,8 @@
      "vi": "đã nếm",
      "sw": "akiwa amenywa, akiwa ameonja",
      "es": "habiendo saboreado",
-     "fr": "ayant goûté"
+     "fr": "ayant goûté",
+     "sv": "efter att ha druckit"
     },
     {
      "pi": "rasaṃ",
@@ -2102,7 +2223,8 @@
      "vi": "vị",
      "sw": "ladha",
      "es": "el sabor",
-     "fr": "la saveur"
+     "fr": "la saveur",
+     "sv": "smak"
     },
     {
      "pi": "upasamassa",
@@ -2118,7 +2240,8 @@
      "vi": "của an tịnh",
      "sw": "ya amani",
      "es": "de la paz",
-     "fr": "de la paix"
+     "fr": "de la paix",
+     "sv": "fridens"
     },
     {
      "pi": "ca",
@@ -2134,7 +2257,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "niddaro",
@@ -2150,7 +2274,8 @@
      "vi": "không còn sợ hãi",
      "sw": "huru kutoka kwa hofu",
      "es": "libre del miedo",
-     "fr": "libre de peur"
+     "fr": "libre de peur",
+     "sv": "fri från rädsla"
     },
     {
      "pi": "hoti",
@@ -2166,7 +2291,8 @@
      "vi": "trở nên",
      "sw": "huwa",
      "es": "es, llega a ser",
-     "fr": "est, devient"
+     "fr": "est, devient",
+     "sv": "blir"
     },
     {
      "pi": "nippāpo",
@@ -2182,7 +2308,8 @@
      "vi": "không còn điều ác",
      "sw": "huru kutoka kwa uovu",
      "es": "libre del mal",
-     "fr": "libre de mal"
+     "fr": "libre de mal",
+     "sv": "fri från det onda"
     },
     {
      "pi": "dhammapītirasaṃ",
@@ -2198,7 +2325,8 @@
      "vi": "vị hỷ lạc của Pháp",
      "sw": "ladha ya furaha ya Dhamma",
      "es": "la alegría del Dhamma",
-     "fr": "la joie du Dhamma"
+     "fr": "la joie du Dhamma",
+     "sv": "smaken av glädjen i Dhamma"
     },
     {
      "pi": "pivaṃ",
@@ -2214,7 +2342,8 @@
      "vi": "uống",
      "sw": "akinywa",
      "es": "bebiendo",
-     "fr": "s’abreuvant"
+     "fr": "s’abreuvant",
+     "sv": "som dricker"
     }
    ],
    "en_literal": "Having drunk the taste of solitude and the taste of peace, drinking the taste of joy in the Dhamma, one becomes free from fear, free from evil.",
@@ -2231,7 +2360,8 @@
     "si": "හුදෙකලාවේ රසය හා සාමයේ රසය විඳ, ධර්මයේ ප්‍රීතිය පානය කරන්නා බියෙන් තොර වෙයි; පාපයෙන් තොර වෙයි.",
     "vi": "Đã nếm vị độc cư và vị an tịnh, uống vị hỷ lạc của Pháp, người ấy không còn sợ hãi, không còn điều ác.",
     "sw": "Akiwa ameonja upweke na ladha ya amani, akinywa furaha ya Dhamma, mtu huwa huru kutoka kwa hofu na huru kutoka kwa uovu.",
-    "fr": "Ayant goûté la solitude et la saveur de la paix, s’abreuvant de la joie du Dhamma, on devient libre de peur et libre de mal."
+    "fr": "Ayant goûté la solitude et la saveur de la paix, s’abreuvant de la joie du Dhamma, on devient libre de peur et libre de mal.",
+    "sv": "Den som har smakat avskildhetens smak och fridens smak, och som dricker glädjen i Dhamma, blir fri från rädsla och fri från det onda."
    },
    "tr_status": {
     "en": "draft",
@@ -2244,7 +2374,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2263,7 +2394,8 @@
     "si": "dhammapada/si_dhp_205.mp3",
     "vi": "dhammapada/vi_dhp_205.mp3",
     "sw": "dhammapada/sw_dhp_205.mp3",
-    "fr": "dhammapada/fr_dhp_205.mp3"
+    "fr": "dhammapada/fr_dhp_205.mp3",
+    "sv": "dhammapada/sv_dhp_205.mp3"
    },
    "verified": false
   },
@@ -2300,7 +2432,8 @@
      "vi": "tốt lành",
      "sw": "vyema, jema",
      "es": "bueno, el bien",
-     "fr": "bon, le bien"
+     "fr": "bon, le bien",
+     "sv": "gott"
     },
     {
      "pi": "dassanaṃ",
@@ -2316,7 +2449,8 @@
      "vi": "được gặp",
      "sw": "kuona",
      "es": "ver",
-     "fr": "voir"
+     "fr": "voir",
+     "sv": "åsynen"
     },
     {
      "pi": "ariyānaṃ",
@@ -2333,7 +2467,8 @@
      "vi": "của các bậc Thánh",
      "sw": "ya watukufu",
      "es": "de los nobles",
-     "fr": "des nobles"
+     "fr": "des nobles",
+     "sv": "de ädlas"
     },
     {
      "pi": "sannivāso",
@@ -2349,7 +2484,8 @@
      "vi": "sống chung",
      "sw": "kuishi pamoja",
      "es": "vivir con",
-     "fr": "vivre avec"
+     "fr": "vivre avec",
+     "sv": "att leva tillsammans"
     },
     {
      "pi": "sadā",
@@ -2365,7 +2501,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "sukho",
@@ -2381,7 +2518,8 @@
      "vi": "an lạc, vui",
      "sw": "mwenye furaha",
      "es": "feliz",
-     "fr": "heureux"
+     "fr": "heureux",
+     "sv": "lycklig"
     },
     {
      "pi": "adassanena",
@@ -2397,7 +2535,8 @@
      "vi": "nhờ không phải gặp",
      "sw": "kwa kutowaona",
      "es": "sin ver",
-     "fr": "en n’ayant pas à voir"
+     "fr": "en n’ayant pas à voir",
+     "sv": "genom att inte se"
     },
     {
      "pi": "bālānaṃ",
@@ -2413,7 +2552,8 @@
      "vi": "kẻ ngu",
      "sw": "ya wapumbavu",
      "es": "de los necios",
-     "fr": "des insensés"
+     "fr": "des insensés",
+     "sv": "dårars"
     },
     {
      "pi": "niccaṃ",
@@ -2429,7 +2569,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "eva",
@@ -2445,7 +2586,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "sukhī",
@@ -2461,7 +2603,8 @@
      "vi": "an lạc, vui",
      "sw": "mwenye furaha",
      "es": "feliz",
-     "fr": "heureux"
+     "fr": "heureux",
+     "sv": "lycklig"
     },
     {
      "pi": "siyā",
@@ -2477,7 +2620,8 @@
      "vi": "là, sẽ là",
      "sw": "angekuwa, awe",
      "es": "sería, estaría",
-     "fr": "serait"
+     "fr": "serait",
+     "sv": "skulle vara"
     }
    ],
    "en_literal": "Good is the sight of the noble ones; living with them is always happy. By not seeing fools, one would always be happy.",
@@ -2494,7 +2638,8 @@
     "si": "ආර්‍යයන් දැකීම යහපති; ඔවුන් සමඟ වාසය සැම විටම සැපයකි. අඥානයන් දකින්නට සිදු නොවීමෙන් සැම විටම සතුටින් සිටිය හැකිය.",
     "vi": "Được gặp các bậc Thánh là điều tốt lành; sống chung với các ngài luôn an lạc. Không phải gặp kẻ ngu, ta sẽ luôn được an lạc.",
     "sw": "Ni vyema kuwaona watukufu; kuishi nao ni furaha daima. Kwa kutolazimika kuwaona wapumbavu, mtu angekuwa na furaha daima.",
-    "fr": "Il est bon de voir les nobles ; vivre avec eux est toujours une joie. En n’ayant pas à voir les insensés, on serait toujours heureux."
+    "fr": "Il est bon de voir les nobles ; vivre avec eux est toujours une joie. En n’ayant pas à voir les insensés, on serait toujours heureux.",
+    "sv": "Gott är det att se de ädla; att leva med dem är alltid lycka. Den som slapp se dårar skulle alltid vara lycklig."
    },
    "tr_status": {
     "en": "draft",
@@ -2507,7 +2652,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2526,7 +2672,8 @@
     "si": "dhammapada/si_dhp_206.mp3",
     "vi": "dhammapada/vi_dhp_206.mp3",
     "sw": "dhammapada/sw_dhp_206.mp3",
-    "fr": "dhammapada/fr_dhp_206.mp3"
+    "fr": "dhammapada/fr_dhp_206.mp3",
+    "sv": "dhammapada/sv_dhp_206.mp3"
    },
    "verified": false
   },
@@ -2569,7 +2716,8 @@
      "vi": "người đi chung với kẻ ngu",
      "sw": "anayeshirikiana na wapumbavu",
      "es": "quien anda con necios",
-     "fr": "celui qui fréquente les insensés"
+     "fr": "celui qui fréquente les insensés",
+     "sv": "den som går i dårars sällskap"
     },
     {
      "pi": "hi",
@@ -2585,7 +2733,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "dīghaṃ",
@@ -2601,7 +2750,8 @@
      "vi": "dài",
      "sw": "mrefu, ndefu",
      "es": "largo, larga",
-     "fr": "long, longue"
+     "fr": "long, longue",
+     "sv": "lång"
     },
     {
      "pi": "addhāna",
@@ -2617,7 +2767,8 @@
      "vi": "thời gian",
      "sw": "muda",
      "es": "largo tiempo",
-     "fr": "longtemps"
+     "fr": "longtemps",
+     "sv": "tid"
     },
     {
      "pi": "socati",
@@ -2633,7 +2784,8 @@
      "vi": "sầu muộn",
      "sw": "huhuzunika",
      "es": "se lamenta",
-     "fr": "s’afflige"
+     "fr": "s’afflige",
+     "sv": "sörjer"
     },
     {
      "pi": "dukkho",
@@ -2649,7 +2801,8 @@
      "vi": "khổ đau",
      "sw": "chungu, huleta maumivu",
      "es": "doloroso",
-     "fr": "douloureux"
+     "fr": "douloureux",
+     "sv": "smärtsamt"
     },
     {
      "pi": "bālehi",
@@ -2665,7 +2818,8 @@
      "vi": "với kẻ ngu",
      "sw": "na wapumbavu",
      "es": "con necios",
-     "fr": "avec les insensés"
+     "fr": "avec les insensés",
+     "sv": "med dårar"
     },
     {
      "pi": "saṃvāso",
@@ -2681,7 +2835,8 @@
      "vi": "sống chung",
      "sw": "kuishi pamoja",
      "es": "vivir con",
-     "fr": "vivre avec"
+     "fr": "vivre avec",
+     "sv": "att leva tillsammans"
     },
     {
      "pi": "amittena",
@@ -2697,7 +2852,8 @@
      "vi": "với kẻ thù",
      "sw": "na adui",
      "es": "con un enemigo",
-     "fr": "avec un ennemi"
+     "fr": "avec un ennemi",
+     "sv": "med en fiende"
     },
     {
      "pi": "iva",
@@ -2713,7 +2869,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "sabbadā",
@@ -2729,7 +2886,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "dhīro",
@@ -2745,7 +2903,8 @@
      "vi": "bậc trí",
      "sw": "mwenye hekima",
      "es": "el sabio",
-     "fr": "le sage"
+     "fr": "le sage",
+     "sv": "den visa"
     },
     {
      "pi": "ca",
@@ -2761,7 +2920,8 @@
      "vi": "còn, nhưng",
      "sw": "lakini",
      "es": "pero",
-     "fr": "mais"
+     "fr": "mais",
+     "sv": "men"
     },
     {
      "pi": "sukhasaṃvāso",
@@ -2777,7 +2937,8 @@
      "vi": "sống chung thì vui",
      "sw": "ni furaha kuishi naye",
      "es": "vivir con ellos es una alegría",
-     "fr": "vivre avec eux est une joie"
+     "fr": "vivre avec eux est une joie",
+     "sv": "god att leva tillsammans med"
     },
     {
      "pi": "ñātīnaṃ",
@@ -2793,7 +2954,8 @@
      "vi": "của người thân",
      "sw": "ya ndugu",
      "es": "de los parientes",
-     "fr": "des proches"
+     "fr": "des proches",
+     "sv": "av släktingar"
     },
     {
      "pi": "va",
@@ -2809,7 +2971,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "samāgamo",
@@ -2825,7 +2988,8 @@
      "vi": "sự sum họp",
      "sw": "kukutana, kuwa pamoja",
      "es": "el encuentro, estar entre",
-     "fr": "la rencontre, être parmi"
+     "fr": "la rencontre, être parmi",
+     "sv": "möte"
     }
    ],
    "en_literal": "One who walks in the company of fools grieves for a long time. Living with fools is always painful, as with an enemy; but the wise one is pleasant to live with, like a meeting of relatives.",
@@ -2842,7 +3006,8 @@
     "si": "අඥානයන් ඇසුරු කරන්නා දිගු කලක් ශෝක කරයි. අඥානයන් සමඟ වාසය සතුරෙකු සමඟ මෙන් සැම විටම දුකකි; නුවණැත්තන් සමඟ වාසය ඥාතීන් අතර සිටීම මෙන් සැපයකි.",
     "vi": "Ai đi chung với kẻ ngu sẽ phải sầu muộn lâu dài. Sống chung với kẻ ngu luôn khổ như sống chung với kẻ thù; sống chung với bậc trí thì vui như sum họp cùng người thân.",
     "sw": "Anayeshirikiana na wapumbavu huhuzunika kwa muda mrefu. Kuishi na wapumbavu huumiza daima, kama kuishi na adui; kuishi na wenye hekima ni furaha, kama kuwa kati ya jamaa.",
-    "fr": "Celui qui fréquente les insensés s’afflige longtemps. Vivre avec les insensés est toujours pénible, comme vivre avec un ennemi ; vivre avec les sages est une joie, comme être parmi les siens."
+    "fr": "Celui qui fréquente les insensés s’afflige longtemps. Vivre avec les insensés est toujours pénible, comme vivre avec un ennemi ; vivre avec les sages est une joie, comme être parmi les siens.",
+    "sv": "Den som går i dårars sällskap får sörja länge. Att leva med dårar är alltid smärtsamt, som att leva med en fiende; att leva med de visa är lycka, som att vara bland sina släktingar."
    },
    "tr_status": {
     "en": "draft",
@@ -2855,7 +3020,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2874,7 +3040,8 @@
     "si": "dhammapada/si_dhp_207.mp3",
     "vi": "dhammapada/vi_dhp_207.mp3",
     "sw": "dhammapada/sw_dhp_207.mp3",
-    "fr": "dhammapada/fr_dhp_207.mp3"
+    "fr": "dhammapada/fr_dhp_207.mp3",
+    "sv": "dhammapada/sv_dhp_207.mp3"
    },
    "verified": false
   },
@@ -2917,7 +3084,8 @@
      "vi": "vì vậy",
      "sw": "kwa hiyo, basi",
      "es": "pues",
-     "fr": "donc"
+     "fr": "donc",
+     "sv": "därför"
     },
     {
      "pi": "hi",
@@ -2933,7 +3101,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "dhīraṃ",
@@ -2949,7 +3118,8 @@
      "vi": "có trí",
      "sw": "mwenye hekima",
      "es": "sabio",
-     "fr": "sage"
+     "fr": "sage",
+     "sv": "vis"
     },
     {
      "pi": "ca",
@@ -2965,7 +3135,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "paññaṃ",
@@ -2981,7 +3152,8 @@
      "vi": "có trí tuệ",
      "sw": "mwenye busara",
      "es": "que discierne",
-     "fr": "avisé"
+     "fr": "avisé",
+     "sv": "insiktsfull"
     },
     {
      "pi": "ca",
@@ -2997,7 +3169,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "bahussutaṃ",
@@ -3013,7 +3186,8 @@
      "vi": "học rộng",
      "sw": "mwenye elimu",
      "es": "que ha aprendido mucho",
-     "fr": "instruit"
+     "fr": "instruit",
+     "sv": "lärd"
     },
     {
      "pi": "ca",
@@ -3029,7 +3203,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "dhorayhasīlaṃ",
@@ -3045,7 +3220,8 @@
      "vi": "kiên nhẫn (gánh vác)",
      "sw": "thabiti (anayebeba mzigo)",
      "es": "constante (que lleva la carga)",
-     "fr": "constant (qui porte le fardeau)"
+     "fr": "constant (qui porte le fardeau)",
+     "sv": "uthållig (som bär bördan)"
     },
     {
      "pi": "vatavantaṃ",
@@ -3061,7 +3237,8 @@
      "vi": "trọn bổn phận",
      "sw": "mtimizaji wa wajibu",
      "es": "cumplidor",
-     "fr": "dévoué"
+     "fr": "dévoué",
+     "sv": "plikttrogen"
     },
     {
      "pi": "ariyaṃ",
@@ -3077,7 +3254,8 @@
      "vi": "cao thượng (Thánh)",
      "sw": "tukufu, mtukufu",
      "es": "noble",
-     "fr": "noble"
+     "fr": "noble",
+     "sv": "ädel"
     },
     {
      "pi": "taṃ",
@@ -3093,7 +3271,8 @@
      "vi": "điều ấy",
      "sw": "hilo, huyo",
      "es": "eso, ese",
-     "fr": "cela, ce"
+     "fr": "cela, ce",
+     "sv": "det, den"
     },
     {
      "pi": "tādisaṃ",
@@ -3109,7 +3288,8 @@
      "vi": "như vậy",
      "sw": "kama hao, kama huyo",
      "es": "tales",
-     "fr": "tels"
+     "fr": "tels",
+     "sv": "sådan, sådana"
     },
     {
      "pi": "sappurisaṃ",
@@ -3125,7 +3305,8 @@
      "vi": "người hiền",
      "sw": "mtu mwema",
      "es": "persona buena",
-     "fr": "homme de bien"
+     "fr": "homme de bien",
+     "sv": "god människa"
     },
     {
      "pi": "sumedhaṃ",
@@ -3141,7 +3322,8 @@
      "vi": "sáng suốt",
      "sw": "mwenye akili",
      "es": "inteligente",
-     "fr": "intelligent"
+     "fr": "intelligent",
+     "sv": "klok"
     },
     {
      "pi": "bhajetha",
@@ -3157,7 +3339,8 @@
      "vi": "hãy gần gũi",
      "sw": "shirikiana na",
      "es": "busca su compañía",
-     "fr": "fréquente"
+     "fr": "fréquente",
+     "sv": "bör hålla sig till, umgås med"
     },
     {
      "pi": "nakkhattapathaṃ",
@@ -3173,7 +3356,8 @@
      "vi": "đường của các vì sao",
      "sw": "njia ya nyota",
      "es": "el camino de las estrellas",
-     "fr": "la route des étoiles"
+     "fr": "la route des étoiles",
+     "sv": "stjärnornas väg"
     },
     {
      "pi": "va",
@@ -3189,7 +3373,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "candimā",
@@ -3205,7 +3390,8 @@
      "vi": "vầng trăng",
      "sw": "mwezi",
      "es": "la luna",
-     "fr": "la lune"
+     "fr": "la lune",
+     "sv": "månen"
     }
    ],
    "en_literal": "Therefore: one who is wise, insightful and learned, enduring, dutiful, noble — such a good and intelligent person one should associate with, as the moon (follows) the path of the stars.",
@@ -3222,7 +3408,8 @@
     "si": "එබැවින්, සඳ තරු මඟ අනුගමනය කරන්නාක් මෙන්, නුවණැති, විමසිලිමත්, බොහෝ ඇසූ, ස්ථිර, යුතුකම් ඉටු කරන, උතුම් වූ එබඳු යහපත් බුද්ධිමත් පුද්ගලයෙකු අනුගමනය කරන්න.",
     "vi": "Vậy hãy theo bậc trí, người sáng suốt, học rộng, kiên nhẫn, trọn bổn phận, cao thượng — hãy gần gũi người hiền và sáng suốt như vậy, như mặt trăng đi theo đường của các vì sao.",
     "sw": "Basi mfuate yule aliye na hekima, mwenye busara na elimu, thabiti, mtimizaji wa wajibu na mtukufu, mtu mwema na mwenye akili kama huyo, kama mwezi unavyofuata njia ya nyota.",
-    "fr": "Suis donc celui qui est sage, avisé et instruit, constant, dévoué et noble, un tel homme de bien et intelligent, comme la lune suit la route des étoiles."
+    "fr": "Suis donc celui qui est sage, avisé et instruit, constant, dévoué et noble, un tel homme de bien et intelligent, comme la lune suit la route des étoiles.",
+    "sv": "Följ därför den som är vis, insiktsfull och lärd, uthållig, plikttrogen och ädel, en så god och klok människa, som månen följer stjärnornas väg."
    },
    "tr_status": {
     "en": "draft",
@@ -3235,7 +3422,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3254,7 +3442,8 @@
     "si": "dhammapada/si_dhp_208.mp3",
     "vi": "dhammapada/vi_dhp_208.mp3",
     "sw": "dhammapada/sw_dhp_208.mp3",
-    "fr": "dhammapada/fr_dhp_208.mp3"
+    "fr": "dhammapada/fr_dhp_208.mp3",
+    "sv": "dhammapada/sv_dhp_208.mp3"
    },
    "verified": false
   }

@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 12,
  "range": "157-166",
@@ -52,7 +52,8 @@
      "vi": "chính mình",
      "sw": "mwenyewe",
      "es": "a sí mismo, uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "sig själv"
     },
     {
      "pi": "ce",
@@ -68,7 +69,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "piyaṃ",
@@ -84,7 +86,8 @@
      "vi": "được quý mến",
      "sw": "mpendwa, hupendwa",
      "es": "querido",
-     "fr": "cher"
+     "fr": "cher",
+     "sv": "kär"
     },
     {
      "pi": "jaññā",
@@ -100,7 +103,8 @@
      "vi": "nếu biết",
      "sw": "ajue",
      "es": "sabe, si sabe",
-     "fr": "sait, si l’on se sait"
+     "fr": "sait, si l’on se sait",
+     "sv": "bör veta"
     },
     {
      "pi": "rakkheyya",
@@ -116,7 +120,8 @@
      "vi": "hãy phòng hộ",
      "sw": "alinde",
      "es": "debe guardar",
-     "fr": "doit garder (qu’il garde)"
+     "fr": "doit garder (qu’il garde)",
+     "sv": "bör vakta"
     },
     {
      "pi": "naṃ",
@@ -132,7 +137,8 @@
      "vi": "mình",
      "sw": "hilo, nafsi yake",
      "es": "a sí mismo, lo",
-     "fr": "soi-même, le"
+     "fr": "soi-même, le",
+     "sv": "det, sig själv"
     },
     {
      "pi": "surakkhitaṃ",
@@ -148,7 +154,8 @@
      "vi": "khéo giữ gìn",
      "sw": "aliyelindwa vizuri",
      "es": "bien guardado",
-     "fr": "bien gardé"
+     "fr": "bien gardé",
+     "sv": "väl vaktad"
     },
     {
      "pi": "tiṇṇaṃ",
@@ -164,7 +171,8 @@
      "vi": "trong ba",
      "sw": "kati ya vitatu",
      "es": "de las tres",
-     "fr": "des trois"
+     "fr": "des trois",
+     "sv": "av tre"
     },
     {
      "pi": "aññataraṃ",
@@ -180,7 +188,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "yāmaṃ",
@@ -196,7 +205,8 @@
      "vi": "thời kỳ (canh)",
      "sw": "kipindi (cha maisha)",
      "es": "la etapa (de la vida), la vigilia",
-     "fr": "la veille (de la vie)"
+     "fr": "la veille (de la vie)",
+     "sv": "nattvakt, tidsperiod"
     },
     {
      "pi": "paṭijaggeyya",
@@ -212,7 +222,8 @@
      "vi": "hãy tỉnh thức",
      "sw": "akeshe",
      "es": "permanece vigilante",
-     "fr": "reste vigilant"
+     "fr": "reste vigilant",
+     "sv": "bör hålla sig vaken"
     },
     {
      "pi": "paṇḍito",
@@ -229,7 +240,8 @@
      "vi": "bậc trí",
      "sw": "mwenye hekima",
      "es": "el sabio",
-     "fr": "le sage"
+     "fr": "le sage",
+     "sv": "den visa"
     }
    ],
    "en_literal": "If one knows oneself as dear, one should guard oneself well guarded. The wise one should keep awake during one of the three watches.",
@@ -246,7 +258,8 @@
     "si": "ඔබට ඔබ ප්‍රිය නම්, ඔබ හොඳින් රැකගන්න. නුවණැත්තා ජීවිතයේ යාම තුනෙන් අඩු තරමින් එකකවත් අවදියෙන් සිටිය යුතුය.",
     "vi": "Nếu biết thương mình, hãy khéo giữ gìn chính mình. Bậc trí hãy tỉnh thức ít nhất trong một trong ba thời kỳ của cuộc đời.",
     "sw": "Ikiwa unajipenda, jilinde vizuri. Mwenye hekima hukesha angalau katika kipindi kimoja kati ya vipindi vitatu vya maisha.",
-    "fr": "Si tu te tiens pour cher, garde-toi bien. Le sage reste vigilant pendant au moins l’une des trois veilles de la vie."
+    "fr": "Si tu te tiens pour cher, garde-toi bien. Le sage reste vigilant pendant au moins l’une des trois veilles de la vie.",
+    "sv": "Om du har dig själv kär, vakta dig själv väl. De visa håller sig vakna under åtminstone en av de tre nattvakterna."
    },
    "tr_status": {
     "en": "draft",
@@ -259,7 +272,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -303,6 +317,13 @@
      "text": "Kwa mujibu wa maelezo ya kale, “vipindi vitatu” ni ujana, utu uzima na uzee; usiku pia uligawanywa katika vipindi vitatu vya kukesha.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "Natten delades i tre vakter. Enligt kommentaren står de här för livets tre åldrar: ungdomen, medelåldern och ålderdomen.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -321,7 +342,8 @@
     "si": "dhammapada/si_dhp_157.mp3",
     "vi": "dhammapada/vi_dhp_157.mp3",
     "sw": "dhammapada/sw_dhp_157.mp3",
-    "fr": "dhammapada/fr_dhp_157.mp3"
+    "fr": "dhammapada/fr_dhp_157.mp3",
+    "sv": "dhammapada/sv_dhp_157.mp3"
    },
    "verified": false
   },
@@ -359,7 +381,8 @@
      "vi": "chính mình",
      "sw": "mwenyewe",
      "es": "a sí mismo, uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "sig själv"
     },
     {
      "pi": "eva",
@@ -375,7 +398,8 @@
      "vi": "chính, ngay",
      "sw": "tu, hasa",
      "es": "solo, mismo",
-     "fr": "seulement, même"
+     "fr": "seulement, même",
+     "sv": "just"
     },
     {
      "pi": "paṭhamaṃ",
@@ -391,7 +415,8 @@
      "vi": "trước",
      "sw": "kwanza",
      "es": "primero",
-     "fr": "d’abord"
+     "fr": "d’abord",
+     "sv": "först"
     },
     {
      "pi": "patirūpe",
@@ -407,7 +432,8 @@
      "vi": "vào điều đúng đắn",
      "sw": "katika yaliyo sawa",
      "es": "en lo que es correcto",
-     "fr": "dans ce qui est juste"
+     "fr": "dans ce qui est juste",
+     "sv": "i det som är rätt"
     },
     {
      "pi": "nivesaye",
@@ -423,7 +449,8 @@
      "vi": "hãy đặt",
      "sw": "ajiweke imara",
      "es": "establécete",
-     "fr": "établis-toi"
+     "fr": "établis-toi",
+     "sv": "bör grunda"
     },
     {
      "pi": "atha",
@@ -439,7 +466,8 @@
      "vi": "khi ấy",
      "sw": "basi, kisha",
      "es": "entonces",
-     "fr": "alors"
+     "fr": "alors",
+     "sv": "då"
     },
     {
      "pi": "aññaṃ",
@@ -455,7 +483,8 @@
      "vi": "một (đường) khác",
      "sw": "nyingine, mwingine",
      "es": "otro",
-     "fr": "un autre"
+     "fr": "un autre",
+     "sv": "en annan"
     },
     {
      "pi": "anusāseyya",
@@ -471,7 +500,8 @@
      "vi": "hãy dạy",
      "sw": "afundishe",
      "es": "enseñe, podrás enseñar",
-     "fr": "pourra enseigner"
+     "fr": "pourra enseigner",
+     "sv": "bör undervisa"
     },
     {
      "pi": "na",
@@ -487,7 +517,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "kilisseyya",
@@ -503,7 +534,8 @@
      "vi": "bị chê trách",
      "sw": "angelaumiwa, angechafuka",
      "es": "será reprochado",
-     "fr": "sera blâmé"
+     "fr": "sera blâmé",
+     "sv": "skulle få klander, befläckas"
     },
     {
      "pi": "paṇḍito",
@@ -520,7 +552,8 @@
      "vi": "bậc trí",
      "sw": "mwenye hekima",
      "es": "el sabio",
-     "fr": "le sage"
+     "fr": "le sage",
+     "sv": "den visa"
     }
    ],
    "en_literal": "One should first establish oneself in what is proper, then instruct another. (Thus) the wise one would not be blamed.",
@@ -537,7 +570,8 @@
     "si": "පළමුව තමා යහපතෙහි පිහිටුවා ගන්න; ඉන්පසු අනුන්ට උගන්වන්න. එසේ කරන නුවණැත්තාට දොස් නොලැබේ.",
     "vi": "Hãy tự đặt mình vào điều đúng đắn trước, rồi mới dạy người khác. Bậc trí làm như vậy sẽ không bị chê trách.",
     "sw": "Kwanza jiweke imara katika yaliyo sawa; kisha unaweza kuwafundisha wengine. Mwenye hekima anayefanya hivyo hatalaumiwa.",
-    "fr": "Établis-toi d’abord dans ce qui est juste ; alors tu pourras enseigner les autres. Le sage qui agit ainsi ne sera pas blâmé."
+    "fr": "Établis-toi d’abord dans ce qui est juste ; alors tu pourras enseigner les autres. Le sage qui agit ainsi ne sera pas blâmé.",
+    "sv": "Grunda först dig själv i det som är rätt, och undervisa sedan andra. Den visa som gör så får inget klander."
    },
    "tr_status": {
     "en": "draft",
@@ -550,7 +584,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -569,7 +604,8 @@
     "si": "dhammapada/si_dhp_158.mp3",
     "vi": "dhammapada/vi_dhp_158.mp3",
     "sw": "dhammapada/sw_dhp_158.mp3",
-    "fr": "dhammapada/fr_dhp_158.mp3"
+    "fr": "dhammapada/fr_dhp_158.mp3",
+    "sv": "dhammapada/sv_dhp_158.mp3"
    },
    "verified": false
   },
@@ -607,7 +643,8 @@
      "vi": "chính mình",
      "sw": "mwenyewe",
      "es": "a sí mismo, uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "sig själv"
     },
     {
      "pi": "ce",
@@ -623,7 +660,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "tathā",
@@ -639,7 +677,8 @@
      "vi": "cũng vậy",
      "sw": "ndivyo, hivyo",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så"
     },
     {
      "pi": "kayirā",
@@ -655,7 +694,8 @@
      "vi": "làm được",
      "sw": "angefanya",
      "es": "hace",
-     "fr": "fait"
+     "fr": "fait",
+     "sv": "skulle göra"
     },
     {
      "pi": "yathā",
@@ -671,7 +711,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "aññaṃ",
@@ -687,7 +728,8 @@
      "vi": "một (đường) khác",
      "sw": "nyingine, mwingine",
      "es": "otro",
-     "fr": "un autre"
+     "fr": "un autre",
+     "sv": "en annan"
     },
     {
      "pi": "anusāsati",
@@ -703,7 +745,8 @@
      "vi": "dạy",
      "sw": "hufundisha",
      "es": "enseña",
-     "fr": "enseigne"
+     "fr": "enseigne",
+     "sv": "undervisar"
     },
     {
      "pi": "sudanto",
@@ -719,7 +762,8 @@
      "vi": "khéo huấn luyện, khéo điều phục",
      "sw": "waliofunzwa vizuri",
      "es": "bien adiestrados, bien domado",
-     "fr": "bien dressés, bien dompté"
+     "fr": "bien dressés, bien dompté",
+     "sv": "väl tämjda"
     },
     {
      "pi": "vata",
@@ -735,7 +779,8 @@
      "vi": "quả thật",
      "sw": "hakika, kweli",
      "es": "en verdad",
-     "fr": "vraiment"
+     "fr": "vraiment",
+     "sv": "sannerligen"
     },
     {
      "pi": "dametha",
@@ -751,7 +796,8 @@
      "vi": "có thể điều phục",
      "sw": "angezoeza",
      "es": "adiestra",
-     "fr": "discipline"
+     "fr": "discipline",
+     "sv": "skulle tämja"
     },
     {
      "pi": "attā",
@@ -768,7 +814,8 @@
      "vi": "chính mình",
      "sw": "nafsi, mwenyewe",
      "es": "uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "en själv, jaget"
     },
     {
      "pi": "hi",
@@ -784,7 +831,8 @@
      "vi": "vì",
      "sw": "kwa maana",
      "es": "pues",
-     "fr": "car"
+     "fr": "car",
+     "sv": "för, ju"
     },
     {
      "pi": "kira",
@@ -800,7 +848,8 @@
      "vi": "thật vậy",
      "sw": "kweli (inasemekana)",
      "es": "en verdad, se dice",
-     "fr": "vraiment, dit-on"
+     "fr": "vraiment, dit-on",
+     "sv": "sägs det"
     },
     {
      "pi": "duddamo",
@@ -816,7 +865,8 @@
      "vi": "khó điều phục",
      "sw": "vigumu kuzoeza",
      "es": "difícil de adiestrar",
-     "fr": "difficile à discipliner"
+     "fr": "difficile à discipliner",
+     "sv": "svår att tämja"
     }
    ],
    "en_literal": "If one would make oneself as one instructs another, well tamed, one could indeed tame (others); for the self, it is said, is hard to tame.",
@@ -833,7 +883,8 @@
     "si": "අනුන්ට උගන්වන දේ තමා ද කරයි නම්, තමා හොඳින් හික්මුණු කෙනෙකුට අනුන් හික්මවිය හැකිය. තමා හික්මවීම සැබවින්ම දුෂ්කර ය.",
     "vi": "Nếu tự mình làm được như điều mình dạy người, thì khi đã khéo điều phục bản thân, ta có thể điều phục người khác. Tự điều phục mình thật là khó.",
     "sw": "Ukitenda wewe mwenyewe yale unayowafundisha wengine kutenda, basi, ukiwa umejizoeza vizuri, unaweza kuwazoeza wengine. Kujizoeza mwenyewe ni vigumu kweli.",
-    "fr": "Si tu fais toi-même ce que tu enseignes aux autres, alors, bien discipliné, tu pourras discipliner les autres. Se discipliner soi-même est vraiment difficile."
+    "fr": "Si tu fais toi-même ce que tu enseignes aux autres, alors, bien discipliné, tu pourras discipliner les autres. Se discipliner soi-même est vraiment difficile.",
+    "sv": "Om du själv gör så som du lär andra att göra, då kan du, väl tämjd, tämja andra. Sig själv är det verkligen svårt att tämja."
    },
    "tr_status": {
     "en": "draft",
@@ -846,7 +897,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -865,7 +917,8 @@
     "si": "dhammapada/si_dhp_159.mp3",
     "vi": "dhammapada/vi_dhp_159.mp3",
     "sw": "dhammapada/sw_dhp_159.mp3",
-    "fr": "dhammapada/fr_dhp_159.mp3"
+    "fr": "dhammapada/fr_dhp_159.mp3",
+    "sv": "dhammapada/sv_dhp_159.mp3"
    },
    "verified": false
   },
@@ -903,7 +956,8 @@
      "vi": "chính mình",
      "sw": "nafsi, mwenyewe",
      "es": "uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "en själv, jaget"
     },
     {
      "pi": "hi",
@@ -919,7 +973,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "attano",
@@ -936,7 +991,8 @@
      "vi": "của mình",
      "sw": "wa nafsi, lako mwenyewe",
      "es": "de uno mismo",
-     "fr": "de soi-même"
+     "fr": "de soi-même",
+     "sv": "ens egen"
     },
     {
      "pi": "nātho",
@@ -952,7 +1008,8 @@
      "vi": "nơi nương tựa",
      "sw": "kimbilio, mlinzi",
      "es": "el refugio, el protector",
-     "fr": "le refuge, le protecteur"
+     "fr": "le refuge, le protecteur",
+     "sv": "tillflykt, beskyddare"
     },
     {
      "pi": "ko",
@@ -968,7 +1025,8 @@
      "vi": "ai",
      "sw": "nani, gani",
      "es": "qué, quién",
-     "fr": "quel, qui"
+     "fr": "quel, qui",
+     "sv": "vilken, vem"
     },
     {
      "pi": "hi",
@@ -984,7 +1042,8 @@
      "vi": "vì",
      "sw": "kwa maana",
      "es": "pues",
-     "fr": "car"
+     "fr": "car",
+     "sv": "för, ju"
     },
     {
      "pi": "nātho",
@@ -1000,7 +1059,8 @@
      "vi": "nơi nương tựa",
      "sw": "kimbilio",
      "es": "refugio",
-     "fr": "refuge"
+     "fr": "refuge",
+     "sv": "tillflykt"
     },
     {
      "pi": "paro",
@@ -1016,7 +1076,8 @@
      "vi": "khác",
      "sw": "mwingine, wengine",
      "es": "otro",
-     "fr": "autre"
+     "fr": "autre",
+     "sv": "andra"
     },
     {
      "pi": "siyā",
@@ -1032,7 +1093,8 @@
      "vi": "có thể là",
      "sw": "lingeweza kuwepo",
      "es": "podría haber",
-     "fr": "pourrait-il y avoir"
+     "fr": "pourrait-il y avoir",
+     "sv": "kunde vara"
     },
     {
      "pi": "attanā",
@@ -1049,7 +1111,8 @@
      "vi": "bởi chính mình",
      "sw": "na nafsi, wewe mwenyewe",
      "es": "por uno mismo",
-     "fr": "par soi-même"
+     "fr": "par soi-même",
+     "sv": "genom sig själv"
     },
     {
      "pi": "hi",
@@ -1065,7 +1128,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "sudantena",
@@ -1081,7 +1145,8 @@
      "vi": "khéo huấn luyện, khéo điều phục",
      "sw": "waliofunzwa vizuri",
      "es": "bien adiestrados, bien domado",
-     "fr": "bien dressés, bien dompté"
+     "fr": "bien dressés, bien dompté",
+     "sv": "väl tämjda"
     },
     {
      "pi": "nāthaṃ",
@@ -1097,7 +1162,8 @@
      "vi": "nơi nương tựa",
      "sw": "kimbilio",
      "es": "un refugio",
-     "fr": "un refuge"
+     "fr": "un refuge",
+     "sv": "en tillflykt"
     },
     {
      "pi": "labhati",
@@ -1113,7 +1179,8 @@
      "vi": "có được",
      "sw": "hupata",
      "es": "obtiene",
-     "fr": "obtient, trouve"
+     "fr": "obtient, trouve",
+     "sv": "vinner"
     },
     {
      "pi": "dullabhaṃ",
@@ -1129,7 +1196,8 @@
      "vi": "khó tìm",
      "sw": "vigumu kupata",
      "es": "difícil de hallar",
-     "fr": "difficile à trouver"
+     "fr": "difficile à trouver",
+     "sv": "svår att vinna"
     }
    ],
    "en_literal": "The self is the refuge of the self; for what other refuge could there be? With a self well tamed, one gains a refuge hard to gain.",
@@ -1146,7 +1214,8 @@
     "si": "තමාට පිහිට තමාම ය; වෙන කවරෙක් පිහිට වේ ද? තමා හොඳින් හික්මුණු විට, ලැබීමට දුෂ්කර පිහිටක් ලැබේ.",
     "vi": "Chính mình là nơi nương tựa của mình; còn ai khác làm nơi nương tựa được? Khi đã khéo điều phục bản thân, ta có được nơi nương tựa khó tìm.",
     "sw": "Wewe mwenyewe ndiye kimbilio lako; kimbilio gani jingine lingeweza kuwepo? Ukiwa umejizoeza vizuri, unapata kimbilio ambalo ni vigumu kulipata.",
-    "fr": "Tu es ton propre refuge ; quel autre refuge pourrait-il y avoir ? Bien discipliné, tu trouves un refuge difficile à trouver."
+    "fr": "Tu es ton propre refuge ; quel autre refuge pourrait-il y avoir ? Bien discipliné, tu trouves un refuge difficile à trouver.",
+    "sv": "Du är din egen tillflykt; vilken annan tillflykt kunde det finnas? När du har tämjt dig själv väl, vinner du en tillflykt som är svår att finna."
    },
    "tr_status": {
     "en": "draft",
@@ -1159,7 +1228,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1189,6 +1259,13 @@
      "text": "“Kimbilio” ni tafsiri ya nātha (mlinzi, tegemeo). Mstari huu unafundisha kwamba kila mtu anapaswa kujitahidi mwenyewe katika njia.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Tillflykt” återger nātha (beskyddare, stöd). Versen lär att var och en själv måste göra ansträngningen på vägen.",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -1207,7 +1284,8 @@
     "si": "dhammapada/si_dhp_160.mp3",
     "vi": "dhammapada/vi_dhp_160.mp3",
     "sw": "dhammapada/sw_dhp_160.mp3",
-    "fr": "dhammapada/fr_dhp_160.mp3"
+    "fr": "dhammapada/fr_dhp_160.mp3",
+    "sv": "dhammapada/sv_dhp_160.mp3"
    },
    "verified": false
   },
@@ -1254,7 +1332,8 @@
      "vi": "do chính mình",
      "sw": "na wewe mwenyewe",
      "es": "por uno mismo",
-     "fr": "par soi-même"
+     "fr": "par soi-même",
+     "sv": "av en själv"
     },
     {
      "pi": "hi",
@@ -1270,7 +1349,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "kataṃ",
@@ -1286,7 +1366,8 @@
      "vi": "đã làm",
      "sw": "limetendwa",
      "es": "hecho",
-     "fr": "fait"
+     "fr": "fait",
+     "sv": "gjord"
     },
     {
      "pi": "pāpaṃ",
@@ -1303,7 +1384,8 @@
      "vi": "ác",
      "sw": "ovu, mabaya",
      "es": "malo, el mal",
-     "fr": "mauvais, le mal"
+     "fr": "mauvais, le mal",
+     "sv": "ont"
     },
     {
      "pi": "attajaṃ",
@@ -1319,7 +1401,8 @@
      "vi": "sinh ra từ mình",
      "sw": "uliozaliwa na wewe",
      "es": "nacido de uno",
-     "fr": "né de soi"
+     "fr": "né de soi",
+     "sv": "född ur en själv"
     },
     {
      "pi": "attasambhavaṃ",
@@ -1335,7 +1418,8 @@
      "vi": "khởi lên từ mình",
      "sw": "unaotokana na wewe",
      "es": "surgido de uno",
-     "fr": "issu de soi"
+     "fr": "issu de soi",
+     "sv": "uppkommen ur en själv"
     },
     {
      "pi": "abhimatthati",
@@ -1351,7 +1435,8 @@
      "vi": "nghiền nát",
      "sw": "humponda",
      "es": "tritura",
-     "fr": "broie"
+     "fr": "broie",
+     "sv": "krossar"
     },
     {
      "pi": "dummedhaṃ",
@@ -1367,7 +1452,8 @@
      "vi": "kẻ ngu",
      "sw": "mpumbavu",
      "es": "el necio",
-     "fr": "l’insensé"
+     "fr": "l’insensé",
+     "sv": "dåren"
     },
     {
      "pi": "vajiraṃ",
@@ -1383,7 +1469,8 @@
      "vi": "kim cương",
      "sw": "almasi",
      "es": "el diamante",
-     "fr": "le diamant"
+     "fr": "le diamant",
+     "sv": "en diamant"
     },
     {
      "pi": "va",
@@ -1399,7 +1486,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "asmamayaṃ",
@@ -1415,7 +1503,8 @@
      "vi": "bằng đá",
      "sw": "la jiwe",
      "es": "de piedra",
-     "fr": "de pierre"
+     "fr": "de pierre",
+     "sv": "gjord av sten"
     },
     {
      "pi": "maṇiṃ",
@@ -1431,7 +1520,8 @@
      "vi": "viên đá quý",
      "sw": "jiwe (hafifu)",
      "es": "una piedra preciosa",
-     "fr": "une pierre (moins dure)"
+     "fr": "une pierre (moins dure)",
+     "sv": "en ädelsten"
     }
    ],
    "en_literal": "The evil done by oneself, born of oneself, produced by oneself, crushes the fool, as a diamond (crushes) a gem made of stone.",
@@ -1448,7 +1538,8 @@
     "si": "තමා විසින්ම කළ, තමාගෙන්ම උපන්, තමාගෙන්ම හටගත් පාපය, දියමන්තියක් ගල් මැණිකක් කපා දමන්නාක් මෙන් අඥානයා පොඩි කරයි.",
     "vi": "Điều ác do chính mình làm, sinh ra từ mình, khởi lên từ mình, nghiền nát kẻ ngu như kim cương mài vỡ viên đá kém hơn.",
     "sw": "Uovu unaoutenda wewe mwenyewe, uliozaliwa na wewe na unaotokana na wewe, humponda mpumbavu kama almasi inavyosaga jiwe hafifu.",
-    "fr": "Le mal que tu fais toi-même, né de toi et issu de toi, broie l’insensé comme le diamant use une pierre moins dure."
+    "fr": "Le mal que tu fais toi-même, né de toi et issu de toi, broie l’insensé comme le diamant use une pierre moins dure.",
+    "sv": "Det onda man själv har gjort, som är fött och uppkommet ur en själv, krossar den oförståndiga, som diamanten krossar en ädelsten."
    },
    "tr_status": {
     "en": "draft",
@@ -1461,7 +1552,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1480,7 +1572,8 @@
     "si": "dhammapada/si_dhp_161.mp3",
     "vi": "dhammapada/vi_dhp_161.mp3",
     "sw": "dhammapada/sw_dhp_161.mp3",
-    "fr": "dhammapada/fr_dhp_161.mp3"
+    "fr": "dhammapada/fr_dhp_161.mp3",
+    "sv": "dhammapada/sv_dhp_161.mp3"
    },
    "verified": false
   },
@@ -1517,7 +1610,8 @@
      "vi": "những ai mà",
      "sw": "ambao ... wao, ambaye ... wake",
      "es": "cuyo, cuya",
-     "fr": "dont"
+     "fr": "dont",
+     "sv": "vars"
     },
     {
      "pi": "accantadussilyaṃ",
@@ -1533,7 +1627,8 @@
      "vi": "ác hạnh cùng cực",
      "sw": "mwenendo mbaya uliozidi",
      "es": "una conducta extremadamente mala",
-     "fr": "une mauvaise conduite extrême"
+     "fr": "une mauvaise conduite extrême",
+     "sv": "gränslöst ond vandel"
     },
     {
      "pi": "māluvā",
@@ -1549,7 +1644,8 @@
      "vi": "dây leo",
      "sw": "mmea unaotambaa",
      "es": "la enredadera",
-     "fr": "une liane"
+     "fr": "une liane",
+     "sv": "en slingerväxt"
     },
     {
      "pi": "sālaṃ",
@@ -1565,7 +1661,8 @@
      "vi": "cây sāla",
      "sw": "mti wa sāla",
      "es": "el árbol sāl",
-     "fr": "un arbre sāla"
+     "fr": "un arbre sāla",
+     "sv": "ett salträd"
     },
     {
      "pi": "iva",
@@ -1581,7 +1678,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "otthataṃ",
@@ -1597,7 +1695,8 @@
      "vi": "phủ kín",
      "sw": "uliofunikwa",
      "es": "cubierto",
-     "fr": "recouvert"
+     "fr": "recouvert",
+     "sv": "täckt, övervuxet"
     },
     {
      "pi": "karoti",
@@ -1613,7 +1712,8 @@
      "vi": "làm cho",
      "sw": "hufanya",
      "es": "hace",
-     "fr": "rend, fait"
+     "fr": "rend, fait",
+     "sv": "gör"
     },
     {
      "pi": "so",
@@ -1629,7 +1729,8 @@
      "vi": "người ấy",
      "sw": "yeye",
      "es": "él, ese",
-     "fr": "il, celui-là"
+     "fr": "il, celui-là",
+     "sv": "han, den"
     },
     {
      "pi": "tathā",
@@ -1645,7 +1746,8 @@
      "vi": "cũng vậy",
      "sw": "ndivyo, hivyo",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så"
     },
     {
      "pi": "attānaṃ",
@@ -1662,7 +1764,8 @@
      "vi": "tự mình",
      "sw": "yeye mwenyewe",
      "es": "a sí mismo",
-     "fr": "lui-même"
+     "fr": "lui-même",
+     "sv": "sig själv"
     },
     {
      "pi": "yathā",
@@ -1678,7 +1781,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "naṃ",
@@ -1694,7 +1798,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "icchatī",
@@ -1710,7 +1815,8 @@
      "vi": "mong muốn",
      "sw": "hutamani",
      "es": "desearía, desea",
-     "fr": "souhaiterait, souhaite"
+     "fr": "souhaiterait, souhaite",
+     "sv": "önskar"
     },
     {
      "pi": "diso",
@@ -1726,7 +1832,8 @@
      "vi": "kẻ thù",
      "sw": "adui",
      "es": "un enemigo",
-     "fr": "un ennemi"
+     "fr": "un ennemi",
+     "sv": "en fiende"
     }
    ],
    "en_literal": "One whose misconduct is extreme, like a creeper overspreading a sāl tree, makes himself just as his enemy wishes him (to be).",
@@ -1752,7 +1859,8 @@
     "si": "සල් ගසක් වසා පැතිරෙන වැලක් මෙන්, අතිශයින් දුස්සීල වූ තැනැත්තා, සතුරෙකු ඔහුට කැමති දේම තමාට කරගනී.",
     "vi": "Kẻ có ác hạnh cùng cực, như dây leo phủ kín cây sāla, tự làm cho mình đúng như điều kẻ thù mong muốn.",
     "sw": "Yule ambaye mwenendo wake mbaya umezidi, kama mmea unaotambaa unaoufunika mti wa sāla, hujifanyia yeye mwenyewe kile hasa ambacho adui angetamani.",
-    "fr": "Celui dont la mauvaise conduite est extrême, comme une liane qui s’étend sur un arbre sāla, se fait à lui-même exactement ce qu’un ennemi lui souhaiterait."
+    "fr": "Celui dont la mauvaise conduite est extrême, comme une liane qui s’étend sur un arbre sāla, se fait à lui-même exactement ce qu’un ennemi lui souhaiterait.",
+    "sv": "Den vars onda vandel saknar gräns, som en slingerväxt som täcker ett salträd, gör mot sig själv just det som en fiende skulle önska."
    },
    "tr_status": {
     "en": "draft",
@@ -1765,7 +1873,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1784,7 +1893,8 @@
     "si": "dhammapada/si_dhp_162.mp3",
     "vi": "dhammapada/vi_dhp_162.mp3",
     "sw": "dhammapada/sw_dhp_162.mp3",
-    "fr": "dhammapada/fr_dhp_162.mp3"
+    "fr": "dhammapada/fr_dhp_162.mp3",
+    "sv": "dhammapada/sv_dhp_162.mp3"
    },
    "verified": false
   },
@@ -1821,7 +1931,8 @@
      "vi": "dễ làm",
      "sw": "rahisi kufanya",
      "es": "fácil de hacer",
-     "fr": "facile à faire"
+     "fr": "facile à faire",
+     "sv": "lätta att göra"
     },
     {
      "pi": "asādhūni",
@@ -1837,7 +1948,8 @@
      "vi": "điều xấu",
      "sw": "mambo mabaya",
      "es": "lo malo",
-     "fr": "ce qui est mauvais"
+     "fr": "ce qui est mauvais",
+     "sv": "dåliga ting"
     },
     {
      "pi": "attano",
@@ -1854,7 +1966,8 @@
      "vi": "cho mình",
      "sw": "kwako, kwa nafsi yako",
      "es": "para uno mismo",
-     "fr": "pour soi"
+     "fr": "pour soi",
+     "sv": "för en själv"
     },
     {
      "pi": "ahitāni",
@@ -1870,7 +1983,8 @@
      "vi": "có hại",
      "sw": "yenye madhara",
      "es": "dañino",
-     "fr": "nuisible"
+     "fr": "nuisible",
+     "sv": "skadliga"
     },
     {
      "pi": "ca",
@@ -1886,7 +2000,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "yaṃ",
@@ -1902,7 +2017,8 @@
      "vi": "gì, sao",
      "sw": "nini, gani",
      "es": "qué, quién",
-     "fr": "quoi, qui"
+     "fr": "quoi, qui",
+     "sv": "vad, vilken"
     },
     {
      "pi": "ve",
@@ -1918,7 +2034,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "hitaṃ",
@@ -1934,7 +2051,8 @@
      "vi": "có lợi",
      "sw": "yenye manufaa",
      "es": "beneficioso",
-     "fr": "bénéfique"
+     "fr": "bénéfique",
+     "sv": "nyttigt"
     },
     {
      "pi": "ca",
@@ -1950,7 +2068,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "sādhuṃ",
@@ -1966,7 +2085,8 @@
      "vi": "tốt lành",
      "sw": "vyema, jema",
      "es": "bueno, el bien",
-     "fr": "bon, le bien"
+     "fr": "bon, le bien",
+     "sv": "gott"
     },
     {
      "pi": "ca",
@@ -1982,7 +2102,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "taṃ",
@@ -1998,7 +2119,8 @@
      "vi": "điều ấy",
      "sw": "hilo, huyo",
      "es": "eso, ese",
-     "fr": "cela, ce"
+     "fr": "cela, ce",
+     "sv": "det, den"
     },
     {
      "pi": "ve",
@@ -2014,7 +2136,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "paramadukkaraṃ",
@@ -2030,7 +2153,8 @@
      "vi": "vô cùng khó làm",
      "sw": "vigumu sana kufanya",
      "es": "muy difícil de hacer",
-     "fr": "très difficile à faire"
+     "fr": "très difficile à faire",
+     "sv": "mycket svårt att göra"
     }
    ],
    "en_literal": "Easy to do are things that are bad and harmful to oneself; what is beneficial and good, that is supremely hard to do.",
@@ -2047,7 +2171,8 @@
     "si": "නරක දේ හා තමාට අහිතකර දේ කිරීම පහසු ය. යහපත් හා හිතකර දේ කිරීම ඉතා දුෂ්කර ය.",
     "vi": "Điều xấu và có hại cho mình thì dễ làm. Điều tốt và có lợi thì vô cùng khó làm.",
     "sw": "Mambo mabaya na yenye madhara kwako ni rahisi kufanya. Yaliyo mema na yenye manufaa ni vigumu sana kufanya.",
-    "fr": "Ce qui est mauvais et nuisible pour soi est facile à faire. Ce qui est bon et bénéfique est très difficile à faire."
+    "fr": "Ce qui est mauvais et nuisible pour soi est facile à faire. Ce qui est bon et bénéfique est très difficile à faire.",
+    "sv": "Det som är dåligt och skadligt för en själv är lätt att göra. Det som är gott och nyttigt är mycket svårt att göra."
    },
    "tr_status": {
     "en": "draft",
@@ -2060,7 +2185,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2079,7 +2205,8 @@
     "si": "dhammapada/si_dhp_163.mp3",
     "vi": "dhammapada/vi_dhp_163.mp3",
     "sw": "dhammapada/sw_dhp_163.mp3",
-    "fr": "dhammapada/fr_dhp_163.mp3"
+    "fr": "dhammapada/fr_dhp_163.mp3",
+    "sv": "dhammapada/sv_dhp_163.mp3"
    },
    "verified": false
   },
@@ -2122,7 +2249,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "sāsanaṃ",
@@ -2138,7 +2266,8 @@
      "vi": "lời dạy",
      "sw": "mafundisho",
      "es": "la enseñanza",
-     "fr": "l’enseignement"
+     "fr": "l’enseignement",
+     "sv": "läran"
     },
     {
      "pi": "arahataṃ",
@@ -2154,7 +2283,8 @@
      "vi": "của các bậc A-la-hán",
      "sw": "ya arahant",
      "es": "de los arahants",
-     "fr": "des arahants"
+     "fr": "des arahants",
+     "sv": "arahanternas"
     },
     {
      "pi": "ariyānaṃ",
@@ -2171,7 +2301,8 @@
      "vi": "của các bậc Thánh",
      "sw": "ya watukufu",
      "es": "de los nobles",
-     "fr": "des nobles"
+     "fr": "des nobles",
+     "sv": "de ädlas"
     },
     {
      "pi": "dhammajīvinaṃ",
@@ -2187,7 +2318,8 @@
      "vi": "sống theo Pháp",
      "sw": "wanaoishi kwa Dhamma",
      "es": "que viven según el Dhamma",
-     "fr": "qui vivent selon le Dhamma"
+     "fr": "qui vivent selon le Dhamma",
+     "sv": "som lever efter Dhamma"
     },
     {
      "pi": "paṭikkosati",
@@ -2203,7 +2335,8 @@
      "vi": "chê bai",
      "sw": "hudharau",
      "es": "desprecia",
-     "fr": "méprise"
+     "fr": "méprise",
+     "sv": "hånar"
     },
     {
      "pi": "dummedho",
@@ -2219,7 +2352,8 @@
      "vi": "kẻ ngu",
      "sw": "mpumbavu",
      "es": "el necio",
-     "fr": "l’insensé"
+     "fr": "l’insensé",
+     "sv": "dåren"
     },
     {
      "pi": "diṭṭhiṃ",
@@ -2235,7 +2369,8 @@
      "vi": "tà kiến (quan điểm)",
      "sw": "mtazamo",
      "es": "una visión (errónea)",
-     "fr": "une vue (fausse)"
+     "fr": "une vue (fausse)",
+     "sv": "en åsikt"
     },
     {
      "pi": "nissāya",
@@ -2251,7 +2386,8 @@
      "vi": "dựa vào",
      "sw": "akishikilia",
      "es": "aferrado a",
-     "fr": "attaché à"
+     "fr": "attaché à",
+     "sv": "som håller fast vid"
     },
     {
      "pi": "pāpikaṃ",
@@ -2267,7 +2403,8 @@
      "vi": "ác",
      "sw": "ovu, mabaya",
      "es": "malo, el mal",
-     "fr": "mauvais, le mal"
+     "fr": "mauvais, le mal",
+     "sv": "ont"
     },
     {
      "pi": "phalāni",
@@ -2283,7 +2420,8 @@
      "vi": "trái",
      "sw": "matunda",
      "es": "el fruto",
-     "fr": "des fruits"
+     "fr": "des fruits",
+     "sv": "frukter"
     },
     {
      "pi": "kaṭṭhakassa",
@@ -2299,7 +2437,8 @@
      "vi": "của cây lau",
      "sw": "ya mwanzi",
      "es": "de la caña",
-     "fr": "du roseau"
+     "fr": "du roseau",
+     "sv": "av kaṭṭhaka-vassen"
     },
     {
      "pi": "iva",
@@ -2315,7 +2454,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "attaghātāya",
@@ -2331,7 +2471,8 @@
      "vi": "để tự hủy hoại",
      "sw": "kwa maangamizi yake mwenyewe",
      "es": "para su propia ruina",
-     "fr": "pour sa propre ruine"
+     "fr": "pour sa propre ruine",
+     "sv": "till sin egen undergång"
     },
     {
      "pi": "phallati",
@@ -2347,7 +2488,8 @@
      "vi": "kết trái",
      "sw": "huzaa matunda",
      "es": "da fruto",
-     "fr": "fructifie"
+     "fr": "fructifie",
+     "sv": "bär frukt"
     }
    ],
    "en_literal": "The fool who, relying on an evil view, reviles the teaching of the arahants, the noble ones who live by the Dhamma, bears fruit for his own destruction, like the fruits of the kaṭṭhaka reed.",
@@ -2364,7 +2506,8 @@
     "si": "වැරදි දෘෂ්ටියක් ඇසුරු කොට, රහතන් වහන්සේලාගේ හා ධර්මයේ හැසිරෙන ආර්‍යයන්ගේ ඉගැන්වීම පිළිකුල් කරන අඥානයා, ඵල හටගත් විට මැරී යන උණ ගසක් මෙන් තමාගේම විනාශයට ඵල දරයි.",
     "vi": "Kẻ ngu dựa vào tà kiến mà chê bai lời dạy của các bậc A-la-hán, các bậc Thánh sống theo Pháp, sẽ kết trái tự hủy hoại mình, như cây lau chết khi ra trái.",
     "sw": "Mpumbavu ambaye, akishikilia mtazamo potofu, hudharau mafundisho ya arahant, watukufu wanaoishi kwa Dhamma, huzaa matunda ya maangamizi yake mwenyewe, kama mwanzi unaokufa unapozaa matunda.",
-    "fr": "L’insensé qui, attaché à une vue fausse, méprise l’enseignement des arahants, les nobles qui vivent selon le Dhamma, porte des fruits pour sa propre ruine, comme le roseau qui meurt en fructifiant."
+    "fr": "L’insensé qui, attaché à une vue fausse, méprise l’enseignement des arahants, les nobles qui vivent selon le Dhamma, porte des fruits pour sa propre ruine, comme le roseau qui meurt en fructifiant.",
+    "sv": "Den oförståndiga som håller fast vid en ond åsikt och hånar läran från arahanterna, de ädla som lever efter Dhamma, bär frukt till sin egen undergång, som vassen som dör när den har burit frukt."
    },
    "tr_status": {
     "en": "draft",
@@ -2377,7 +2520,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2392,6 +2536,13 @@
      "type": "term",
      "text": "Aina fulani ya mwanzi (kaṭṭhaka) hufa baada ya kuzaa matunda: matunda yake ndiyo mwisho wake.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
+     "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "En sorts vass eller bambu (kaṭṭhaka) dör när den har burit frukt: dess frukt är dess slut.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
      "by": "draft"
     }
    ],
@@ -2411,7 +2562,8 @@
     "si": "dhammapada/si_dhp_164.mp3",
     "vi": "dhammapada/vi_dhp_164.mp3",
     "sw": "dhammapada/sw_dhp_164.mp3",
-    "fr": "dhammapada/fr_dhp_164.mp3"
+    "fr": "dhammapada/fr_dhp_164.mp3",
+    "sv": "dhammapada/sv_dhp_164.mp3"
    },
    "verified": false
   },
@@ -2459,7 +2611,8 @@
      "vi": "do chính mình",
      "sw": "na wewe mwenyewe",
      "es": "por uno mismo",
-     "fr": "par soi-même"
+     "fr": "par soi-même",
+     "sv": "av en själv"
     },
     {
      "pi": "hi",
@@ -2475,7 +2628,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "kataṃ",
@@ -2491,7 +2645,8 @@
      "vi": "đã làm",
      "sw": "limetendwa",
      "es": "hecho",
-     "fr": "fait"
+     "fr": "fait",
+     "sv": "gjord"
     },
     {
      "pi": "pāpaṃ",
@@ -2508,7 +2663,8 @@
      "vi": "ác",
      "sw": "ovu, mabaya",
      "es": "malo, el mal",
-     "fr": "mauvais, le mal"
+     "fr": "mauvais, le mal",
+     "sv": "ont"
     },
     {
      "pi": "attanā",
@@ -2525,7 +2681,8 @@
      "vi": "do chính mình",
      "sw": "na wewe mwenyewe",
      "es": "por uno mismo",
-     "fr": "par soi-même"
+     "fr": "par soi-même",
+     "sv": "av en själv"
     },
     {
      "pi": "saṅkilissati",
@@ -2541,7 +2698,8 @@
      "vi": "nhiễm ô",
      "sw": "mtu huchafuliwa",
      "es": "uno se mancha",
-     "fr": "on se souille"
+     "fr": "on se souille",
+     "sv": "man blir oren"
     },
     {
      "pi": "attanā",
@@ -2558,7 +2716,8 @@
      "vi": "do chính mình",
      "sw": "na wewe mwenyewe",
      "es": "por uno mismo",
-     "fr": "par soi-même"
+     "fr": "par soi-même",
+     "sv": "av en själv"
     },
     {
      "pi": "akataṃ",
@@ -2574,7 +2733,8 @@
      "vi": "không làm",
      "sw": "haukutendwa, huachwa",
      "es": "no hecho",
-     "fr": "non fait, évité"
+     "fr": "non fait, évité",
+     "sv": "inte gjort"
     },
     {
      "pi": "pāpaṃ",
@@ -2591,7 +2751,8 @@
      "vi": "ác",
      "sw": "ovu, mabaya",
      "es": "malo, el mal",
-     "fr": "mauvais, le mal"
+     "fr": "mauvais, le mal",
+     "sv": "ont"
     },
     {
      "pi": "attanā",
@@ -2608,7 +2769,8 @@
      "vi": "do chính mình",
      "sw": "na wewe mwenyewe",
      "es": "por uno mismo",
-     "fr": "par soi-même"
+     "fr": "par soi-même",
+     "sv": "av en själv"
     },
     {
      "pi": "va",
@@ -2624,7 +2786,8 @@
      "vi": "chính, chỉ",
      "sw": "peke yake, mwenyewe",
      "es": "solo, uno mismo",
-     "fr": "seul, soi-même"
+     "fr": "seul, soi-même",
+     "sv": "bara"
     },
     {
      "pi": "visujjhati",
@@ -2640,7 +2803,8 @@
      "vi": "thanh tịnh",
      "sw": "mtu hutakaswa",
      "es": "uno se purifica",
-     "fr": "on se purifie"
+     "fr": "on se purifie",
+     "sv": "man blir ren"
     },
     {
      "pi": "suddhī",
@@ -2656,7 +2820,8 @@
      "vi": "thanh tịnh",
      "sw": "usafi",
      "es": "la pureza",
-     "fr": "la pureté"
+     "fr": "la pureté",
+     "sv": "renhet"
     },
     {
      "pi": "asuddhi",
@@ -2672,7 +2837,8 @@
      "vi": "nhiễm ô",
      "sw": "uchafu",
      "es": "la impureza",
-     "fr": "l’impureté"
+     "fr": "l’impureté",
+     "sv": "orenhet"
     },
     {
      "pi": "paccattaṃ",
@@ -2688,7 +2854,8 @@
      "vi": "do mỗi người",
      "sw": "ya kila mtu mwenyewe",
      "es": "de cada uno",
-     "fr": "propres à chacun"
+     "fr": "propres à chacun",
+     "sv": "var och ens egen"
     },
     {
      "pi": "na",
@@ -2704,7 +2871,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "añño",
@@ -2720,7 +2888,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "aññaṃ",
@@ -2736,7 +2905,8 @@
      "vi": "một (đường) khác",
      "sw": "nyingine, mwingine",
      "es": "otro",
-     "fr": "un autre"
+     "fr": "un autre",
+     "sv": "en annan"
     },
     {
      "pi": "visodhaye",
@@ -2752,7 +2922,8 @@
      "vi": "có thể làm cho thanh tịnh",
      "sw": "anaweza kumtakasa",
      "es": "puede purificar",
-     "fr": "peut purifier"
+     "fr": "peut purifier",
+     "sv": "kan rena"
     }
    ],
    "en_literal": "By oneself is evil done; by oneself one is defiled. By oneself evil is not done; by oneself alone one is purified. Purity and impurity are individual; no one can purify another.",
@@ -2769,7 +2940,8 @@
     "si": "තමා විසින්ම පව් කරයි; තමා විසින්ම කිලිටි වෙයි. තමා විසින්ම පවින් වැළකෙයි; තමා විසින්ම පිරිසිදු වෙයි. පිරිසිදු බව හා අපිරිසිදු බව එක් එක් පුද්ගලයාටම අයත් ය; කිසිවෙකුට තවත් කෙනෙකු පිරිසිදු කළ නොහැක.",
     "vi": "Tự mình làm điều ác, tự mình nhiễm ô. Tự mình không làm điều ác, tự mình thanh tịnh. Thanh tịnh hay nhiễm ô là do mỗi người; không ai có thể làm cho người khác thanh tịnh.",
     "sw": "Uovu hutendwa na wewe mwenyewe; unachafuliwa na wewe mwenyewe. Uovu huachwa na wewe mwenyewe; unatakaswa na wewe mwenyewe. Usafi na uchafu ni mali ya kila mtu mwenyewe; hakuna anayeweza kumtakasa mwingine.",
-    "fr": "C’est par soi-même que le mal est fait ; par soi-même qu’on se souille. C’est par soi-même que le mal est évité ; par soi-même qu’on se purifie. Pureté et impureté sont propres à chacun ; nul ne peut purifier autrui."
+    "fr": "C’est par soi-même que le mal est fait ; par soi-même qu’on se souille. C’est par soi-même que le mal est évité ; par soi-même qu’on se purifie. Pureté et impureté sont propres à chacun ; nul ne peut purifier autrui.",
+    "sv": "Genom sig själv gör man det onda, genom sig själv blir man oren. Genom sig själv avstår man från det onda, genom sig själv blir man ren. Renhet och orenhet är var och ens egen sak; ingen kan rena någon annan."
    },
    "tr_status": {
     "en": "draft",
@@ -2782,7 +2954,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2801,7 +2974,8 @@
     "si": "dhammapada/si_dhp_165.mp3",
     "vi": "dhammapada/vi_dhp_165.mp3",
     "sw": "dhammapada/sw_dhp_165.mp3",
-    "fr": "dhammapada/fr_dhp_165.mp3"
+    "fr": "dhammapada/fr_dhp_165.mp3",
+    "sv": "dhammapada/sv_dhp_165.mp3"
    },
    "verified": false
   },
@@ -2838,7 +3012,8 @@
      "vi": "lợi ích của mình",
      "sw": "manufaa yako mwenyewe",
      "es": "tu propio bien",
-     "fr": "ton propre bien"
+     "fr": "ton propre bien",
+     "sv": "sitt eget bästa"
     },
     {
      "pi": "paratthena",
@@ -2854,7 +3029,8 @@
      "vi": "vì lợi ích của người khác",
      "sw": "kwa ajili ya manufaa ya wengine",
      "es": "por el bien de otros",
-     "fr": "pour le bien d’autrui"
+     "fr": "pour le bien d’autrui",
+     "sv": "för andras bästa"
     },
     {
      "pi": "bahunā",
@@ -2870,7 +3046,8 @@
      "vi": "lớn",
      "sw": "makubwa, mengi",
      "es": "grande",
-     "fr": "grand"
+     "fr": "grand",
+     "sv": "stor"
     },
     {
      "pi": "pi",
@@ -2886,7 +3063,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "na",
@@ -2902,7 +3080,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "hāpaye",
@@ -2918,7 +3097,8 @@
      "vi": "nên bỏ quên",
      "sw": "aache, apuuze",
      "es": "descuides",
-     "fr": "néglige"
+     "fr": "néglige",
+     "sv": "bör försumma"
     },
     {
      "pi": "attadatthaṃ",
@@ -2934,7 +3114,8 @@
      "vi": "lợi ích của mình",
      "sw": "manufaa yako mwenyewe",
      "es": "tu propio bien",
-     "fr": "ton propre bien"
+     "fr": "ton propre bien",
+     "sv": "sitt eget bästa"
     },
     {
      "pi": "abhiññāya",
@@ -2950,7 +3131,8 @@
      "vi": "biết rõ",
      "sw": "akijua wazi",
      "es": "conociendo con claridad",
-     "fr": "connaissant clairement"
+     "fr": "connaissant clairement",
+     "sv": "efter att klart ha förstått"
     },
     {
      "pi": "sadatthapasuto",
@@ -2966,7 +3148,8 @@
      "vi": "chuyên tâm vào lợi ích của mình",
      "sw": "akijitoa kwa manufaa yake",
      "es": "dedicado a su propio bien",
-     "fr": "consacré à son propre bien"
+     "fr": "consacré à son propre bien",
+     "sv": "som ägnar sig åt sitt eget bästa"
     },
     {
      "pi": "siyā",
@@ -2982,7 +3165,8 @@
      "vi": "hãy là",
      "sw": "awe, iwe",
      "es": "debe ser, sea",
-     "fr": "doit être, soit"
+     "fr": "doit être, soit",
+     "sv": "bör vara"
     }
    ],
    "en_literal": "One should not neglect one's own good for another's good, however great. Having clearly known one's own good, one should be intent on one's own good.",
@@ -2999,7 +3183,8 @@
     "si": "අනුන්ගේ යහපත කෙතරම් විශාල වුවද, ඒ සඳහා තමාගේ සැබෑ යහපත අතපසු නොකරන්න. තමාගේ යහපත කුමක්දැයි පැහැදිලිව දැන, එයට කැපවන්න.",
     "vi": "Chớ vì lợi ích của người khác, dù lớn đến đâu, mà bỏ quên lợi ích chân thật của mình. Hãy biết rõ lợi ích của mình là gì và chuyên tâm vào đó.",
     "sw": "Usiache manufaa yako halisi kwa ajili ya manufaa ya wengine, hata yakiwa makubwa kiasi gani. Jua wazi manufaa yako ni nini, na ujitoe kwayo.",
-    "fr": "Ne néglige pas ton propre vrai bien pour le bien d’autrui, si grand soit-il. Connais clairement quel est ton propre bien, et consacre-toi à lui."
+    "fr": "Ne néglige pas ton propre vrai bien pour le bien d’autrui, si grand soit-il. Connais clairement quel est ton propre bien, et consacre-toi à lui.",
+    "sv": "Försumma inte ditt eget sanna bästa för andras bästa, hur stort det än är. Se klart vad ditt eget bästa är, och ägna dig åt det."
    },
    "tr_status": {
     "en": "draft",
@@ -3012,7 +3197,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -3056,6 +3242,13 @@
      "text": "Kwa mujibu wa maelezo ya kale, “manufaa yako halisi” ni kufanya mazoezi ya Dhamma hadi kuamka; hii haimaanishi kuacha kuwasaidia wengine.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "context",
+     "text": "Enligt kommentaren är ”ditt eget sanna bästa” att öva Dhamma ända till uppvaknandet. Det betyder inte att man ska sluta hjälpa andra.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -3074,7 +3267,8 @@
     "si": "dhammapada/si_dhp_166.mp3",
     "vi": "dhammapada/vi_dhp_166.mp3",
     "sw": "dhammapada/sw_dhp_166.mp3",
-    "fr": "dhammapada/fr_dhp_166.mp3"
+    "fr": "dhammapada/fr_dhp_166.mp3",
+    "sv": "dhammapada/sv_dhp_166.mp3"
    },
    "verified": false
   }

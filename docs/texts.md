@@ -25,6 +25,7 @@ The numbers show how many verses or sections are translated, and how far they ha
 | Vietnamese (Tiếng Việt) | 423 / 423 (423 draft) | 21 / 21 (21 draft) |
 | Swahili (Kiswahili) | 423 / 423 (423 draft) | 21 / 21 (21 draft) |
 | French (Français) | 423 / 423 (423 draft) | 21 / 21 (21 draft) |
+| Swedish (Svenska) | 423 / 423 (423 draft) | 21 / 21 (21 draft) |
 <!-- status:progress:end -->
 
 The word-by-word glosses are also available in all these languages, for 5,544 words in the Dhammapada and 813 in the Dhammacakkappavattana Sutta.

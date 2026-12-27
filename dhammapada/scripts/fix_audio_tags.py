@@ -10,7 +10,7 @@ Title, track, voice and comment stay as they are. The download files (r2/dhammap
 """
 import argparse, collections, json, os, struct, sys, time
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-NAMES = {'en': 'English', 'ja': 'Japanese', 'es': 'Spanish', 'th': 'Thai', 'my': 'Burmese', 'km': 'Khmer', 'lo': 'Lao', 'si': 'Sinhala', 'vi': 'Vietnamese', 'sw': 'Swahili', 'fr': 'French', 'pi': 'Pāli'}
+NAMES = {'en': 'English', 'ja': 'Japanese', 'es': 'Spanish', 'th': 'Thai', 'my': 'Burmese', 'km': 'Khmer', 'lo': 'Lao', 'si': 'Sinhala', 'vi': 'Vietnamese', 'sw': 'Swahili', 'fr': 'French', 'sv': 'Swedish', 'pi': 'Pāli'}
 SETS = [(os.path.join(ROOT, 'r2', 'dhammapada'), 'Dhammapada'), (os.path.join(ROOT, '..', 'dhammacakka', 'r2', 'dhammacakka'), 'Dhammacakkappavattana Sutta')]
 
 def album(path, text):

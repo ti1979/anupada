@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 22,
  "range": "306-319",
@@ -60,7 +60,8 @@
      "vi": "kẻ nói dối",
      "sw": "mwongo",
      "es": "quien miente",
-     "fr": "le menteur"
+     "fr": "le menteur",
+     "sv": "den som ljuger"
     },
     {
      "pi": "nirayaṃ",
@@ -76,7 +77,8 @@
      "vi": "vào địa ngục",
      "sw": "kwenye ulimwengu wa mateso",
      "es": "al infierno (niraya)",
-     "fr": "en enfer (niraya)"
+     "fr": "en enfer (niraya)",
+     "sv": "till helvetet"
     },
     {
      "pi": "upeti",
@@ -92,7 +94,8 @@
      "vi": "đi, tiến lên",
      "sw": "huenda, husonga mbele",
      "es": "va, avanza",
-     "fr": "va, avance"
+     "fr": "va, avance",
+     "sv": "går"
     },
     {
      "pi": "yo",
@@ -108,7 +111,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "vā",
@@ -124,7 +128,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "api",
@@ -140,7 +145,8 @@
      "vi": "cũng",
      "sw": "pia",
      "es": "también",
-     "fr": "aussi"
+     "fr": "aussi",
+     "sv": "också"
     },
     {
      "pi": "katvā",
@@ -156,7 +162,8 @@
      "vi": "sau khi làm",
      "sw": "baada ya kutenda",
      "es": "habiendo hecho",
-     "fr": "ayant fait"
+     "fr": "ayant fait",
+     "sv": "efter att ha gjort"
     },
     {
      "pi": "na",
@@ -172,7 +179,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "karomi",
@@ -188,7 +196,8 @@
      "vi": "tôi làm",
      "sw": "nafanya",
      "es": "hice, hago",
-     "fr": "j’ai fait, je fais"
+     "fr": "j’ai fait, je fais",
+     "sv": "jag gör"
     },
     {
      "pi": "ca",
@@ -204,7 +213,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "āha",
@@ -220,7 +230,8 @@
      "vi": "nói",
      "sw": "husema",
      "es": "dice",
-     "fr": "dit"
+     "fr": "dit",
+     "sv": "säger"
     },
     {
      "pi": "ubho",
@@ -236,7 +247,8 @@
      "vi": "cả hai",
      "sw": "wote wawili, zote mbili",
      "es": "ambos",
-     "fr": "les deux"
+     "fr": "les deux",
+     "sv": "båda"
     },
     {
      "pi": "pi",
@@ -252,7 +264,8 @@
      "vi": "cũng",
      "sw": "pia",
      "es": "también",
-     "fr": "aussi"
+     "fr": "aussi",
+     "sv": "också"
     },
     {
      "pi": "te",
@@ -268,7 +281,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     },
     {
      "pi": "pecca",
@@ -284,7 +298,8 @@
      "vi": "đời sau",
      "sw": "baada ya kufa",
      "es": "tras la muerte",
-     "fr": "après la mort"
+     "fr": "après la mort",
+     "sv": "efter döden"
     },
     {
      "pi": "samā",
@@ -300,7 +315,8 @@
      "vi": "như nhau",
      "sw": "sawa",
      "es": "iguales",
-     "fr": "égaux"
+     "fr": "égaux",
+     "sv": "lika"
     },
     {
      "pi": "bhavanti",
@@ -316,7 +332,8 @@
      "vi": "trở thành",
      "sw": "huwa",
      "es": "son, llegan a ser",
-     "fr": "sont, deviennent"
+     "fr": "sont, deviennent",
+     "sv": "blir"
     },
     {
      "pi": "nihīnakammā",
@@ -332,7 +349,8 @@
      "vi": "có hành vi thấp hèn",
      "sw": "wa matendo duni",
      "es": "de acciones bajas",
-     "fr": "aux actes vils"
+     "fr": "aux actes vils",
+     "sv": "med usla gärningar"
     },
     {
      "pi": "manujā",
@@ -348,7 +366,8 @@
      "vi": "người",
      "sw": "watu",
      "es": "gente, los hombres",
-     "fr": "des hommes"
+     "fr": "des hommes",
+     "sv": "människor"
     },
     {
      "pi": "parattha",
@@ -364,7 +383,8 @@
      "vi": "ở đời sau",
      "sw": "katika dunia ijayo",
      "es": "en el mundo del más allá",
-     "fr": "dans l’autre monde"
+     "fr": "dans l’autre monde",
+     "sv": "i nästa värld"
     }
    ],
    "en_literal": "One who speaks untruth goes to hell, and also one who, having done (something), says 'I did not do it'. Both, after death, become equal: men of base deeds in the world beyond.",
@@ -381,7 +401,8 @@
     "si": "බොරු කියන්නා නිරයට යයි; කළ දෙයක් “මම නොකළෙමි” යැයි කියන්නා ද එසේම යයි. පහත් ක්‍රියා කළ ඒ දෙදෙනාම මරණින් පසු පරලොවදී සමාන වෙති.",
     "vi": "Kẻ nói dối sa vào địa ngục, kẻ đã làm mà nói “tôi không làm” cũng vậy. Cả hai sau khi chết đều như nhau: những người có hành vi thấp hèn ở đời sau.",
     "sw": "Mwongo huenda kwenye ulimwengu wa mateso, na vivyo hivyo yule anayesema, “Sikufanya,” wakati alifanya. Wote wawili ni sawa baada ya kufa: watu wa matendo duni katika dunia ijayo.",
-    "fr": "Le menteur va en enfer, et de même celui qui, ayant fait une chose, dit : « Je ne l’ai pas fait. » Tous deux sont égaux après la mort : des hommes aux actes vils dans l’autre monde."
+    "fr": "Le menteur va en enfer, et de même celui qui, ayant fait une chose, dit : « Je ne l’ai pas fait. » Tous deux sont égaux après la mort : des hommes aux actes vils dans l’autre monde.",
+    "sv": "Den som ljuger kommer till helvetet, och likaså den som har gjort något men säger ”Jag har inte gjort det”. Efter döden blir de två lika: människor med usla gärningar i nästa värld."
    },
    "tr_status": {
     "en": "draft",
@@ -394,7 +415,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -424,6 +446,13 @@
      "text": "“Ulimwengu wa mateso” ni tafsiri ya niraya (tazama mstari 126): si makao ya milele, bali hali ambayo kiumbe huzaliwa ndani yake mpaka kamma yake ya uovu iishe.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Helvetet” återger niraya (se vers 126): inte en evig plats, utan ett tillstånd där man föds tills de onda gärningarnas kraft är slut.",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -442,7 +471,8 @@
     "si": "dhammapada/si_dhp_306.mp3",
     "vi": "dhammapada/vi_dhp_306.mp3",
     "sw": "dhammapada/sw_dhp_306.mp3",
-    "fr": "dhammapada/fr_dhp_306.mp3"
+    "fr": "dhammapada/fr_dhp_306.mp3",
+    "sv": "dhammapada/sv_dhp_306.mp3"
    },
    "verified": false
   },
@@ -479,7 +509,8 @@
      "vi": "quấn y cà-sa nơi cổ",
      "sw": "wanaovaa vazi la rangi ya zafarani shingoni",
      "es": "con el hábito color azafrán al cuello",
-     "fr": "la robe ocre autour du cou"
+     "fr": "la robe ocre autour du cou",
+     "sv": "med den ockrafärgade dräkten om halsen"
     },
     {
      "pi": "bahavo",
@@ -495,7 +526,8 @@
      "vi": "nhiều",
      "sw": "mengi, wengi",
      "es": "muchos, muchas",
-     "fr": "beaucoup, nombreux"
+     "fr": "beaucoup, nombreux",
+     "sv": "många"
     },
     {
      "pi": "pāpadhammā",
@@ -511,7 +543,8 @@
      "vi": "tính tình xấu ác",
      "sw": "wenye tabia mbaya",
      "es": "de mala índole",
-     "fr": "au mauvais naturel"
+     "fr": "au mauvais naturel",
+     "sv": "av ond natur"
     },
     {
      "pi": "asaññatā",
@@ -527,7 +560,8 @@
      "vi": "không chế ngự",
      "sw": "asiyejizuia",
      "es": "sin contención, sin guardar",
-     "fr": "sans garde, non maîtrisé"
+     "fr": "sans garde, non maîtrisé",
+     "sv": "obehärskad"
     },
     {
      "pi": "pāpā",
@@ -543,7 +577,8 @@
      "vi": "những kẻ ác",
      "sw": "watenda maovu",
      "es": "los malhechores",
-     "fr": "les malfaisants"
+     "fr": "les malfaisants",
+     "sv": "de onda"
     },
     {
      "pi": "pāpehi",
@@ -559,7 +594,8 @@
      "vi": "vì (việc) ác",
      "sw": "kwa (matendo) maovu",
      "es": "por sus malas acciones",
-     "fr": "par leurs mauvaises actions"
+     "fr": "par leurs mauvaises actions",
+     "sv": "av onda"
     },
     {
      "pi": "kammehi",
@@ -575,7 +611,8 @@
      "vi": "nghiệp, việc làm",
      "sw": "matendo",
      "es": "las acciones, los actos",
-     "fr": "les actes"
+     "fr": "les actes",
+     "sv": "gärningar"
     },
     {
      "pi": "nirayaṃ",
@@ -591,7 +628,8 @@
      "vi": "vào địa ngục",
      "sw": "katika ulimwengu wa mateso",
      "es": "en el infierno (niraya)",
-     "fr": "en enfer (niraya)"
+     "fr": "en enfer (niraya)",
+     "sv": "i helvetet"
     },
     {
      "pi": "te",
@@ -607,7 +645,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     },
     {
      "pi": "upapajjare",
@@ -623,7 +662,8 @@
      "vi": "sinh vào",
      "sw": "huzaliwa",
      "es": "renacen",
-     "fr": "renaissent"
+     "fr": "renaissent",
+     "sv": "föds på nytt"
     }
    ],
    "en_literal": "Many with the saffron robe around their necks are of evil nature, unrestrained. The evil ones, by their evil deeds, are reborn in hell.",
@@ -640,7 +680,8 @@
     "si": "කසාවත කරේ දමාගත් බොහෝ දෙනා පාපී ගති ඇති, හික්මීමක් නැති අය වෙති. ඒ පාපීහු තම පාපී ක්‍රියා නිසා නිරයේ උපදිති.",
     "vi": "Nhiều người quấn y cà-sa nơi cổ mà tính tình xấu ác, không biết tự chế. Những kẻ ác ấy vì việc ác của mình mà sinh vào địa ngục.",
     "sw": "Wengi wanaovaa vazi la rangi ya zafarani shingoni ni wenye tabia mbaya na wasio na nidhamu. Kwa matendo yao maovu watenda maovu hawa huzaliwa katika ulimwengu wa mateso.",
-    "fr": "Beaucoup portent la robe ocre autour du cou, mais ont un mauvais naturel et sont indisciplinés. Par leurs mauvaises actions, ces malfaisants renaissent en enfer."
+    "fr": "Beaucoup portent la robe ocre autour du cou, mais ont un mauvais naturel et sont indisciplinés. Par leurs mauvaises actions, ces malfaisants renaissent en enfer.",
+    "sv": "Många som bär den ockrafärgade dräkten om halsen är onda och utan självbehärskning. Genom sina onda gärningar föds de på nytt i helvetet."
    },
    "tr_status": {
     "en": "draft",
@@ -653,7 +694,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -672,7 +714,8 @@
     "si": "dhammapada/si_dhp_307.mp3",
     "vi": "dhammapada/vi_dhp_307.mp3",
     "sw": "dhammapada/sw_dhp_307.mp3",
-    "fr": "dhammapada/fr_dhp_307.mp3"
+    "fr": "dhammapada/fr_dhp_307.mp3",
+    "sv": "dhammapada/sv_dhp_307.mp3"
    },
    "verified": false
   },
@@ -709,7 +752,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "ayoguḷo",
@@ -725,7 +769,8 @@
      "vi": "hòn sắt",
      "sw": "tufe la chuma",
      "es": "una bola de hierro",
-     "fr": "une boule de fer"
+     "fr": "une boule de fer",
+     "sv": "en järnkula"
     },
     {
      "pi": "bhutto",
@@ -741,7 +786,8 @@
      "vi": "nuốt",
      "sw": "kumeza, kuliwa",
      "es": "tragada",
-     "fr": "avalée"
+     "fr": "avalée",
+     "sv": "uppäten, svald"
     },
     {
      "pi": "tatto",
@@ -757,7 +803,8 @@
      "vi": "nung đỏ",
      "sw": "lililoungua kwa moto",
      "es": "al rojo",
-     "fr": "chauffée au rouge"
+     "fr": "chauffée au rouge",
+     "sv": "het"
     },
     {
      "pi": "aggisikhūpamo",
@@ -773,7 +820,8 @@
      "vi": "như ngọn lửa",
      "sw": "likiwaka kama moto",
      "es": "ardiente como el fuego",
-     "fr": "brûlante comme le feu"
+     "fr": "brûlante comme le feu",
+     "sv": "som en eldslåga"
     },
     {
      "pi": "yaṃ",
@@ -789,7 +837,8 @@
      "vi": "hơn thế",
      "sw": "kuliko hilo",
      "es": "que eso",
-     "fr": "que cela"
+     "fr": "que cela",
+     "sv": "än det"
     },
     {
      "pi": "ce",
@@ -805,7 +854,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "bhuñjeyya",
@@ -821,7 +871,8 @@
      "vi": "ăn",
      "sw": "angekula",
      "es": "comer",
-     "fr": "manger"
+     "fr": "manger",
+     "sv": "skulle äta"
     },
     {
      "pi": "dussīlo",
@@ -838,7 +889,8 @@
      "vi": "phá giới",
      "sw": "asiye na maadili",
      "es": "inmoral",
-     "fr": "sans vertu"
+     "fr": "sans vertu",
+     "sv": "utan dygd"
     },
     {
      "pi": "raṭṭhapiṇḍaṃ",
@@ -854,7 +906,8 @@
      "vi": "của tín thí trong xứ",
      "sw": "chakula anachopewa na watu wa nchi",
      "es": "las limosnas del país",
-     "fr": "les aumônes du pays"
+     "fr": "les aumônes du pays",
+     "sv": "gåvorna från landets folk"
     },
     {
      "pi": "asaññato",
@@ -870,7 +923,8 @@
      "vi": "không chế ngự",
      "sw": "asiyejizuia",
      "es": "sin contención, sin guardar",
-     "fr": "sans garde, non maîtrisé"
+     "fr": "sans garde, non maîtrisé",
+     "sv": "obehärskad"
     }
    ],
    "en_literal": "Better to eat a hot iron ball like a flame of fire than that one who is immoral and unrestrained should eat the alms of the country.",
@@ -887,7 +941,8 @@
     "si": "දුස්සීල, හික්මීමක් නැති කෙනෙකු රටවැසියන්ගේ දානය අනුභව කරනවාට වඩා, ගිනිදැල් මෙන් රත් වූ යකඩ ගුලියක් ගිලීම යහපත් ය.",
     "vi": "Thà nuốt hòn sắt nung đỏ như ngọn lửa còn hơn là kẻ phá giới, không tự chế mà ăn của tín thí trong xứ.",
     "sw": "Ingekuwa bora kumeza tufe la chuma lililoungua kwa moto, likiwaka kama moto, kuliko mtu asiye na maadili na asiye na nidhamu kula chakula anachopewa na watu wa nchi.",
-    "fr": "Mieux vaudrait avaler une boule de fer chauffée au rouge, brûlante comme le feu, que, sans vertu et sans discipline, manger les aumônes du pays."
+    "fr": "Mieux vaudrait avaler une boule de fer chauffée au rouge, brûlante comme le feu, que, sans vertu et sans discipline, manger les aumônes du pays.",
+    "sv": "Det vore bättre att svälja en glödhet järnkula, brännande som eld, än att utan dygd och självbehärskning äta de gåvor som landets folk ger."
    },
    "tr_status": {
     "en": "draft",
@@ -900,7 +955,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -919,7 +975,8 @@
     "si": "dhammapada/si_dhp_308.mp3",
     "vi": "dhammapada/vi_dhp_308.mp3",
     "sw": "dhammapada/sw_dhp_308.mp3",
-    "fr": "dhammapada/fr_dhp_308.mp3"
+    "fr": "dhammapada/fr_dhp_308.mp3",
+    "sv": "dhammapada/sv_dhp_308.mp3"
    },
    "verified": false
   },
@@ -956,7 +1013,8 @@
      "vi": "bốn",
      "sw": "nne",
      "es": "cuatro",
-     "fr": "quatre"
+     "fr": "quatre",
+     "sv": "fyra"
     },
     {
      "pi": "ṭhānāni",
@@ -972,7 +1030,8 @@
      "vi": "điều, pháp",
      "sw": "mambo",
      "es": "cosas",
-     "fr": "choses"
+     "fr": "choses",
+     "sv": "ting"
     },
     {
      "pi": "naro",
@@ -988,7 +1047,8 @@
      "vi": "người",
      "sw": "mtu",
      "es": "una persona, alguien",
-     "fr": "une personne, quelqu’un"
+     "fr": "une personne, quelqu’un",
+     "sv": "en människa, en man"
     },
     {
      "pi": "pamatto",
@@ -1005,7 +1065,8 @@
      "vi": "phóng dật",
      "sw": "mzembe",
      "es": "negligente",
-     "fr": "négligent"
+     "fr": "négligent",
+     "sv": "försumlig"
     },
     {
      "pi": "āpajjati",
@@ -1021,7 +1082,8 @@
      "vi": "gặp",
      "sw": "hukutana na",
      "es": "encuentra, incurre en",
-     "fr": "rencontre, encourt"
+     "fr": "rencontre, encourt",
+     "sv": "drabbas av"
     },
     {
      "pi": "paradārūpasevī",
@@ -1037,7 +1099,8 @@
      "vi": "tư thông với vợ người khác",
      "sw": "anayemwendea mke wa mwingine",
      "es": "que va tras la esposa de otro",
-     "fr": "qui convoite la femme d’autrui"
+     "fr": "qui convoite la femme d’autrui",
+     "sv": "som går till en annans hustru"
     },
     {
      "pi": "apuññalābhaṃ",
@@ -1053,7 +1116,8 @@
      "vi": "mắc tội (điều phi phước)",
      "sw": "ukosefu wa wema (kupata ubaya)",
      "es": "el demérito",
-     "fr": "le démérite"
+     "fr": "le démérite",
+     "sv": "att samla på sig ont"
     },
     {
      "pi": "na",
@@ -1069,7 +1133,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "nikāmaseyyaṃ",
@@ -1085,7 +1150,8 @@
      "vi": "ngủ yên",
      "sw": "usingizi wa utulivu",
      "es": "un sueño tranquilo",
-     "fr": "un sommeil paisible"
+     "fr": "un sommeil paisible",
+     "sv": "god sömn"
     },
     {
      "pi": "nindaṃ",
@@ -1101,7 +1167,8 @@
      "vi": "bị chê trách",
      "sw": "lawama",
      "es": "el reproche",
-     "fr": "le blâme"
+     "fr": "le blâme",
+     "sv": "klander"
     },
     {
      "pi": "tatīyaṃ",
@@ -1117,7 +1184,8 @@
      "vi": "thứ ba",
      "sw": "ya tatu",
      "es": "en tercer lugar",
-     "fr": "en troisième"
+     "fr": "en troisième",
+     "sv": "för det tredje"
     },
     {
      "pi": "nirayaṃ",
@@ -1133,7 +1201,8 @@
      "vi": "địa ngục",
      "sw": "ulimwengu wa mateso",
      "es": "el infierno (niraya)",
-     "fr": "l’enfer (niraya)"
+     "fr": "l’enfer (niraya)",
+     "sv": "helvetet"
     },
     {
      "pi": "catutthaṃ",
@@ -1149,7 +1218,8 @@
      "vi": "thứ tư",
      "sw": "wa nne",
      "es": "en cuarto lugar",
-     "fr": "en quatrième"
+     "fr": "en quatrième",
+     "sv": "för det fjärde"
     }
    ],
    "en_literal": "The heedless man who consorts with another's wife incurs four things: acquisition of demerit, uncomfortable sleep, blame third, hell fourth.",
@@ -1166,7 +1236,8 @@
     "si": "අනුන්ගේ බිරිඳ පසුපස යන ප්‍රමාදී පුරුෂයා කරුණු හතරකට මුහුණ දෙයි: පවට, නොසන්සුන් නින්දට, තුන්වනුව නින්දාවට, හතරවනුව නිරයට.",
     "vi": "Người phóng dật tư thông với vợ người khác sẽ gặp bốn điều: mắc tội, ngủ không yên, thứ ba bị chê trách, thứ tư sa địa ngục.",
     "sw": "Mwanamume mzembe anayemwendea mke wa mwanamume mwingine hukutana na mambo manne: ukosefu wa wema, usingizi usio na utulivu, lawama ya tatu, na ulimwengu wa mateso wa nne.",
-    "fr": "L’homme négligent qui convoite la femme d’autrui rencontre quatre choses : le démérite, un sommeil agité, le blâme en troisième, et l’enfer en quatrième."
+    "fr": "L’homme négligent qui convoite la femme d’autrui rencontre quatre choses : le démérite, un sommeil agité, le blâme en troisième, et l’enfer en quatrième.",
+    "sv": "Den försumliga man som går till en annans hustru möter fyra ting: han samlar på sig ont, han sover oroligt, för det tredje får han klander och för det fjärde helvetet."
    },
    "tr_status": {
     "en": "draft",
@@ -1179,7 +1250,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1213,7 +1285,8 @@
     "si": "dhammapada/si_dhp_309.mp3",
     "vi": "dhammapada/vi_dhp_309.mp3",
     "sw": "dhammapada/sw_dhp_309.mp3",
-    "fr": "dhammapada/fr_dhp_309.mp3"
+    "fr": "dhammapada/fr_dhp_309.mp3",
+    "sv": "dhammapada/sv_dhp_309.mp3"
    },
    "verified": false
   },
@@ -1250,7 +1323,8 @@
      "vi": "mắc tội (điều phi phước)",
      "sw": "ukosefu wa wema (kupata ubaya)",
      "es": "el demérito",
-     "fr": "le démérite"
+     "fr": "le démérite",
+     "sv": "att samla på sig ont"
     },
     {
      "pi": "ca",
@@ -1266,7 +1340,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "gatī",
@@ -1282,7 +1357,8 @@
      "vi": "cõi, nơi đến",
      "sw": "hali (ya kuzaliwa upya)",
      "es": "destino",
-     "fr": "destination"
+     "fr": "destination",
+     "sv": "väg, tillvaro efter döden"
     },
     {
      "pi": "ca",
@@ -1298,7 +1374,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "pāpikā",
@@ -1314,7 +1391,8 @@
      "vi": "ác",
      "sw": "ovu, mabaya",
      "es": "malo, el mal",
-     "fr": "mauvais, le mal"
+     "fr": "mauvais, le mal",
+     "sv": "ont"
     },
     {
      "pi": "bhītassa",
@@ -1330,7 +1408,8 @@
      "vi": "của kẻ sợ sệt",
      "sw": "ya mwanamume mwenye hofu",
      "es": "de un hombre asustado",
-     "fr": "d’un homme craintif"
+     "fr": "d’un homme craintif",
+     "sv": "den rädda mannens"
     },
     {
      "pi": "bhītāya",
@@ -1346,7 +1425,8 @@
      "vi": "bên người sợ sệt",
      "sw": "pamoja na mwanamke mwenye hofu",
      "es": "con una mujer asustada",
-     "fr": "avec une femme craintive"
+     "fr": "avec une femme craintive",
+     "sv": "med den rädda kvinnan"
     },
     {
      "pi": "ratī",
@@ -1362,7 +1442,8 @@
      "vi": "niềm vui",
      "sw": "raha",
      "es": "un placer",
-     "fr": "le plaisir"
+     "fr": "le plaisir",
+     "sv": "njutning"
     },
     {
      "pi": "ca",
@@ -1378,7 +1459,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "thokikā",
@@ -1394,7 +1476,8 @@
      "vi": "ngắn ngủi",
      "sw": "fupi",
      "es": "breve",
-     "fr": "bref"
+     "fr": "bref",
+     "sv": "kort"
     },
     {
      "pi": "rājā",
@@ -1410,7 +1493,8 @@
      "vi": "vua",
      "sw": "mfalme",
      "es": "el rey",
-     "fr": "le roi"
+     "fr": "le roi",
+     "sv": "kungen"
     },
     {
      "pi": "ca",
@@ -1426,7 +1510,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "daṇḍaṃ",
@@ -1442,7 +1527,8 @@
      "vi": "hình phạt",
      "sw": "adhabu",
      "es": "castigo",
-     "fr": "une peine"
+     "fr": "une peine",
+     "sv": "straff"
     },
     {
      "pi": "garukaṃ",
@@ -1458,7 +1544,8 @@
      "vi": "nặng",
      "sw": "nzito",
      "es": "duro",
-     "fr": "lourde"
+     "fr": "lourde",
+     "sv": "hårt, tungt"
     },
     {
      "pi": "paṇeti",
@@ -1474,7 +1561,8 @@
      "vi": "phạt",
      "sw": "hutoa",
      "es": "impone",
-     "fr": "inflige"
+     "fr": "inflige",
+     "sv": "dömer till"
     },
     {
      "pi": "tasmā",
@@ -1490,7 +1578,8 @@
      "vi": "vì vậy",
      "sw": "kwa hiyo, basi",
      "es": "pues",
-     "fr": "donc"
+     "fr": "donc",
+     "sv": "därför"
     },
     {
      "pi": "naro",
@@ -1506,7 +1595,8 @@
      "vi": "người",
      "sw": "mtu",
      "es": "una persona, alguien",
-     "fr": "une personne, quelqu’un"
+     "fr": "une personne, quelqu’un",
+     "sv": "en människa, en man"
     },
     {
      "pi": "paradāraṃ",
@@ -1522,7 +1612,8 @@
      "vi": "vợ người khác",
      "sw": "mke wa mwingine",
      "es": "la esposa de otro",
-     "fr": "la femme d’autrui"
+     "fr": "la femme d’autrui",
+     "sv": "en annans hustru"
     },
     {
      "pi": "na",
@@ -1538,7 +1629,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "seve",
@@ -1554,7 +1646,8 @@
      "vi": "nên tư thông",
      "sw": "amwendee",
      "es": "vayas tras",
-     "fr": "convoite"
+     "fr": "convoite",
+     "sv": "bör gå till"
     }
    ],
    "en_literal": "Acquisition of demerit and an evil destination; brief is the pleasure of the frightened man with the frightened woman, and the king inflicts a heavy punishment. Therefore a man should not consort with another's wife.",
@@ -1571,7 +1664,8 @@
     "si": "පව, දුගතිය, බියපත් පුරුෂයෙකුට බියපත් ස්ත්‍රියක් සමඟ ලැබෙන කෙටි සතුටක්, රජුගෙන් ලැබෙන දැඩි දඬුවමක්: එබැවින් අනුන්ගේ බිරිඳ පසුපස නොයන්න.",
     "vi": "Mắc tội, đọa vào cõi khổ, niềm vui ngắn ngủi của kẻ sợ sệt bên người sợ sệt, lại bị vua phạt nặng. Vì vậy, chớ tư thông với vợ người khác.",
     "sw": "Ukosefu wa wema, hali mbaya ya kuzaliwa upya, raha fupi ya mwanamume mwenye hofu pamoja na mwanamke mwenye hofu, na adhabu nzito kutoka kwa mfalme: kwa hiyo usimwendee mke wa mwanamume mwingine.",
-    "fr": "Le démérite, une mauvaise destination, le bref plaisir d’un homme craintif avec une femme craintive, et une lourde peine infligée par le roi : ne convoite donc pas la femme d’autrui."
+    "fr": "Le démérite, une mauvaise destination, le bref plaisir d’un homme craintif avec une femme craintive, et une lourde peine infligée par le roi : ne convoite donc pas la femme d’autrui.",
+    "sv": "Han samlar på sig ont och går mot en olycklig tillvaro; kort är njutningen för en rädd man med en rädd kvinna, och kungen dömer till ett hårt straff. Gå därför inte till en annans hustru."
    },
    "tr_status": {
     "en": "draft",
@@ -1584,7 +1678,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1603,7 +1698,8 @@
     "si": "dhammapada/si_dhp_310.mp3",
     "vi": "dhammapada/vi_dhp_310.mp3",
     "sw": "dhammapada/sw_dhp_310.mp3",
-    "fr": "dhammapada/fr_dhp_310.mp3"
+    "fr": "dhammapada/fr_dhp_310.mp3",
+    "sv": "dhammapada/sv_dhp_310.mp3"
    },
    "verified": false
   },
@@ -1640,7 +1736,8 @@
      "vi": "cỏ kusa",
      "sw": "nyasi za kusa",
      "es": "la hierba kusa",
-     "fr": "l’herbe kusa"
+     "fr": "l’herbe kusa",
+     "sv": "kusagräset"
     },
     {
      "pi": "yathā",
@@ -1656,7 +1753,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "duggahito",
@@ -1672,7 +1770,8 @@
      "vi": "nắm không khéo",
      "sw": "zikishikwa vibaya",
      "es": "mal agarrada",
-     "fr": "mal saisie"
+     "fr": "mal saisie",
+     "sv": "fel gripet"
     },
     {
      "pi": "hatthaṃ",
@@ -1688,7 +1787,8 @@
      "vi": "tay",
      "sw": "mkono",
      "es": "la mano",
-     "fr": "la main"
+     "fr": "la main",
+     "sv": "handen"
     },
     {
      "pi": "eva",
@@ -1704,7 +1804,8 @@
      "vi": "chính",
      "sw": "hasa, kweli",
      "es": "mismo, muy",
-     "fr": "même"
+     "fr": "même",
+     "sv": "just"
     },
     {
      "pi": "anukantati",
@@ -1720,7 +1821,8 @@
      "vi": "cắt vào",
      "sw": "hukata",
      "es": "corta",
-     "fr": "coupe"
+     "fr": "coupe",
+     "sv": "skär"
     },
     {
      "pi": "sāmaññaṃ",
@@ -1736,7 +1838,8 @@
      "vi": "đời Sa-môn",
      "sw": "maisha ya mtawa",
      "es": "la vida de asceta",
-     "fr": "la vie d’ascète"
+     "fr": "la vie d’ascète",
+     "sv": "asketens liv"
     },
     {
      "pi": "dupparāmaṭṭhaṃ",
@@ -1752,7 +1855,8 @@
      "vi": "sống không khéo",
      "sw": "yakishughulikiwa vibaya",
      "es": "mal llevada",
-     "fr": "mal menée"
+     "fr": "mal menée",
+     "sv": "fel hanterat"
     },
     {
      "pi": "nirayāya",
@@ -1768,7 +1872,8 @@
      "vi": "vào địa ngục",
      "sw": "kwenye ulimwengu wa mateso",
      "es": "al infierno (niraya)",
-     "fr": "en enfer (niraya)"
+     "fr": "en enfer (niraya)",
+     "sv": "till helvetet"
     },
     {
      "pi": "upakaḍḍhati",
@@ -1784,7 +1889,8 @@
      "vi": "lôi kéo",
      "sw": "humburuta",
      "es": "arrastra",
-     "fr": "entraîne"
+     "fr": "entraîne",
+     "sv": "drar ner"
     }
    ],
    "en_literal": "As kusa grass wrongly grasped cuts the very hand, so the ascetic life wrongly handled drags one to hell.",
@@ -1801,7 +1907,8 @@
     "si": "වැරදි ලෙස අල්ලා ගත් කුස තණ අත කපන්නාක් මෙන්, වැරදි ලෙස පවත්වන පැවිදි ජීවිතය කෙනෙකු නිරයට ඇදගෙන යයි.",
     "vi": "Như cỏ kusa nắm không khéo sẽ cắt vào tay, đời Sa-môn sống không khéo sẽ lôi kéo xuống địa ngục.",
     "sw": "Kama nyasi za kusa, zikishikwa vibaya, zinavyokata mkono, ndivyo maisha ya mtawa, yakishughulikiwa vibaya, yanavyomburuta mtu hadi ulimwengu wa mateso.",
-    "fr": "Comme l’herbe kusa, mal saisie, coupe la main, ainsi la vie d’ascète, mal menée, entraîne en enfer."
+    "fr": "Comme l’herbe kusa, mal saisie, coupe la main, ainsi la vie d’ascète, mal menée, entraîne en enfer.",
+    "sv": "Som kusagräset skär handen när man griper det fel, så drar asketens liv en ner till helvetet när det levs fel."
    },
    "tr_status": {
     "en": "draft",
@@ -1814,7 +1921,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1829,6 +1937,13 @@
      "type": "term",
      "text": "Kusa ni nyasi zenye makali zilizotumika katika ibada za kale za India.",
      "basis": "msamiati wa mradi (glossary)",
+     "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "Kusa är ett gräs med vassa kanter som användes i riter i det gamla Indien.",
+     "basis": "projektets ordlista",
      "by": "draft"
     }
    ],
@@ -1848,7 +1963,8 @@
     "si": "dhammapada/si_dhp_311.mp3",
     "vi": "dhammapada/vi_dhp_311.mp3",
     "sw": "dhammapada/sw_dhp_311.mp3",
-    "fr": "dhammapada/fr_dhp_311.mp3"
+    "fr": "dhammapada/fr_dhp_311.mp3",
+    "sv": "dhammapada/sv_dhp_311.mp3"
    },
    "verified": false
   },
@@ -1885,7 +2001,8 @@
      "vi": "điều gì",
      "sw": "chochote, yoyote",
      "es": "lo que, cualquier cosa",
-     "fr": "quoi que, quel que soit"
+     "fr": "quoi que, quel que soit",
+     "sv": "vad som än"
     },
     {
      "pi": "kiñci",
@@ -1901,7 +2018,8 @@
      "vi": "điều gì",
      "sw": "chochote, yoyote",
      "es": "lo que, cualquier cosa",
-     "fr": "quoi que, quel que soit"
+     "fr": "quoi que, quel que soit",
+     "sv": "vad som än"
     },
     {
      "pi": "sithilaṃ",
@@ -1917,7 +2035,8 @@
      "vi": "buông lơi",
      "sw": "kwa ulegevu",
      "es": "floja",
-     "fr": "relâché"
+     "fr": "relâché",
+     "sv": "slapp"
     },
     {
      "pi": "kammaṃ",
@@ -1934,7 +2053,8 @@
      "vi": "việc làm (nghiệp)",
      "sw": "tendo (kamma)",
      "es": "el acto",
-     "fr": "l’acte"
+     "fr": "l’acte",
+     "sv": "gärning"
     },
     {
      "pi": "saṅkiliṭṭhaṃ",
@@ -1950,7 +2070,8 @@
      "vi": "nhiễm ô",
      "sw": "potovu",
      "es": "corrupta",
-     "fr": "corrompue"
+     "fr": "corrompue",
+     "sv": "befläckad"
     },
     {
      "pi": "ca",
@@ -1966,7 +2087,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "yaṃ",
@@ -1982,7 +2104,8 @@
      "vi": "mà, cái mà",
      "sw": "ambayo (amba-)",
      "es": "que, la cual",
-     "fr": "que, qui"
+     "fr": "que, qui",
+     "sv": "som, vilken"
     },
     {
      "pi": "vataṃ",
@@ -1998,7 +2121,8 @@
      "vi": "giới hạnh",
      "sw": "desturi",
      "es": "la práctica",
-     "fr": "la pratique"
+     "fr": "la pratique",
+     "sv": "övning, löfte"
     },
     {
      "pi": "saṅkassaraṃ",
@@ -2014,7 +2138,8 @@
      "vi": "đáng ngờ",
      "sw": "yenye shaka",
      "es": "dudosa",
-     "fr": "douteuse"
+     "fr": "douteuse",
+     "sv": "tvivelaktigt"
     },
     {
      "pi": "brahmacariyaṃ",
@@ -2030,7 +2155,8 @@
      "vi": "phạm hạnh",
      "sw": "maisha ya kiroho",
      "es": "vida santa",
-     "fr": "vie religieuse"
+     "fr": "vie religieuse",
+     "sv": "rent liv"
     },
     {
      "pi": "na",
@@ -2046,7 +2172,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "taṃ",
@@ -2062,7 +2189,8 @@
      "vi": "điều ấy",
      "sw": "hilo, huyo",
      "es": "eso, ese",
-     "fr": "cela, ce"
+     "fr": "cela, ce",
+     "sv": "det, den"
     },
     {
      "pi": "hoti",
@@ -2078,7 +2206,8 @@
      "vi": "là",
      "sw": "ni, huwa",
      "es": "es, está",
-     "fr": "est"
+     "fr": "est",
+     "sv": "är"
     },
     {
      "pi": "mahapphalaṃ",
@@ -2094,7 +2223,8 @@
      "vi": "đem lại quả lớn",
      "sw": "yenye matokeo makubwa",
      "es": "da grandes frutos",
-     "fr": "de grand fruit"
+     "fr": "de grand fruit",
+     "sv": "som bär stor frukt"
     }
    ],
    "en_literal": "Whatever slack deed, whatever corrupt observance, whatever doubtful holy life: that is not of great fruit.",
@@ -2111,7 +2241,8 @@
     "si": "යම් ලිහිල් ක්‍රියාවක්, යම් කිලිටි පිළිවෙතක්, සැක සහිත යම් බ්‍රහ්මචරියාවක් වේ ද, ඒවා මහත් ඵල නොදෙයි.",
     "vi": "Việc làm buông lơi, giới hạnh nhiễm ô, phạm hạnh đáng ngờ — những điều ấy không đem lại quả lớn.",
     "sw": "Tendo lolote lililofanywa kwa ulegevu, desturi yoyote potovu, maisha yoyote ya kiroho yenye shaka, haviletei matokeo makubwa.",
-    "fr": "Tout acte accompli avec relâchement, toute pratique corrompue, toute vie religieuse douteuse ne porte pas de grand fruit."
+    "fr": "Tout acte accompli avec relâchement, toute pratique corrompue, toute vie religieuse douteuse ne porte pas de grand fruit.",
+    "sv": "Slappa gärningar, befläckade övningar, ett rent liv som väcker tvivel – inget av detta bär stor frukt."
    },
    "tr_status": {
     "en": "draft",
@@ -2124,7 +2255,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2143,7 +2275,8 @@
     "si": "dhammapada/si_dhp_312.mp3",
     "vi": "dhammapada/vi_dhp_312.mp3",
     "sw": "dhammapada/sw_dhp_312.mp3",
-    "fr": "dhammapada/fr_dhp_312.mp3"
+    "fr": "dhammapada/fr_dhp_312.mp3",
+    "sv": "dhammapada/sv_dhp_312.mp3"
    },
    "verified": false
   },
@@ -2185,7 +2318,8 @@
      "vi": "nên làm",
      "sw": "linapaswa kufanywa",
      "es": "debe hacerse",
-     "fr": "doit être fait"
+     "fr": "doit être fait",
+     "sv": "bör göras"
     },
     {
      "pi": "ce",
@@ -2201,7 +2335,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "kayirātha",
@@ -2217,7 +2352,8 @@
      "vi": "hãy làm",
      "sw": "lifanye",
      "es": "hazlo",
-     "fr": "fais-la"
+     "fr": "fais-la",
+     "sv": "bör man göra"
     },
     {
      "pi": "enaṃ",
@@ -2233,7 +2369,8 @@
      "vi": "nó, điều ấy",
      "sw": "hilo, lo",
      "es": "lo, eso",
-     "fr": "le, cela"
+     "fr": "le, cela",
+     "sv": "det"
     },
     {
      "pi": "daḷhaṃ",
@@ -2249,7 +2386,8 @@
      "vi": "kiên quyết",
      "sw": "kwa uthabiti",
      "es": "firmemente",
-     "fr": "fermement"
+     "fr": "fermement",
+     "sv": "beslutsamt, fast"
     },
     {
      "pi": "enaṃ",
@@ -2265,7 +2403,8 @@
      "vi": "việc ấy",
      "sw": "kwalo",
      "es": "por ello, hazlo",
-     "fr": "pour cela, la"
+     "fr": "pour cela, la",
+     "sv": "det"
     },
     {
      "pi": "parakkame",
@@ -2281,7 +2420,8 @@
      "vi": "hãy hết sức kiên quyết",
      "sw": "kwa nguvu zako zote",
      "es": "con todas tus fuerzas",
-     "fr": "de toutes tes forces"
+     "fr": "de toutes tes forces",
+     "sv": "bör anstränga sig"
     },
     {
      "pi": "sithilo",
@@ -2297,7 +2437,8 @@
      "vi": "buông lơi",
      "sw": "yaliyolegea",
      "es": "relajada",
-     "fr": "relâchée"
+     "fr": "relâchée",
+     "sv": "slapp"
     },
     {
      "pi": "hi",
@@ -2313,7 +2454,8 @@
      "vi": "vì",
      "sw": "kwa maana",
      "es": "pues",
-     "fr": "car"
+     "fr": "car",
+     "sv": "för, ju"
     },
     {
      "pi": "paribbājo",
@@ -2329,7 +2471,8 @@
      "vi": "đời xuất gia",
      "sw": "maisha ya mtawa (ya kutangatanga)",
      "es": "vida de asceta (errante)",
-     "fr": "vie d’ascète (errant)"
+     "fr": "vie d’ascète (errant)",
+     "sv": "vandrande asketliv"
     },
     {
      "pi": "bhiyyo",
@@ -2345,7 +2488,8 @@
      "vi": "càng thêm",
      "sw": "zaidi",
      "es": "más",
-     "fr": "plus"
+     "fr": "plus",
+     "sv": "ännu mer"
     },
     {
      "pi": "ākirate",
@@ -2361,7 +2505,8 @@
      "vi": "tung",
      "sw": "hutimua",
      "es": "levanta (polvo)",
-     "fr": "soulève (la poussière)"
+     "fr": "soulève (la poussière)",
+     "sv": "rör upp"
     },
     {
      "pi": "rajaṃ",
@@ -2377,7 +2522,8 @@
      "vi": "bụi",
      "sw": "vumbi",
      "es": "el polvo",
-     "fr": "la poussière"
+     "fr": "la poussière",
+     "sv": "damm"
     }
    ],
    "en_literal": "If something should be done, one should do it; one should exert oneself firmly for it. For a lax wandering life scatters dust all the more.",
@@ -2394,7 +2540,8 @@
     "si": "යමක් කළ යුතු නම් එය කරන්න; මුළු ශක්තියෙන්ම එය කරන්න. ලිහිල් පැවිදි ජීවිතය තවත් දූවිලි පමණක් අවුස්සයි.",
     "vi": "Việc gì nên làm, hãy làm, và hãy hết sức kiên quyết mà làm. Đời xuất gia buông lơi chỉ tung thêm bụi bặm.",
     "sw": "Ikiwa jambo linapaswa kufanywa, lifanye, na ulifanye kwa nguvu zako zote. Maisha ya mtawa yaliyolegea huzidi kutimua vumbi tu.",
-    "fr": "Si une chose doit être faite, fais-la, et fais-la de toutes tes forces. Une vie d’ascète relâchée ne fait que soulever plus de poussière."
+    "fr": "Si une chose doit être faite, fais-la, et fais-la de toutes tes forces. Une vie d’ascète relâchée ne fait que soulever plus de poussière.",
+    "sv": "Om något bör göras, gör det, och gör det med all kraft. En slapp vandrande asket rör bara upp mer damm."
    },
    "tr_status": {
     "en": "draft",
@@ -2407,7 +2554,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2422,6 +2570,13 @@
      "type": "term",
      "text": "Kwa mujibu wa maelezo ya kale, “vumbi” ni uchafu wa moyo, kama tamaa.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
+     "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "Enligt kommentaren är ”dammet” sinnets föroreningar, som begäret.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
      "by": "draft"
     }
    ],
@@ -2441,7 +2596,8 @@
     "si": "dhammapada/si_dhp_313.mp3",
     "vi": "dhammapada/vi_dhp_313.mp3",
     "sw": "dhammapada/sw_dhp_313.mp3",
-    "fr": "dhammapada/fr_dhp_313.mp3"
+    "fr": "dhammapada/fr_dhp_313.mp3",
+    "sv": "dhammapada/sv_dhp_313.mp3"
    },
    "verified": false
   },
@@ -2478,7 +2634,8 @@
      "vi": "đừng làm",
      "sw": "lisitendwe",
      "es": "no hecha",
-     "fr": "non faite"
+     "fr": "non faite",
+     "sv": "ogjord"
     },
     {
      "pi": "dukkaṭaṃ",
@@ -2494,7 +2651,8 @@
      "vi": "việc ác",
      "sw": "tendo baya",
      "es": "una mala acción",
-     "fr": "une mauvaise action"
+     "fr": "une mauvaise action",
+     "sv": "en ond gärning"
     },
     {
      "pi": "seyyo",
@@ -2510,7 +2668,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "pacchā",
@@ -2526,7 +2685,8 @@
      "vi": "về sau",
      "sw": "baadaye",
      "es": "después",
-     "fr": "ensuite"
+     "fr": "ensuite",
+     "sv": "sedan, efteråt"
     },
     {
      "pi": "tappati",
@@ -2542,7 +2702,8 @@
      "vi": "làm ăn năn",
      "sw": "hutesa",
      "es": "atormenta",
-     "fr": "tourmente"
+     "fr": "tourmente",
+     "sv": "plågar"
     },
     {
      "pi": "dukkaṭaṃ",
@@ -2558,7 +2719,8 @@
      "vi": "việc ác",
      "sw": "tendo baya",
      "es": "una mala acción",
-     "fr": "une mauvaise action"
+     "fr": "une mauvaise action",
+     "sv": "en ond gärning"
     },
     {
      "pi": "kataṃ",
@@ -2574,7 +2736,8 @@
      "vi": "đã làm",
      "sw": "limetendwa",
      "es": "hecho",
-     "fr": "fait"
+     "fr": "fait",
+     "sv": "gjord"
     },
     {
      "pi": "ca",
@@ -2590,7 +2753,8 @@
      "vi": "còn, nhưng",
      "sw": "lakini",
      "es": "pero",
-     "fr": "mais"
+     "fr": "mais",
+     "sv": "men"
     },
     {
      "pi": "sukataṃ",
@@ -2606,7 +2770,8 @@
      "vi": "việc lành",
      "sw": "tendo jema",
      "es": "una buena acción",
-     "fr": "une bonne action"
+     "fr": "une bonne action",
+     "sv": "en god gärning"
     },
     {
      "pi": "seyyo",
@@ -2622,7 +2787,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "yaṃ",
@@ -2638,7 +2804,8 @@
      "vi": "mà, cái mà",
      "sw": "ambayo (amba-)",
      "es": "que, la cual",
-     "fr": "que, qui"
+     "fr": "que, qui",
+     "sv": "som, vilken"
     },
     {
      "pi": "katvā",
@@ -2654,7 +2821,8 @@
      "vi": "sau khi làm",
      "sw": "baada ya kutenda",
      "es": "habiendo hecho",
-     "fr": "ayant fait"
+     "fr": "ayant fait",
+     "sv": "efter att ha gjort"
     },
     {
      "pi": "na",
@@ -2670,7 +2838,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "anutappati",
@@ -2686,7 +2855,8 @@
      "vi": "hối hận",
      "sw": "hujutia",
      "es": "se arrepiente",
-     "fr": "regrette"
+     "fr": "regrette",
+     "sv": "ångrar"
     }
    ],
    "en_literal": "A bad deed is better left undone; a bad deed torments afterward. A good deed is better done, having done which one does not regret.",
@@ -2703,7 +2873,8 @@
     "si": "නරක ක්‍රියාව නොකර සිටීම යහපත් ය; මන්ද පසුව එය ඔබට තැවුල් ගෙන දෙයි. යහපත් ක්‍රියාව කිරීම යහපත් ය; එය කළ පසු පසුතැවිල්ලක් නැත.",
     "vi": "Việc ác tốt hơn là đừng làm, vì làm rồi sau sẽ ăn năn. Việc lành tốt hơn là nên làm, vì làm rồi không phải hối hận.",
     "sw": "Tendo baya ni bora lisitendwe, kwa maana baadaye hukutesa. Tendo jema ni bora litendwe, kwa maana ukishalitenda hujutii.",
-    "fr": "Une mauvaise action est mieux non faite, car ensuite elle te tourmente. Une bonne action est mieux faite, car l’ayant faite tu n’as pas de regret."
+    "fr": "Une mauvaise action est mieux non faite, car ensuite elle te tourmente. Une bonne action est mieux faite, car l’ayant faite tu n’as pas de regret.",
+    "sv": "Det är bättre att låta bli en ond gärning, för efteråt plågar den en. Det är bättre att göra en god gärning, för den ångrar man inte."
    },
    "tr_status": {
     "en": "draft",
@@ -2716,7 +2887,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2735,7 +2907,8 @@
     "si": "dhammapada/si_dhp_314.mp3",
     "vi": "dhammapada/vi_dhp_314.mp3",
     "sw": "dhammapada/sw_dhp_314.mp3",
-    "fr": "dhammapada/fr_dhp_314.mp3"
+    "fr": "dhammapada/fr_dhp_314.mp3",
+    "sv": "dhammapada/sv_dhp_314.mp3"
    },
    "verified": false
   },
@@ -2778,7 +2951,8 @@
      "vi": "thành trì",
      "sw": "mji",
      "es": "una ciudad",
-     "fr": "une cité"
+     "fr": "une cité",
+     "sv": "en stad"
     },
     {
      "pi": "yathā",
@@ -2794,7 +2968,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "paccantaṃ",
@@ -2810,7 +2985,8 @@
      "vi": "nơi biên giới",
      "sw": "wa mpakani",
      "es": "fronteriza",
-     "fr": "frontière"
+     "fr": "frontière",
+     "sv": "gräns-"
     },
     {
      "pi": "guttaṃ",
@@ -2826,7 +3002,8 @@
      "vi": "được phòng hộ",
      "sw": "uliolindwa",
      "es": "guardada",
-     "fr": "gardé"
+     "fr": "gardé",
+     "sv": "vaktad"
     },
     {
      "pi": "santarabāhiraṃ",
@@ -2842,7 +3019,8 @@
      "vi": "cả trong lẫn ngoài",
      "sw": "ndani na nje",
      "es": "por dentro y por fuera",
-     "fr": "au-dedans et au-dehors"
+     "fr": "au-dedans et au-dehors",
+     "sv": "på insidan och på utsidan"
     },
     {
      "pi": "evaṃ",
@@ -2858,7 +3036,8 @@
      "vi": "cũng vậy",
      "sw": "ndivyo, hivyo",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så"
     },
     {
      "pi": "gopetha",
@@ -2874,7 +3053,8 @@
      "vi": "hãy canh giữ, giữ gìn",
      "sw": "linda, jilindeni",
      "es": "guardad",
-     "fr": "gardez"
+     "fr": "gardez",
+     "sv": "vakta"
     },
     {
      "pi": "attānaṃ",
@@ -2891,7 +3071,8 @@
      "vi": "chính mình",
      "sw": "ninyi wenyewe",
      "es": "a vosotros mismos",
-     "fr": "vous-mêmes"
+     "fr": "vous-mêmes",
+     "sv": "er själva"
     },
     {
      "pi": "khaṇo",
@@ -2907,7 +3088,8 @@
      "vi": "khoảnh khắc",
      "sw": "wakati",
      "es": "el momento",
-     "fr": "l’instant"
+     "fr": "l’instant",
+     "sv": "ögonblicket"
     },
     {
      "pi": "vo",
@@ -2923,7 +3105,8 @@
      "vi": "bạn, ngươi",
      "sw": "wewe, ninyi",
      "es": "te, a ti, vosotros",
-     "fr": "te, toi, vous"
+     "fr": "te, toi, vous",
+     "sv": "dig, ni"
     },
     {
      "pi": "mā",
@@ -2939,7 +3122,8 @@
      "vi": "chớ",
      "sw": "usi-, msi- (usifanye)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte (uppmaning)"
     },
     {
      "pi": "upaccagā",
@@ -2955,7 +3139,8 @@
      "vi": "trôi qua",
      "sw": "upite",
      "es": "pasar",
-     "fr": "passer"
+     "fr": "passer",
+     "sv": "gå förbi"
     },
     {
      "pi": "khaṇātītā",
@@ -2971,7 +3156,8 @@
      "vi": "ai để lỡ khoảnh khắc",
      "sw": "wanaokosa wakati wao",
      "es": "quienes pierden el momento",
-     "fr": "ceux qui manquent leur instant"
+     "fr": "ceux qui manquent leur instant",
+     "sv": "de som missar ögonblicket"
     },
     {
      "pi": "hi",
@@ -2987,7 +3173,8 @@
      "vi": "vì",
      "sw": "kwa maana",
      "es": "pues",
-     "fr": "car"
+     "fr": "car",
+     "sv": "för, ju"
     },
     {
      "pi": "socanti",
@@ -3003,7 +3190,8 @@
      "vi": "sầu muộn",
      "sw": "huhuzunika",
      "es": "se lamentan",
-     "fr": "s’affligent"
+     "fr": "s’affligent",
+     "sv": "sörjer"
     },
     {
      "pi": "nirayamhi",
@@ -3019,7 +3207,8 @@
      "vi": "vào địa ngục",
      "sw": "katika ulimwengu wa mateso",
      "es": "en el infierno (niraya)",
-     "fr": "en enfer (niraya)"
+     "fr": "en enfer (niraya)",
+     "sv": "i helvetet"
     },
     {
      "pi": "samappitā",
@@ -3035,7 +3224,8 @@
      "vi": "phải đọa vào",
      "sw": "wanapojikuta",
      "es": "cuando se ven (en)",
-     "fr": "quand ils se retrouvent (en)"
+     "fr": "quand ils se retrouvent (en)",
+     "sv": "överlämnade"
     }
    ],
    "en_literal": "As a border city is guarded inside and out, so guard yourselves. Do not let the moment pass you by; for those who let the moment pass grieve, consigned to hell.",
@@ -3052,7 +3242,8 @@
     "si": "ඇතුළතින් හා පිටතින් රැකවල් ඇති මායිම් නගරයක් මෙන්, ඔබ ඔබ රැකගන්න. මේ අවස්ථාව ඉක්ම යන්නට ඉඩ නොදෙන්න; අවස්ථාව ගිලිහුණු අය නිරයට පත් වූ විට ශෝක කරති.",
     "vi": "Như thành trì nơi biên giới được canh giữ cả trong lẫn ngoài, hãy canh giữ chính mình như vậy. Chớ để khoảnh khắc trôi qua; ai để lỡ khoảnh khắc sẽ sầu muộn khi phải đọa vào địa ngục.",
     "sw": "Kama mji wa mpakani unaolindwa ndani na nje, jilindeni. Msiache wakati upite; wale wanaokosa wakati wao huhuzunika wanapojikuta katika ulimwengu wa mateso.",
-    "fr": "Comme une ville frontière gardée au-dedans et au-dehors, gardez-vous vous-mêmes. Ne laissez pas passer l’instant ; ceux qui manquent leur instant s’affligent quand ils se retrouvent en enfer."
+    "fr": "Comme une ville frontière gardée au-dedans et au-dehors, gardez-vous vous-mêmes. Ne laissez pas passer l’instant ; ceux qui manquent leur instant s’affligent quand ils se retrouvent en enfer.",
+    "sv": "Vakta er själva, som en gränsstad vaktas både på insidan och på utsidan. Låt inte ögonblicket gå er förbi; de som missar sitt ögonblick sörjer när de har hamnat i helvetet."
    },
    "tr_status": {
     "en": "draft",
@@ -3065,7 +3256,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -3095,6 +3287,13 @@
      "text": "Kwa mujibu wa maelezo ya kale, “wakati” ni nafasi adimu ya kuzaliwa binadamu wakati mafundisho ya Buddha yapo.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "Enligt kommentaren är ”ögonblicket” det sällsynta tillfället att födas som människa i en tid när Buddhas lära finns.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -3113,7 +3312,8 @@
     "si": "dhammapada/si_dhp_315.mp3",
     "vi": "dhammapada/vi_dhp_315.mp3",
     "sw": "dhammapada/sw_dhp_315.mp3",
-    "fr": "dhammapada/fr_dhp_315.mp3"
+    "fr": "dhammapada/fr_dhp_315.mp3",
+    "sv": "dhammapada/sv_dhp_315.mp3"
    },
    "verified": false
   },
@@ -3150,7 +3350,8 @@
      "vi": "điều không đáng hổ thẹn",
      "sw": "kwa yasiyo ya aibu",
      "es": "de lo que no es vergonzoso",
-     "fr": "de ce qui n’est pas honteux"
+     "fr": "de ce qui n’est pas honteux",
+     "sv": "för det som inte är skamligt"
     },
     {
      "pi": "lajjanti",
@@ -3166,7 +3367,8 @@
      "vi": "hổ thẹn",
      "sw": "huona haya",
      "es": "se avergüenzan",
-     "fr": "ont honte"
+     "fr": "ont honte",
+     "sv": "skäms"
     },
     {
      "pi": "lajjitāye",
@@ -3182,7 +3384,8 @@
      "vi": "điều đáng hổ thẹn",
      "sw": "kwa yaliyo ya aibu",
      "es": "de lo que es vergonzoso",
-     "fr": "de ce qui est honteux"
+     "fr": "de ce qui est honteux",
+     "sv": "för det som är skamligt"
     },
     {
      "pi": "na",
@@ -3198,7 +3401,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "lajjare",
@@ -3214,7 +3418,8 @@
      "vi": "hổ thẹn",
      "sw": "huona haya",
      "es": "se avergüenzan",
-     "fr": "ont honte"
+     "fr": "ont honte",
+     "sv": "skäms"
     },
     {
      "pi": "micchādiṭṭhisamādānā",
@@ -3230,7 +3435,8 @@
      "vi": "ôm giữ tà kiến",
      "sw": "wakishikilia mitazamo potofu",
      "es": "sosteniendo visiones erróneas",
-     "fr": "attachés à des vues fausses"
+     "fr": "attachés à des vues fausses",
+     "sv": "som håller fast vid felaktiga åsikter"
     },
     {
      "pi": "sattā",
@@ -3246,7 +3452,8 @@
      "vi": "chúng sinh",
      "sw": "viumbe",
      "es": "los seres",
-     "fr": "les êtres"
+     "fr": "les êtres",
+     "sv": "varelser"
     },
     {
      "pi": "gacchanti",
@@ -3262,7 +3469,8 @@
      "vi": "đi, sinh",
      "sw": "huenda",
      "es": "van",
-     "fr": "vont"
+     "fr": "vont",
+     "sv": "går"
     },
     {
      "pi": "duggatiṃ",
@@ -3279,7 +3487,8 @@
      "vi": "đến cõi khổ",
      "sw": "katika hali mbaya",
      "es": "a un mal destino",
-     "fr": "à une mauvaise destination"
+     "fr": "à une mauvaise destination",
+     "sv": "till en olycklig tillvaro"
     }
    ],
    "en_literal": "Those who are ashamed of what is not shameful and are not ashamed of what is shameful, embracing wrong views, beings go to a bad destination.",
@@ -3296,7 +3505,8 @@
     "si": "ලජ්ජා විය යුතු නැති දෙයට ලජ්ජා වන, ලජ්ජා විය යුතු දෙයට ලජ්ජා නොවන, වැරදි දෘෂ්ටි ගත් අය දුගතියට යති.",
     "vi": "Hổ thẹn điều không đáng hổ thẹn, không hổ thẹn điều đáng hổ thẹn, ôm giữ tà kiến, chúng sinh ấy đi vào cõi khổ.",
     "sw": "Wale wanaoona haya kwa yasiyo ya aibu na hawaoni haya kwa yaliyo ya aibu, wakishikilia mitazamo potofu, huenda kwenye hali mbaya ya kuzaliwa upya.",
-    "fr": "Ceux qui ont honte de ce qui n’est pas honteux et n’ont pas honte de ce qui est honteux, attachés à des vues fausses, vont vers une mauvaise destination."
+    "fr": "Ceux qui ont honte de ce qui n’est pas honteux et n’ont pas honte de ce qui est honteux, attachés à des vues fausses, vont vers une mauvaise destination.",
+    "sv": "De som skäms för det som inte är skamligt och inte skäms för det som är skamligt, och som håller fast vid felaktiga åsikter, går mot en olycklig tillvaro."
    },
    "tr_status": {
     "en": "draft",
@@ -3309,7 +3519,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3328,7 +3539,8 @@
     "si": "dhammapada/si_dhp_316.mp3",
     "vi": "dhammapada/vi_dhp_316.mp3",
     "sw": "dhammapada/sw_dhp_316.mp3",
-    "fr": "dhammapada/fr_dhp_316.mp3"
+    "fr": "dhammapada/fr_dhp_316.mp3",
+    "sv": "dhammapada/sv_dhp_316.mp3"
    },
    "verified": false
   },
@@ -3365,7 +3577,8 @@
      "vi": "nơi không đáng sợ",
      "sw": "pasipo hatari",
      "es": "donde no hay peligro",
-     "fr": "là où il n’y a pas de danger"
+     "fr": "là où il n’y a pas de danger",
+     "sv": "i det som inte är farligt"
     },
     {
      "pi": "bhayadassino",
@@ -3381,7 +3594,8 @@
      "vi": "thấy sợ hãi",
      "sw": "wanaoona hatari",
      "es": "que ven peligro",
-     "fr": "qui voient un danger"
+     "fr": "qui voient un danger",
+     "sv": "som ser fara"
     },
     {
      "pi": "bhaye",
@@ -3397,7 +3611,8 @@
      "vi": "nơi đáng sợ",
      "sw": "palipo hatari",
      "es": "donde hay peligro",
-     "fr": "là où il y a un danger"
+     "fr": "là où il y a un danger",
+     "sv": "i det som är farligt"
     },
     {
      "pi": "ca",
@@ -3413,7 +3628,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "abhayadassino",
@@ -3429,7 +3645,8 @@
      "vi": "không thấy sợ hãi",
      "sw": "wasioona hatari",
      "es": "que no ven peligro",
-     "fr": "qui ne voient pas de danger"
+     "fr": "qui ne voient pas de danger",
+     "sv": "som inte ser någon fara"
     },
     {
      "pi": "micchādiṭṭhisamādānā",
@@ -3445,7 +3662,8 @@
      "vi": "ôm giữ tà kiến",
      "sw": "wakishikilia mitazamo potofu",
      "es": "sosteniendo visiones erróneas",
-     "fr": "attachés à des vues fausses"
+     "fr": "attachés à des vues fausses",
+     "sv": "som håller fast vid felaktiga åsikter"
     },
     {
      "pi": "sattā",
@@ -3461,7 +3679,8 @@
      "vi": "chúng sinh",
      "sw": "viumbe",
      "es": "los seres",
-     "fr": "les êtres"
+     "fr": "les êtres",
+     "sv": "varelser"
     },
     {
      "pi": "gacchanti",
@@ -3477,7 +3696,8 @@
      "vi": "đi, sinh",
      "sw": "huenda",
      "es": "van",
-     "fr": "vont"
+     "fr": "vont",
+     "sv": "går"
     },
     {
      "pi": "duggatiṃ",
@@ -3494,7 +3714,8 @@
      "vi": "đến cõi khổ",
      "sw": "katika hali mbaya",
      "es": "a un mal destino",
-     "fr": "à une mauvaise destination"
+     "fr": "à une mauvaise destination",
+     "sv": "till en olycklig tillvaro"
     }
    ],
    "en_literal": "Seeing fear in what is not to be feared and not seeing fear in what is to be feared, embracing wrong views, beings go to a bad destination.",
@@ -3511,7 +3732,8 @@
     "si": "බිය නැති තැන බිය දකින, බිය ඇති තැන බිය නොදකින, වැරදි දෘෂ්ටි ගත් අය දුගතියට යති.",
     "vi": "Thấy sợ hãi nơi không đáng sợ, không thấy sợ hãi nơi đáng sợ, ôm giữ tà kiến, chúng sinh ấy đi vào cõi khổ.",
     "sw": "Wale wanaoona hatari pasipo hatari na hawaoni hatari palipo hatari, wakishikilia mitazamo potofu, huenda kwenye hali mbaya ya kuzaliwa upya.",
-    "fr": "Ceux qui voient un danger là où il n’y en a pas et n’en voient pas là où il y en a, attachés à des vues fausses, vont vers une mauvaise destination."
+    "fr": "Ceux qui voient un danger là où il n’y en a pas et n’en voient pas là où il y en a, attachés à des vues fausses, vont vers une mauvaise destination.",
+    "sv": "De som ser fara där ingen fara finns och inte ser fara där den finns, och som håller fast vid felaktiga åsikter, går mot en olycklig tillvaro."
    },
    "tr_status": {
     "en": "draft",
@@ -3524,7 +3746,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3543,7 +3766,8 @@
     "si": "dhammapada/si_dhp_317.mp3",
     "vi": "dhammapada/vi_dhp_317.mp3",
     "sw": "dhammapada/sw_dhp_317.mp3",
-    "fr": "dhammapada/fr_dhp_317.mp3"
+    "fr": "dhammapada/fr_dhp_317.mp3",
+    "sv": "dhammapada/sv_dhp_317.mp3"
    },
    "verified": false
   },
@@ -3580,7 +3804,8 @@
      "vi": "nơi không có lỗi",
      "sw": "pasipo kosa",
      "es": "donde no hay falta",
-     "fr": "là où il n’y a pas de faute"
+     "fr": "là où il n’y a pas de faute",
+     "sv": "i det som är utan fel"
     },
     {
      "pi": "vajjamatino",
@@ -3596,7 +3821,8 @@
      "vi": "thấy là lỗi",
      "sw": "wanaoona kosa",
      "es": "que ven falta",
-     "fr": "qui voient une faute"
+     "fr": "qui voient une faute",
+     "sv": "som tror att det är fel"
     },
     {
      "pi": "vajje",
@@ -3612,7 +3838,8 @@
      "vi": "nơi có lỗi",
      "sw": "palipo kosa",
      "es": "donde hay falta",
-     "fr": "là où il y a une faute"
+     "fr": "là où il y a une faute",
+     "sv": "i det som är fel"
     },
     {
      "pi": "ca",
@@ -3628,7 +3855,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "avajjadassino",
@@ -3644,7 +3872,8 @@
      "vi": "không thấy lỗi",
      "sw": "wasioona kosa",
      "es": "que no ven falta",
-     "fr": "qui ne voient pas de faute"
+     "fr": "qui ne voient pas de faute",
+     "sv": "som inte ser något fel"
     },
     {
      "pi": "micchādiṭṭhisamādānā",
@@ -3660,7 +3889,8 @@
      "vi": "ôm giữ tà kiến",
      "sw": "wakishikilia mitazamo potofu",
      "es": "sosteniendo visiones erróneas",
-     "fr": "attachés à des vues fausses"
+     "fr": "attachés à des vues fausses",
+     "sv": "som håller fast vid felaktiga åsikter"
     },
     {
      "pi": "sattā",
@@ -3676,7 +3906,8 @@
      "vi": "chúng sinh",
      "sw": "viumbe",
      "es": "los seres",
-     "fr": "les êtres"
+     "fr": "les êtres",
+     "sv": "varelser"
     },
     {
      "pi": "gacchanti",
@@ -3692,7 +3923,8 @@
      "vi": "đi, sinh",
      "sw": "huenda",
      "es": "van",
-     "fr": "vont"
+     "fr": "vont",
+     "sv": "går"
     },
     {
      "pi": "duggatiṃ",
@@ -3709,7 +3941,8 @@
      "vi": "đến cõi khổ",
      "sw": "katika hali mbaya",
      "es": "a un mal destino",
-     "fr": "à une mauvaise destination"
+     "fr": "à une mauvaise destination",
+     "sv": "till en olycklig tillvaro"
     }
    ],
    "en_literal": "Thinking there is fault in what is faultless and seeing no fault in what is faulty, embracing wrong views, beings go to a bad destination.",
@@ -3726,7 +3959,8 @@
     "si": "වරද නැති තැන වරද දකින, වරද ඇති තැන වරද නොදකින, වැරදි දෘෂ්ටි ගත් අය දුගතියට යති.",
     "vi": "Thấy lỗi nơi không có lỗi, không thấy lỗi nơi có lỗi, ôm giữ tà kiến, chúng sinh ấy đi vào cõi khổ.",
     "sw": "Wale wanaoona kosa pasipo kosa na hawaoni kosa palipo kosa, wakishikilia mitazamo potofu, huenda kwenye hali mbaya ya kuzaliwa upya.",
-    "fr": "Ceux qui voient une faute là où il n’y en a pas et n’en voient pas là où il y en a, attachés à des vues fausses, vont vers une mauvaise destination."
+    "fr": "Ceux qui voient une faute là où il n’y en a pas et n’en voient pas là où il y en a, attachés à des vues fausses, vont vers une mauvaise destination.",
+    "sv": "De som ser fel där inget fel finns och inte ser fel där det finns, och som håller fast vid felaktiga åsikter, går mot en olycklig tillvaro."
    },
    "tr_status": {
     "en": "draft",
@@ -3739,7 +3973,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3758,7 +3993,8 @@
     "si": "dhammapada/si_dhp_318.mp3",
     "vi": "dhammapada/vi_dhp_318.mp3",
     "sw": "dhammapada/sw_dhp_318.mp3",
-    "fr": "dhammapada/fr_dhp_318.mp3"
+    "fr": "dhammapada/fr_dhp_318.mp3",
+    "sv": "dhammapada/sv_dhp_318.mp3"
    },
    "verified": false
   },
@@ -3795,7 +4031,8 @@
      "vi": "có lỗi",
      "sw": "kosa",
      "es": "la falta",
-     "fr": "la faute"
+     "fr": "la faute",
+     "sv": "det som är fel"
     },
     {
      "pi": "ca",
@@ -3811,7 +4048,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vajjato",
@@ -3827,7 +4065,8 @@
      "vi": "là có lỗi",
      "sw": "kuwa kosa",
      "es": "como falta",
-     "fr": "comme faute"
+     "fr": "comme faute",
+     "sv": "som fel"
     },
     {
      "pi": "ñatvā",
@@ -3843,7 +4082,8 @@
      "vi": "đã biết",
      "sw": "wakijua, baada ya kujua",
      "es": "habiendo conocido, sabiendo",
-     "fr": "ayant connu, connaissant"
+     "fr": "ayant connu, connaissant",
+     "sv": "efter att ha förstått"
     },
     {
      "pi": "avajjaṃ",
@@ -3859,7 +4099,8 @@
      "vi": "không lỗi",
      "sw": "kisicho kosa",
      "es": "lo que no tiene falta",
-     "fr": "ce qui est sans faute"
+     "fr": "ce qui est sans faute",
+     "sv": "det felfria"
     },
     {
      "pi": "ca",
@@ -3875,7 +4116,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "avajjato",
@@ -3891,7 +4133,8 @@
      "vi": "là không lỗi",
      "sw": "kuwa si kosa",
      "es": "como tal (sin falta)",
-     "fr": "comme sans faute"
+     "fr": "comme sans faute",
+     "sv": "som felfritt"
     },
     {
      "pi": "sammādiṭṭhisamādānā",
@@ -3907,7 +4150,8 @@
      "vi": "ôm giữ chánh kiến",
      "sw": "wakishikilia mitazamo sahihi",
      "es": "sosteniendo visiones correctas",
-     "fr": "attachés à des vues justes"
+     "fr": "attachés à des vues justes",
+     "sv": "som har rätta åsikter"
     },
     {
      "pi": "sattā",
@@ -3923,7 +4167,8 @@
      "vi": "chúng sinh",
      "sw": "viumbe",
      "es": "los seres",
-     "fr": "les êtres"
+     "fr": "les êtres",
+     "sv": "varelser"
     },
     {
      "pi": "gacchanti",
@@ -3939,7 +4184,8 @@
      "vi": "đi, sinh",
      "sw": "huenda",
      "es": "van",
-     "fr": "vont"
+     "fr": "vont",
+     "sv": "går"
     },
     {
      "pi": "suggatiṃ",
@@ -3956,7 +4202,8 @@
      "vi": "vào cõi lành",
      "sw": "kwenye hali njema (ya kuzaliwa upya)",
      "es": "a un buen destino",
-     "fr": "vers une bonne destination"
+     "fr": "vers une bonne destination",
+     "sv": "till en lycklig tillvaro"
     }
    ],
    "en_literal": "Knowing the faulty as faulty and the faultless as faultless, embracing right views, beings go to a good destination.",
@@ -3973,7 +4220,8 @@
     "si": "වරද වරද ලෙසත්, නිවැරදි දේ නිවැරදි ලෙසත් දන්නා, නිවැරදි දෘෂ්ටි ගත් අය සුගතියට යති.",
     "vi": "Biết có lỗi là có lỗi, không lỗi là không lỗi, ôm giữ chánh kiến, chúng sinh ấy đi vào cõi lành.",
     "sw": "Wale wanaojua kosa kuwa kosa na kisicho kosa kuwa si kosa, wakishikilia mitazamo sahihi, huenda kwenye hali njema ya kuzaliwa upya.",
-    "fr": "Ceux qui connaissent la faute comme faute et ce qui est sans faute comme sans faute, attachés à des vues justes, vont vers une bonne destination."
+    "fr": "Ceux qui connaissent la faute comme faute et ce qui est sans faute comme sans faute, attachés à des vues justes, vont vers une bonne destination.",
+    "sv": "De som vet att fel är fel och att det felfria är felfritt, och som har rätta åsikter, går mot en lycklig tillvaro."
    },
    "tr_status": {
     "en": "draft",
@@ -3986,7 +4234,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -4005,7 +4254,8 @@
     "si": "dhammapada/si_dhp_319.mp3",
     "vi": "dhammapada/vi_dhp_319.mp3",
     "sw": "dhammapada/sw_dhp_319.mp3",
-    "fr": "dhammapada/fr_dhp_319.mp3"
+    "fr": "dhammapada/fr_dhp_319.mp3",
+    "sv": "dhammapada/sv_dhp_319.mp3"
    },
    "verified": false
   }

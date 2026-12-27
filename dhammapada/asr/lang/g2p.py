@@ -2,7 +2,7 @@
 
   words('en', 'All fear death') -> [('All', ['ɔː','l']), ('fear', [...]), ...]
 
-English, Spanish, French, Swahili, Vietnamese, Sinhala: espeak-ng. Japanese: fugashi with unidic-lite, compared with pyopenjtalk-plus.
+English, Spanish, French, Swahili, Vietnamese, Sinhala, Swedish: espeak-ng. Japanese: fugashi with unidic-lite, compared with pyopenjtalk-plus.
 Thai: tltk. Khmer: khmerphonemizer. Lao and Burmese: the rules below, from spelling to sound.
 Tones and vowel length are not used by the search, so they are left out.
 """
@@ -12,7 +12,7 @@ from phonemizer.backend import EspeakBackend
 from phonemizer.backend.espeak.wrapper import EspeakWrapper
 from phonemizer.separator import Separator
 EspeakWrapper.set_library(espeakng_loader.get_library_path()); EspeakWrapper.set_data_path(espeakng_loader.get_data_path())
-SEP=Separator(phone=' ',word=' | '); ES=dict(en='en-us',es='es',fr='fr-fr',sw='sw',vi='vi',si='si',my='my',th='th')
+SEP=Separator(phone=' ',word=' | '); ES=dict(en='en-us',es='es',fr='fr-fr',sw='sw',vi='vi',si='si',my='my',th='th',sv='sv')
 @functools.lru_cache(None)
 def be(l): return EspeakBackend(ES[l],language_switch='remove-flags',with_stress=False)
 PUN=re.compile(r'[\.,;:!?。、！？「」『』（）()“”"«»…។៕၊။|—–\-\u200b]+')
@@ -209,7 +209,8 @@ def words(l,t):
     if l=='lo':
         from laonlp.tokenize import word_tokenize as wt; return [(w,lo(w)) for w in wt(PUN.sub(' ',t)) if w.strip()]
     if l=='th': return th(t)
-    if l in ('en','es','fr','sw','vi'):              # Pāli letters: without this espeak-ng names the letter instead of reading it
+    if l=='sv': t=t.replace('ñ','nj').replace('Ñ','Nj')   # y is a vowel in Swedish
+    if l in ('en','es','fr','sw','vi','sv'):              # Pāli letters: without this espeak-ng names the letter instead of reading it
         t=t.translate(PLAIN); t=t if l=='es' else t.replace('ñ','ny').replace('Ñ','Ny')
     W0,W=PUN.sub(' ',t0).split(),PUN.sub(' ',t).split()
     if l=='vi':                                          # Pāli names are read syllable by syllable; espeak-ng would read them as English

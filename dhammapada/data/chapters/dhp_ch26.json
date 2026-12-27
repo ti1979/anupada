@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 26,
  "range": "383-423",
@@ -176,7 +176,8 @@
      "vi": "chặt, cắt đứt",
      "sw": "kata, kateni",
      "es": "corta, cortad",
-     "fr": "tranche, tranchez"
+     "fr": "tranche, tranchez",
+     "sv": "hugg av"
     },
     {
      "pi": "sotaṃ",
@@ -192,7 +193,8 @@
      "vi": "dòng chảy",
      "sw": "mkondo",
      "es": "la corriente",
-     "fr": "le courant"
+     "fr": "le courant",
+     "sv": "strömmen"
     },
     {
      "pi": "parakkamma",
@@ -208,7 +210,8 @@
      "vi": "hãy tinh tấn",
      "sw": "jitahidi",
      "es": "esfuérzate",
-     "fr": "efforce-toi"
+     "fr": "efforce-toi",
+     "sv": "sträva"
     },
     {
      "pi": "kāme",
@@ -225,7 +228,8 @@
      "vi": "các dục",
      "sw": "tamaa za hisia",
      "es": "los deseos sensuales",
-     "fr": "les désirs sensuels"
+     "fr": "les désirs sensuels",
+     "sv": "sinnliga begär"
     },
     {
      "pi": "panuda",
@@ -241,7 +245,8 @@
      "vi": "hãy xua tan",
      "sw": "fukuza",
      "es": "expulsa",
-     "fr": "chasse"
+     "fr": "chasse",
+     "sv": "driv bort"
     },
     {
      "pi": "brāhmaṇa",
@@ -257,7 +262,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "brahmán",
-     "fr": "brahmane"
+     "fr": "brahmane",
+     "sv": "brahmin"
     },
     {
      "pi": "saṅkhārānaṃ",
@@ -273,7 +279,8 @@
      "vi": "của các pháp hữu vi",
      "sw": "ya hali zilizotengenezwa",
      "es": "de las cosas condicionadas",
-     "fr": "des formations"
+     "fr": "des formations",
+     "sv": "av allt betingat"
     },
     {
      "pi": "khayaṃ",
@@ -289,7 +296,8 @@
      "vi": "sự đoạn tận",
      "sw": "kuharibika, kuangamia",
      "es": "la ruina, la destrucción",
-     "fr": "la ruine, la destruction"
+     "fr": "la ruine, la destruction",
+     "sv": "förstörelse, slut"
     },
     {
      "pi": "ñatvā",
@@ -305,7 +313,8 @@
      "vi": "biết được",
      "sw": "ukijua",
      "es": "conociendo",
-     "fr": "connaissant"
+     "fr": "connaissant",
+     "sv": "som vet"
     },
     {
      "pi": "akataññū",
@@ -321,7 +330,8 @@
      "vi": "người biết pháp vô vi (Niết-bàn)",
      "sw": "anayejua kisichotengenezwa",
      "es": "quien conoce lo no hecho",
-     "fr": "celui qui connaît le non-fait"
+     "fr": "celui qui connaît le non-fait",
+     "sv": "den som känner det oskapade"
     },
     {
      "pi": "asi",
@@ -337,7 +347,8 @@
      "vi": "(bạn/ngươi) là",
      "sw": "(wewe) ni, u-",
      "es": "eres, has",
-     "fr": "tu es, tu as"
+     "fr": "tu es, tu as",
+     "sv": "du är"
     },
     {
      "pi": "brāhmaṇa",
@@ -353,7 +364,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "brahmán",
-     "fr": "brahmane"
+     "fr": "brahmane",
+     "sv": "brahmin"
     }
    ],
    "en_literal": "Exerting yourself, cut the stream; dispel sensual desires, brahmin. Knowing the destruction of conditioned things, you are a knower of the unmade, brahmin.",
@@ -370,7 +382,8 @@
     "si": "වෑයම් කොට සැඩ පහර සිඳින්න; බ්‍රාහ්මණය, කාමයන් බැහැර කරන්න. සංස්කාරයන්ගේ නැතිවීම දැන, බ්‍රාහ්මණය, ඔබ අකෘතය (නිවන) දන්නෙහි ය.",
     "vi": "Hãy tinh tấn cắt đứt dòng chảy; hãy xua tan các dục, này Bà-la-môn. Biết được sự diệt tận của các pháp hữu vi, bạn biết được pháp vô vi, này Bà-la-môn.",
     "sw": "Jitahidi na ukate mkondo; fukuza tamaa za hisia, ewe brāhmaṇa. Ukijua kumalizika kwa hali zilizotengenezwa, unajua kisichotengenezwa, ewe brāhmaṇa.",
-    "fr": "Efforce-toi et tranche le courant ; chasse les désirs sensuels, brahmane. Connaissant la fin des formations, tu connais le non-fait, brahmane."
+    "fr": "Efforce-toi et tranche le courant ; chasse les désirs sensuels, brahmane. Connaissant la fin des formations, tu connais le non-fait, brahmane.",
+    "sv": "Sträva och hugg av strömmen, driv bort det sinnliga begäret, brahmin. När du vet hur allt betingat tar slut, känner du det oskapade, brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -383,7 +396,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -427,6 +441,13 @@
      "text": "Katika sura hii, “brāhmaṇa” si mtu aliyezaliwa katika tabaka la makuhani wa India, bali ni mtu aliyeondoa uovu wote, yaani arahant. Buddha anasema kwamba mtu huwa brāhmaṇa kwa mwenendo wake, si kwa kuzaliwa.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "I detta kapitel är ”brahminen” inte den som är född i det gamla Indiens prästklass, utan den som har gjort sig av med allt ont, det vill säga arahanten. Buddha säger att man blir brahmin genom sitt sätt att leva, inte genom sin födelse.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -445,7 +466,8 @@
     "si": "dhammapada/si_dhp_383.mp3",
     "vi": "dhammapada/vi_dhp_383.mp3",
     "sw": "dhammapada/sw_dhp_383.mp3",
-    "fr": "dhammapada/fr_dhp_383.mp3"
+    "fr": "dhammapada/fr_dhp_383.mp3",
+    "sv": "dhammapada/sv_dhp_383.mp3"
    },
    "verified": false
   },
@@ -482,7 +504,8 @@
      "vi": "khi",
      "sw": "anapo-, wakati",
      "es": "cuando",
-     "fr": "quand"
+     "fr": "quand",
+     "sv": "när"
     },
     {
      "pi": "dvayesu",
@@ -498,7 +521,8 @@
      "vi": "trong hai pháp (chỉ và quán)",
      "sw": "katika mambo mawili (utulivu na ufahamu wa ndani)",
      "es": "en dos cosas (la calma y la visión clara)",
-     "fr": "en deux choses (le calme et la vision pénétrante)"
+     "fr": "en deux choses (le calme et la vision pénétrante)",
+     "sv": "i två"
     },
     {
      "pi": "dhammesu",
@@ -514,7 +538,8 @@
      "vi": "điều, pháp",
      "sw": "mambo",
      "es": "cosas",
-     "fr": "choses"
+     "fr": "choses",
+     "sv": "ting"
     },
     {
      "pi": "pāragū",
@@ -530,7 +555,8 @@
      "vi": "đã đến bờ bên kia",
      "sw": "amevuka",
      "es": "ha ido más allá",
-     "fr": "est allé au-delà"
+     "fr": "est allé au-delà",
+     "sv": "som har nått den andra stranden"
     },
     {
      "pi": "hoti",
@@ -546,7 +572,8 @@
      "vi": "trở nên",
      "sw": "huwa",
      "es": "es, llega a ser",
-     "fr": "est, devient"
+     "fr": "est, devient",
+     "sv": "blir"
     },
     {
      "pi": "brāhmaṇo",
@@ -562,7 +589,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     },
     {
      "pi": "atha",
@@ -578,7 +606,8 @@
      "vi": "khi ấy",
      "sw": "basi, kisha",
      "es": "entonces",
-     "fr": "alors"
+     "fr": "alors",
+     "sv": "då"
     },
     {
      "pi": "assa",
@@ -594,7 +623,8 @@
      "vi": "của người ấy",
      "sw": "yake",
      "es": "su, de él",
-     "fr": "son, de lui"
+     "fr": "son, de lui",
+     "sv": "hans"
     },
     {
      "pi": "sabbe",
@@ -610,7 +640,8 @@
      "vi": "tất cả, mọi",
      "sw": "zote, wote, kila",
      "es": "todo, todas",
-     "fr": "tout, toutes"
+     "fr": "tout, toutes",
+     "sv": "alla, allt"
     },
     {
      "pi": "saṃyogā",
@@ -626,7 +657,8 @@
      "vi": "kiết sử",
      "sw": "vifungo",
      "es": "las ataduras",
-     "fr": "les entraves"
+     "fr": "les entraves",
+     "sv": "bojor"
     },
     {
      "pi": "atthaṃ",
@@ -642,7 +674,8 @@
      "vi": "đến chỗ chấm dứt",
      "sw": "mwisho (humalizika)",
      "es": "a su fin",
-     "fr": "à leur fin"
+     "fr": "à leur fin",
+     "sv": "till sitt slut"
     },
     {
      "pi": "gacchanti",
@@ -658,7 +691,8 @@
      "vi": "đi, sinh",
      "sw": "huenda",
      "es": "van",
-     "fr": "vont"
+     "fr": "vont",
+     "sv": "går"
     },
     {
      "pi": "jānato",
@@ -674,7 +708,8 @@
      "vi": "của bậc hiểu biết",
      "sw": "wa mwenye kujua",
      "es": "de ese sabio",
-     "fr": "de celui qui sait"
+     "fr": "de celui qui sait",
+     "sv": "för den som vet"
     }
    ],
    "en_literal": "When a brahmin has gone beyond in two things, then all the fetters of that knowing one come to an end.",
@@ -691,7 +726,8 @@
     "si": "බ්‍රාහ්මණයා කරුණු දෙකකින් (සමථයෙන් හා විදර්ශනාවෙන්) එතෙරට ගිය විට, දන්නා වූ ඔහුගේ සියලු බැඳීම් නැති වී යයි.",
     "vi": "Khi vị Bà-la-môn đã đến bờ bên kia trong hai pháp (chỉ và quán), thì mọi kiết sử của bậc hiểu biết ấy đều chấm dứt.",
     "sw": "Brāhmaṇa anapokuwa amevuka katika mambo mawili (utulivu na ufahamu wa ndani), vifungo vyote vya yule mwenye kujua humalizika.",
-    "fr": "Quand le brahmane est allé au-delà en deux choses (le calme et la vision pénétrante), toutes les entraves de celui qui sait prennent fin."
+    "fr": "Quand le brahmane est allé au-delà en deux choses (le calme et la vision pénétrante), toutes les entraves de celui qui sait prennent fin.",
+    "sv": "När en brahmin har nått den andra stranden i två ting (stillhet och insikt), då tar alla bojor slut för den som vet."
    },
    "tr_status": {
     "en": "draft",
@@ -704,7 +740,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -719,6 +756,13 @@
      "type": "term",
      "text": "“Utulivu” ni samatha na “ufahamu wa ndani” ni vipassanā: njia mbili za kutafakari.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
+     "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Stillhet” återger samatha och ”insikt” vipassanā, meditationens två vägar.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
      "by": "draft"
     }
    ],
@@ -738,7 +782,8 @@
     "si": "dhammapada/si_dhp_384.mp3",
     "vi": "dhammapada/vi_dhp_384.mp3",
     "sw": "dhammapada/sw_dhp_384.mp3",
-    "fr": "dhammapada/fr_dhp_384.mp3"
+    "fr": "dhammapada/fr_dhp_384.mp3",
+    "sv": "dhammapada/sv_dhp_384.mp3"
    },
    "verified": false
   },
@@ -775,7 +820,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye kwake",
      "es": "en quien, para quien",
-     "fr": "en qui, pour qui"
+     "fr": "en qui, pour qui",
+     "sv": "för vilken, för vilka"
     },
     {
      "pi": "pāraṃ",
@@ -792,7 +838,8 @@
      "vi": "bờ bên kia",
      "sw": "ng’ambo ya pili",
      "es": "la otra orilla",
-     "fr": "l’autre rive"
+     "fr": "l’autre rive",
+     "sv": "den andra stranden"
     },
     {
      "pi": "apāraṃ",
@@ -808,7 +855,8 @@
      "vi": "bờ bên này",
      "sw": "ukingo huu",
      "es": "esta orilla",
-     "fr": "cette rive"
+     "fr": "cette rive",
+     "sv": "den här stranden"
     },
     {
      "pi": "vā",
@@ -824,7 +872,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "pārāpāraṃ",
@@ -840,7 +889,8 @@
      "vi": "cả hai bờ",
      "sw": "vyote viwili",
      "es": "ambas orillas",
-     "fr": "les deux rives"
+     "fr": "les deux rives",
+     "sv": "båda stränderna"
     },
     {
      "pi": "na",
@@ -856,7 +906,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "vijjati",
@@ -872,7 +923,8 @@
      "vi": "có, được thấy",
      "sw": "hupatikana, kuna",
      "es": "hay, se encuentra",
-     "fr": "il y a, se trouve"
+     "fr": "il y a, se trouve",
+     "sv": "finns"
     },
     {
      "pi": "vītaddaraṃ",
@@ -888,7 +940,8 @@
      "vi": "không còn sợ hãi",
      "sw": "huru kutoka kwa hofu",
      "es": "libre del miedo",
-     "fr": "libre de peur"
+     "fr": "libre de peur",
+     "sv": "fri från rädsla"
     },
     {
      "pi": "visaṃyuttaṃ",
@@ -904,7 +957,8 @@
      "vi": "không trói buộc",
      "sw": "asiyefungwa",
      "es": "desatado",
-     "fr": "délié"
+     "fr": "délié",
+     "sv": "obunden"
     },
     {
      "pi": "taṃ",
@@ -920,7 +974,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -936,7 +991,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -952,7 +1008,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -968,7 +1025,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "For whom neither the far shore nor the near shore nor both are found, who is free from fear, unfettered: him I call a brahmin.",
@@ -985,7 +1043,8 @@
     "si": "යමෙකුට මෙතෙරක් හෝ එතෙරක් හෝ දෙකම හෝ නැද්ද, බියෙන් තොර, බැඳීම්වලින් මිදුණු – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không có bờ bên kia, không có bờ bên này, cũng không có cả hai bờ, không sợ hãi, không trói buộc: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule ambaye kwake hakuna ukingo huu wala ng’ambo ya pili wala vyote viwili, aliye huru kutoka kwa hofu na asiyefungwa: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui pour qui il n’est ni cette rive, ni l’autre rive, ni les deux, libre de peur et délié : celui-là, je l’appelle un brahmane."
+    "fr": "Celui pour qui il n’est ni cette rive, ni l’autre rive, ni les deux, libre de peur et délié : celui-là, je l’appelle un brahmane.",
+    "sv": "Den för vilken det varken finns den här stranden, den andra stranden eller båda, som är utan rädsla och obunden – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -998,7 +1057,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1017,7 +1077,8 @@
     "si": "dhammapada/si_dhp_385.mp3",
     "vi": "dhammapada/vi_dhp_385.mp3",
     "sw": "dhammapada/sw_dhp_385.mp3",
-    "fr": "dhammapada/fr_dhp_385.mp3"
+    "fr": "dhammapada/fr_dhp_385.mp3",
+    "sv": "dhammapada/sv_dhp_385.mp3"
    },
    "verified": false
   },
@@ -1054,7 +1115,8 @@
      "vi": "người thiền định",
      "sw": "anayetafakari",
      "es": "quien medita",
-     "fr": "celui qui médite"
+     "fr": "celui qui médite",
+     "sv": "den som mediterar"
     },
     {
      "pi": "virajaṃ",
@@ -1070,7 +1132,8 @@
      "vi": "không còn vết nhơ",
      "sw": "bila doa",
      "es": "sin mancha",
-     "fr": "sans souillure"
+     "fr": "sans souillure",
+     "sv": "fläckfri"
     },
     {
      "pi": "āsīnaṃ",
@@ -1086,7 +1149,8 @@
      "vi": "an trú vững vàng",
      "sw": "aliyetulia, anayekaa",
      "es": "asentado",
-     "fr": "établi"
+     "fr": "établi",
+     "sv": "sittande, stilla"
     },
     {
      "pi": "katakiccaṃ",
@@ -1102,7 +1166,8 @@
      "vi": "đã làm xong việc cần làm",
      "sw": "ambaye kazi yake imekwisha",
      "es": "con su tarea cumplida",
-     "fr": "dont la tâche est accomplie"
+     "fr": "dont la tâche est accomplie",
+     "sv": "som har gjort det som skulle göras"
     },
     {
      "pi": "anāsavaṃ",
@@ -1118,7 +1183,8 @@
      "vi": "không còn lậu hoặc",
      "sw": "huru kutoka kwa machafu ya moyo",
      "es": "libre de impurezas",
-     "fr": "libre d’influx"
+     "fr": "libre d’influx",
+     "sv": "fri från flödena"
     },
     {
      "pi": "uttamatthaṃ",
@@ -1134,7 +1200,8 @@
      "vi": "mục đích tối thượng",
      "sw": "lengo kuu",
      "es": "la meta suprema",
-     "fr": "le but suprême"
+     "fr": "le but suprême",
+     "sv": "det högsta målet"
     },
     {
      "pi": "anuppattaṃ",
@@ -1150,7 +1217,8 @@
      "vi": "đã đạt",
      "sw": "amefikia",
      "es": "que ha alcanzado",
-     "fr": "parvenu à"
+     "fr": "parvenu à",
+     "sv": "som har nått"
     },
     {
      "pi": "taṃ",
@@ -1166,7 +1234,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -1182,7 +1251,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -1198,7 +1268,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -1214,7 +1285,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "The meditator, stainless, seated, who has done what is to be done, without taints, who has attained the highest goal: him I call a brahmin.",
@@ -1231,7 +1303,8 @@
     "si": "භාවනා කරන, කිලුටු නැති, ස්ථිරව පිහිටි, කළ යුතු දේ කළ, ආස්‍රවවලින් තොර, උතුම් අරමුණට පැමිණි – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai thiền định, không cấu uế, an trú vững vàng, đã làm xong việc cần làm, không còn lậu hoặc, đã đạt mục đích tối thượng: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule anayetafakari, asiye na waa na aliyetulia, ambaye kazi yake imekwisha, aliye huru kutoka kwa machafu ya moyo na amefikia lengo kuu: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui médite, sans tache et établi, dont la tâche est accomplie, libre d’influx et parvenu au but suprême : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui médite, sans tache et établi, dont la tâche est accomplie, libre d’influx et parvenu au but suprême : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som mediterar, fläckfri och stilla, som har gjort det som skulle göras, är fri från flödena och har nått det högsta målet – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -1244,7 +1317,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1263,7 +1337,8 @@
     "si": "dhammapada/si_dhp_386.mp3",
     "vi": "dhammapada/vi_dhp_386.mp3",
     "sw": "dhammapada/sw_dhp_386.mp3",
-    "fr": "dhammapada/fr_dhp_386.mp3"
+    "fr": "dhammapada/fr_dhp_386.mp3",
+    "sv": "dhammapada/sv_dhp_386.mp3"
    },
    "verified": false
   },
@@ -1306,7 +1381,8 @@
      "vi": "ngày",
      "sw": "mchana",
      "es": "de día",
-     "fr": "le jour"
+     "fr": "le jour",
+     "sv": "om dagen"
     },
     {
      "pi": "tapati",
@@ -1322,7 +1398,8 @@
      "vi": "chiếu sáng",
      "sw": "hung’aa",
      "es": "brilla",
-     "fr": "brille"
+     "fr": "brille",
+     "sv": "lyser"
     },
     {
      "pi": "ādicco",
@@ -1338,7 +1415,8 @@
      "vi": "mặt trời",
      "sw": "jua",
      "es": "el sol",
-     "fr": "le soleil"
+     "fr": "le soleil",
+     "sv": "solen"
     },
     {
      "pi": "rattiṃ",
@@ -1354,7 +1432,8 @@
      "vi": "đêm",
      "sw": "usiku",
      "es": "de noche",
-     "fr": "la nuit"
+     "fr": "la nuit",
+     "sv": "om natten"
     },
     {
      "pi": "ābhāti",
@@ -1370,7 +1449,8 @@
      "vi": "tỏa sáng",
      "sw": "huwaka",
      "es": "resplandece",
-     "fr": "luit"
+     "fr": "luit",
+     "sv": "skiner"
     },
     {
      "pi": "candimā",
@@ -1386,7 +1466,8 @@
      "vi": "vầng trăng",
      "sw": "mwezi",
      "es": "la luna",
-     "fr": "la lune"
+     "fr": "la lune",
+     "sv": "månen"
     },
     {
      "pi": "sannaddho",
@@ -1402,7 +1483,8 @@
      "vi": "trong giáp trụ",
      "sw": "akiwa amevaa silaha",
      "es": "con su armadura",
-     "fr": "dans son armure"
+     "fr": "dans son armure",
+     "sv": "i sin rustning"
     },
     {
      "pi": "khattiyo",
@@ -1418,7 +1500,8 @@
      "vi": "dòng chiến sĩ (Sát-đế-lỵ)",
      "sw": "wa kivita",
      "es": "guerreros",
-     "fr": "guerriers"
+     "fr": "guerriers",
+     "sv": "krigare"
     },
     {
      "pi": "tapati",
@@ -1434,7 +1517,8 @@
      "vi": "chiếu sáng",
      "sw": "hung’aa",
      "es": "brilla",
-     "fr": "brille"
+     "fr": "brille",
+     "sv": "lyser"
     },
     {
      "pi": "jhāyī",
@@ -1450,7 +1534,8 @@
      "vi": "thiền định",
      "sw": "wakitafakari, anayetafakari",
      "es": "meditando",
-     "fr": "méditant"
+     "fr": "méditant",
+     "sv": "mediterande"
     },
     {
      "pi": "tapati",
@@ -1466,7 +1551,8 @@
      "vi": "chiếu sáng",
      "sw": "hung’aa",
      "es": "brilla",
-     "fr": "brille"
+     "fr": "brille",
+     "sv": "lyser"
     },
     {
      "pi": "brāhmaṇo",
@@ -1482,7 +1568,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "brahmán",
-     "fr": "brahmane"
+     "fr": "brahmane",
+     "sv": "brahmin"
     },
     {
      "pi": "atha",
@@ -1498,7 +1585,8 @@
      "vi": "còn, nhưng",
      "sw": "lakini",
      "es": "pero",
-     "fr": "mais"
+     "fr": "mais",
+     "sv": "men"
     },
     {
      "pi": "sabbaṃ",
@@ -1514,7 +1602,8 @@
      "vi": "tất cả, mọi",
      "sw": "zote, wote, kila",
      "es": "todo, todas",
-     "fr": "tout, toutes"
+     "fr": "tout, toutes",
+     "sv": "alla, allt"
     },
     {
      "pi": "ahorattiṃ",
@@ -1530,7 +1619,8 @@
      "vi": "suốt ngày đêm",
      "sw": "mchana wote na usiku wote",
      "es": "todo el día y toda la noche",
-     "fr": "tout le jour et toute la nuit"
+     "fr": "tout le jour et toute la nuit",
+     "sv": "dag och natt"
     },
     {
      "pi": "buddho",
@@ -1546,7 +1636,8 @@
      "vi": "Phật",
      "sw": "Buddha",
      "es": "el Buda",
-     "fr": "le Bouddha"
+     "fr": "le Bouddha",
+     "sv": "Buddha"
     },
     {
      "pi": "tapati",
@@ -1562,7 +1653,8 @@
      "vi": "chiếu sáng",
      "sw": "hung’aa",
      "es": "brilla",
-     "fr": "brille"
+     "fr": "brille",
+     "sv": "lyser"
     },
     {
      "pi": "tejasā",
@@ -1578,7 +1670,8 @@
      "vi": "với hào quang",
      "sw": "katika mng’ao wake",
      "es": "con su resplandor",
-     "fr": "de son éclat"
+     "fr": "de son éclat",
+     "sv": "i sin glans"
     }
    ],
    "en_literal": "The sun shines by day, the moon glows by night, the armoured warrior shines, the meditating brahmin shines; but all day and night the Buddha shines with splendour.",
@@ -1595,7 +1688,8 @@
     "si": "දිවා කාලයේ හිරු බබළයි; රාත්‍රියේ සඳ බබළයි; සන්නාහයෙන් සැරසුණු රණශූරයා බබළයි; ධ්‍යානයෙන් යුත් බ්‍රාහ්මණයා බබළයි; එහෙත් දිවා රෑ මුළුල්ලේම බුදුරජාණන් වහන්සේ තම තේජසින් බබළති.",
     "vi": "Mặt trời chiếu sáng ban ngày, mặt trăng tỏa sáng ban đêm, chiến sĩ sáng ngời trong giáp trụ, Bà-la-môn sáng ngời trong thiền định; nhưng suốt ngày đêm, Đức Phật chói sáng với hào quang của Ngài.",
     "sw": "Jua hung’aa mchana, mwezi huwaka usiku, shujaa hung’aa akiwa amevaa silaha, brāhmaṇa hung’aa katika kutafakari; lakini mchana wote na usiku wote Buddha hung’aa katika mng’ao wake.",
-    "fr": "Le soleil brille le jour, la lune luit la nuit, le guerrier brille dans son armure, le brahmane brille dans la méditation ; mais tout le jour et toute la nuit, le Bouddha brille de son éclat."
+    "fr": "Le soleil brille le jour, la lune luit la nuit, le guerrier brille dans son armure, le brahmane brille dans la méditation ; mais tout le jour et toute la nuit, le Bouddha brille de son éclat.",
+    "sv": "Solen lyser om dagen, månen skiner om natten, krigaren lyser i sin rustning, brahminen lyser i meditation. Men hela dagen och hela natten lyser Buddha i sin glans."
    },
    "tr_status": {
     "en": "draft",
@@ -1608,7 +1702,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1627,7 +1722,8 @@
     "si": "dhammapada/si_dhp_387.mp3",
     "vi": "dhammapada/vi_dhp_387.mp3",
     "sw": "dhammapada/sw_dhp_387.mp3",
-    "fr": "dhammapada/fr_dhp_387.mp3"
+    "fr": "dhammapada/fr_dhp_387.mp3",
+    "sv": "dhammapada/sv_dhp_387.mp3"
    },
    "verified": false
   },
@@ -1664,7 +1760,8 @@
      "vi": "người đã gạt bỏ điều ác (nên gọi là Bà-la-môn)",
      "sw": "aliyeweka mbali uovu (ndiyo maana huitwa brāhmaṇa)",
      "es": "quien ha apartado el mal (por eso, brahmán)",
-     "fr": "qui a écarté le mal (d’où : brahmane)"
+     "fr": "qui a écarté le mal (d’où : brahmane)",
+     "sv": "den som har gjort sig av med det onda"
     },
     {
      "pi": "iti",
@@ -1680,7 +1777,8 @@
      "vi": "như vậy",
      "sw": "hivyo, hivi",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så, således"
     },
     {
      "pi": "brāhmaṇo",
@@ -1696,7 +1794,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     },
     {
      "pi": "samacariyā",
@@ -1712,7 +1811,8 @@
      "vi": "nhờ sống an tịnh (nên gọi là Sa-môn)",
      "sw": "kwa kuishi kwa utulivu (ndiyo maana huitwa samaṇa)",
      "es": "por vivir en calma (por eso, asceta)",
-     "fr": "pour vivre dans le calme (d’où : ascète)"
+     "fr": "pour vivre dans le calme (d’où : ascète)",
+     "sv": "genom att leva i stillhet"
     },
     {
      "pi": "samaṇo",
@@ -1728,7 +1828,8 @@
      "vi": "Sa-môn",
      "sw": "samaṇa",
      "es": "un asceta (samaṇa)",
-     "fr": "un ascète (samaṇa)"
+     "fr": "un ascète (samaṇa)",
+     "sv": "en asket"
     },
     {
      "pi": "iti",
@@ -1744,7 +1845,8 @@
      "vi": "như vậy",
      "sw": "hivyo, hivi",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så, således"
     },
     {
      "pi": "vuccati",
@@ -1760,7 +1862,8 @@
      "vi": "được gọi là",
      "sw": "huitwa",
      "es": "es llamado",
-     "fr": "est appelé"
+     "fr": "est appelé",
+     "sv": "kallas"
     },
     {
      "pi": "pabbājayaṃ",
@@ -1776,7 +1879,8 @@
      "vi": "xua đuổi (nên gọi là người xuất gia)",
      "sw": "akifukuza (uchafu; ndiyo maana huitwa aliyeacha nyumbani)",
      "es": "que ha expulsado (por eso, renunciante)",
-     "fr": "qui a chassé (d’où : renonçant)"
+     "fr": "qui a chassé (d’où : renonçant)",
+     "sv": "som driver ut"
     },
     {
      "pi": "attano",
@@ -1793,7 +1897,8 @@
      "vi": "của chính mình",
      "sw": "mwenyewe, yako mwenyewe",
      "es": "propio",
-     "fr": "propre"
+     "fr": "propre",
+     "sv": "sina egna"
     },
     {
      "pi": "malaṃ",
@@ -1809,7 +1914,8 @@
      "vi": "cấu uế",
      "sw": "uchafu",
      "es": "las impurezas, la escoria",
-     "fr": "les impuretés, les scories"
+     "fr": "les impuretés, les scories",
+     "sv": "fläckar"
     },
     {
      "pi": "tasmā",
@@ -1825,7 +1931,8 @@
      "vi": "vì vậy",
      "sw": "kwa hiyo, basi",
      "es": "pues",
-     "fr": "donc"
+     "fr": "donc",
+     "sv": "därför"
     },
     {
      "pi": "pabbajito",
@@ -1841,7 +1948,8 @@
      "vi": "người xuất gia",
      "sw": "aliyeacha nyumbani (mtawa)",
      "es": "quien ha renunciado al mundo",
-     "fr": "celui qui a quitté le monde"
+     "fr": "celui qui a quitté le monde",
+     "sv": "den som har lämnat hemmet"
     },
     {
      "pi": "iti",
@@ -1857,7 +1965,8 @@
      "vi": "như vậy",
      "sw": "hivyo, hivi",
      "es": "así",
-     "fr": "ainsi"
+     "fr": "ainsi",
+     "sv": "så, således"
     },
     {
      "pi": "vuccati",
@@ -1873,7 +1982,8 @@
      "vi": "được gọi là",
      "sw": "huitwa",
      "es": "es llamado",
-     "fr": "est appelé"
+     "fr": "est appelé",
+     "sv": "kallas"
     }
    ],
    "en_literal": "'One who has put away evil' is a brahmin; by living calmly one is called an ascetic; banishing one's own stains, one is therefore called 'one gone forth'.",
@@ -1890,7 +2000,8 @@
     "si": "පාපය බැහැර කළ නිසා බ්‍රාහ්මණයා යැයි ද, සංසුන්ව වසන නිසා ශ්‍රමණයා යැයි ද, තමාගේ කිලුටු බැහැර කළ නිසා පැවිද්දා යැයි ද කියනු ලැබේ.",
     "vi": "Vì đã gạt bỏ điều ác nên gọi là Bà-la-môn; vì sống an tịnh nên gọi là Sa-môn; vì đã xua đuổi cấu uế của mình nên gọi là người xuất gia.",
     "sw": "Mtu huitwa brāhmaṇa kwa kuweka mbali uovu, samaṇa kwa kuishi kwa utulivu, na aliyeacha nyumbani kwa kufukuza uchafu wake mwenyewe.",
-    "fr": "On est appelé brahmane pour avoir écarté le mal, ascète pour vivre dans le calme, et renonçant pour avoir chassé ses propres impuretés."
+    "fr": "On est appelé brahmane pour avoir écarté le mal, ascète pour vivre dans le calme, et renonçant pour avoir chassé ses propres impuretés.",
+    "sv": "Den som har gjort sig av med det onda kallas brahmin, den som lever i stillhet kallas asket, och den som har drivit ut sina egna fläckar kallas ”den som har lämnat hemmet”."
    },
    "tr_status": {
     "en": "draft",
@@ -1903,7 +2014,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1933,6 +2045,13 @@
      "text": "Katika Kipali kuna michezo ya maneno: bāhita-pāpa (aliyeweka mbali uovu) na brāhmaṇa; samacariyā (kuishi kwa utulivu) na samaṇa; pabbājaya (kufukuza) na pabbajita (aliyeacha nyumbani).",
      "basis": "Pāli",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "wordplay",
+     "text": "På pali finns ordlekar: bāhita-pāpa (som har gjort sig av med det onda) och brāhmaṇa; samacariyā (liv i stillhet) och samaṇa; pabbājaya (driva ut) och pabbajita (den som har lämnat hemmet).",
+     "basis": "pali",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -1951,7 +2070,8 @@
     "si": "dhammapada/si_dhp_388.mp3",
     "vi": "dhammapada/vi_dhp_388.mp3",
     "sw": "dhammapada/sw_dhp_388.mp3",
-    "fr": "dhammapada/fr_dhp_388.mp3"
+    "fr": "dhammapada/fr_dhp_388.mp3",
+    "sv": "dhammapada/sv_dhp_388.mp3"
    },
    "verified": false
   },
@@ -1997,7 +2117,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "brāhmaṇassa",
@@ -2013,7 +2134,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     },
     {
      "pi": "pahareyya",
@@ -2029,7 +2151,8 @@
      "vi": "nên đánh",
      "sw": "ampige",
      "es": "golpees",
-     "fr": "frappe"
+     "fr": "frappe",
+     "sv": "bör slå"
     },
     {
      "pi": "na",
@@ -2045,7 +2168,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "assa",
@@ -2061,7 +2185,8 @@
      "vi": "với người ấy",
      "sw": "kwake",
      "es": "a él",
-     "fr": "contre lui"
+     "fr": "contre lui",
+     "sv": "mot honom"
     },
     {
      "pi": "muñcetha",
@@ -2077,7 +2202,8 @@
      "vi": "nên nổi giận đáp trả",
      "sw": "amrudishie (kwa hasira)",
      "es": "devuelva el golpe (con ira)",
-     "fr": "riposte (avec colère)"
+     "fr": "riposte (avec colère)",
+     "sv": "bör släppa lös (vrede)"
     },
     {
      "pi": "brāhmaṇo",
@@ -2093,7 +2219,8 @@
      "vi": "vị Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "el brahmán",
-     "fr": "le brahmane"
+     "fr": "le brahmane",
+     "sv": "brahminen"
     },
     {
      "pi": "dhī",
@@ -2109,7 +2236,8 @@
      "vi": "hổ thẹn thay",
      "sw": "aibu",
      "es": "qué vergüenza",
-     "fr": "honte"
+     "fr": "honte",
+     "sv": "skam"
     },
     {
      "pi": "brāhmaṇassa",
@@ -2125,7 +2253,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     },
     {
      "pi": "hantāraṃ",
@@ -2141,7 +2270,8 @@
      "vi": "kẻ đánh",
      "sw": "kwa anayempiga",
      "es": "para quien golpea",
-     "fr": "à qui frappe"
+     "fr": "à qui frappe",
+     "sv": "över den som slår"
     },
     {
      "pi": "tato",
@@ -2157,7 +2287,8 @@
      "vi": "càng hơn nữa",
      "sw": "zaidi ya hapo",
      "es": "mayor vergüenza",
-     "fr": "plus grande honte"
+     "fr": "plus grande honte",
+     "sv": "mer än så"
     },
     {
      "pi": "dhī",
@@ -2173,7 +2304,8 @@
      "vi": "hổ thẹn thay",
      "sw": "aibu",
      "es": "qué vergüenza",
-     "fr": "honte"
+     "fr": "honte",
+     "sv": "skam"
     },
     {
      "pi": "yassa",
@@ -2189,7 +2321,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "muñcati",
@@ -2205,7 +2338,8 @@
      "vi": "nổi giận đáp trả",
      "sw": "anayerudisha (pigo)",
      "es": "devuelve el golpe",
-     "fr": "riposte"
+     "fr": "riposte",
+     "sv": "släpper lös"
     }
    ],
    "en_literal": "One should not strike a brahmin, nor should the brahmin let loose (anger) at him. Shame on the one who strikes a brahmin; more shame on the one who lets loose (anger).",
@@ -2222,7 +2356,8 @@
     "si": "බ්‍රාහ්මණයාට පහර නොදිය යුතුය; බ්‍රාහ්මණයා ද කෝපයෙන් පෙරළා පහර නොදිය යුතුය. බ්‍රාහ්මණයාට පහර දෙන්නාට නින්දා වේවා! පෙරළා පහර දෙන්නාට ඊටත් වඩා නින්දා වේවා!",
     "vi": "Chớ đánh Bà-la-môn, và Bà-la-môn cũng chớ nổi giận đáp trả. Hổ thẹn thay kẻ đánh Bà-la-môn; càng hổ thẹn hơn kẻ nổi giận đáp trả.",
     "sw": "Usimpige brāhmaṇa, na brāhmaṇa asimrudishie kwa hasira. Aibu kwa yule anayempiga brāhmaṇa; aibu kubwa zaidi kwa yule anayerudisha pigo.",
-    "fr": "Ne frappe pas un brahmane, et que le brahmane ne riposte pas avec colère. Honte à qui frappe un brahmane ; plus grande honte à qui riposte."
+    "fr": "Ne frappe pas un brahmane, et que le brahmane ne riposte pas avec colère. Honte à qui frappe un brahmane ; plus grande honte à qui riposte.",
+    "sv": "Slå inte en brahmin, och en brahmin bör inte slå tillbaka i vrede. Skam över den som slår en brahmin; än större skam över den som slår tillbaka."
    },
    "tr_status": {
     "en": "draft",
@@ -2235,7 +2370,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2269,7 +2405,8 @@
     "si": "dhammapada/si_dhp_389.mp3",
     "vi": "dhammapada/vi_dhp_389.mp3",
     "sw": "dhammapada/sw_dhp_389.mp3",
-    "fr": "dhammapada/fr_dhp_389.mp3"
+    "fr": "dhammapada/fr_dhp_389.mp3",
+    "sv": "dhammapada/sv_dhp_389.mp3"
    },
    "verified": false
   },
@@ -2306,7 +2443,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "brāhmaṇassa",
@@ -2322,7 +2460,8 @@
      "vi": "với Bà-la-môn",
      "sw": "kwa brāhmaṇa",
      "es": "para un brahmán",
-     "fr": "pour le brahmane"
+     "fr": "pour le brahmane",
+     "sv": "för en brahmin"
     },
     {
      "pi": "etad",
@@ -2338,7 +2477,8 @@
      "vi": "này, điều này",
      "sw": "hii, hili, huyu",
      "es": "esto, este",
-     "fr": "ceci, ce"
+     "fr": "ceci, ce",
+     "sv": "detta"
     },
     {
      "pi": "akiñci",
@@ -2354,7 +2494,8 @@
      "vi": "không phải nhỏ",
      "sw": "si (wema) mdogo",
      "es": "no es pequeño",
-     "fr": "pas un petit"
+     "fr": "pas un petit",
+     "sv": "inte lite"
     },
     {
      "pi": "seyyo",
@@ -2370,7 +2511,8 @@
      "vi": "tốt lành",
      "sw": "vyema, jema",
      "es": "bueno, el bien",
-     "fr": "bon, le bien"
+     "fr": "bon, le bien",
+     "sv": "gott"
     },
     {
      "pi": "yadā",
@@ -2386,7 +2528,8 @@
      "vi": "khi",
      "sw": "anapo-, wakati",
      "es": "cuando",
-     "fr": "quand"
+     "fr": "quand",
+     "sv": "när"
     },
     {
      "pi": "nisedho",
@@ -2402,7 +2545,8 @@
      "vi": "sự phòng hộ",
      "sw": "kujizuia",
      "es": "la contención",
-     "fr": "la maîtrise, la retenue"
+     "fr": "la maîtrise, la retenue",
+     "sv": "återhållsamhet, behärskning"
     },
     {
      "pi": "manaso",
@@ -2418,7 +2562,8 @@
      "vi": "của tâm",
      "sw": "wa moyo",
      "es": "de la mente",
-     "fr": "de l’esprit"
+     "fr": "de l’esprit",
+     "sv": "sinnets"
     },
     {
      "pi": "piyehi",
@@ -2434,7 +2579,8 @@
      "vi": "từ thân yêu",
      "sw": "kutoka kwa kinachopendwa",
      "es": "de lo querido",
-     "fr": "de ce qui est cher"
+     "fr": "de ce qui est cher",
+     "sv": "ur det kära"
     },
     {
      "pi": "yato",
@@ -2450,7 +2596,8 @@
      "vi": "đến đâu",
      "sw": "kila, kadiri",
      "es": "cada vez que",
-     "fr": "chaque fois que"
+     "fr": "chaque fois que",
+     "sv": "varhelst"
     },
     {
      "pi": "yato",
@@ -2466,7 +2613,8 @@
      "vi": "đến đâu",
      "sw": "kila, kadiri",
      "es": "cada vez que",
-     "fr": "chaque fois que"
+     "fr": "chaque fois que",
+     "sv": "varhelst"
     },
     {
      "pi": "hiṃsamano",
@@ -2482,7 +2630,8 @@
      "vi": "ý muốn làm hại",
      "sw": "nia ya kudhuru",
      "es": "el deseo de dañar",
-     "fr": "l’intention de nuire"
+     "fr": "l’intention de nuire",
+     "sv": "viljan att skada"
     },
     {
      "pi": "nivattati",
@@ -2498,7 +2647,8 @@
      "vi": "lắng xuống",
      "sw": "inapogeuka",
      "es": "se aparta",
-     "fr": "se détourne"
+     "fr": "se détourne",
+     "sv": "vänder om, ger vika"
     },
     {
      "pi": "tato",
@@ -2514,7 +2664,8 @@
      "vi": "đến đó",
      "sw": "kwa kadiri hiyo",
      "es": "tanto",
-     "fr": "d’autant"
+     "fr": "d’autant",
+     "sv": "där"
     },
     {
      "pi": "tato",
@@ -2530,7 +2681,8 @@
      "vi": "đến đó",
      "sw": "kwa kadiri hiyo",
      "es": "tanto",
-     "fr": "d’autant"
+     "fr": "d’autant",
+     "sv": "där"
     },
     {
      "pi": "sammati",
@@ -2546,7 +2698,8 @@
      "vi": "lắng dịu",
      "sw": "hutulia",
      "es": "se calma",
-     "fr": "s’apaise"
+     "fr": "s’apaise",
+     "sv": "stillas"
     },
     {
      "pi": "eva",
@@ -2563,7 +2716,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "dukkhaṃ",
@@ -2580,7 +2734,8 @@
      "vi": "khổ đau",
      "sw": "mateso",
      "es": "el sufrimiento",
-     "fr": "la souffrance"
+     "fr": "la souffrance",
+     "sv": "lidande"
     }
    ],
    "en_literal": "For a brahmin this is no small good, when there is restraint of the mind from what is dear. As far as the mind to harm turns back, so far suffering is stilled.",
@@ -2597,7 +2752,8 @@
     "si": "ප්‍රිය දෙයින් සිත වළක්වා ගැනීම බ්‍රාහ්මණයාට සුළු යහපතක් නොවේ. හිංසා කිරීමේ අදහස යම් යම් විට ඉවත් වේ ද, එවිට දුක සංසිඳෙයි.",
     "vi": "Với Bà-la-môn, đây không phải là lợi ích nhỏ: khi tâm được ngăn giữ khỏi những điều thân yêu. Ý muốn làm hại lắng xuống đến đâu, khổ đau lắng dịu đến đó.",
     "sw": "Si wema mdogo kwa brāhmaṇa kuuzuia moyo usishikamane na vinavyopendwa. Kila nia ya kudhuru inapogeuka, mateso hutulia.",
-    "fr": "Ce n’est pas un petit bien pour le brahmane que de retenir son esprit de ce qui lui est cher. Chaque fois que l’intention de nuire se détourne, la souffrance s’apaise."
+    "fr": "Ce n’est pas un petit bien pour le brahmane que de retenir son esprit de ce qui lui est cher. Chaque fois que l’intention de nuire se détourne, la souffrance s’apaise.",
+    "sv": "Det är inget litet gott för en brahmin att hålla sinnet borta från det som är kärt. Varje gång viljan att skada ger vika, stillas lidandet."
    },
    "tr_status": {
     "en": "draft",
@@ -2610,7 +2766,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2629,7 +2786,8 @@
     "si": "dhammapada/si_dhp_390.mp3",
     "vi": "dhammapada/vi_dhp_390.mp3",
     "sw": "dhammapada/sw_dhp_390.mp3",
-    "fr": "dhammapada/fr_dhp_390.mp3"
+    "fr": "dhammapada/fr_dhp_390.mp3",
+    "sv": "dhammapada/sv_dhp_390.mp3"
    },
    "verified": false
   },
@@ -2666,7 +2824,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye kwake",
      "es": "en quien, para quien",
-     "fr": "en qui, pour qui"
+     "fr": "en qui, pour qui",
+     "sv": "för vilken, för vilka"
     },
     {
      "pi": "kāyena",
@@ -2682,7 +2841,8 @@
      "vi": "bằng thân",
      "sw": "kwa mwili",
      "es": "con el cuerpo",
-     "fr": "avec le corps"
+     "fr": "avec le corps",
+     "sv": "med kroppen"
     },
     {
      "pi": "vācāya",
@@ -2698,7 +2858,8 @@
      "vi": "bằng lời nói",
      "sw": "kwa usemi",
      "es": "con la palabra",
-     "fr": "par la parole"
+     "fr": "par la parole",
+     "sv": "med talet"
     },
     {
      "pi": "manasā",
@@ -2715,7 +2876,8 @@
      "vi": "bằng tâm",
      "sw": "kwa moyo",
      "es": "con la mente",
-     "fr": "par l’esprit"
+     "fr": "par l’esprit",
+     "sv": "av sinnet"
     },
     {
      "pi": "natthi",
@@ -2731,7 +2893,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "dukkaṭaṃ",
@@ -2747,7 +2910,8 @@
      "vi": "điều ác",
      "sw": "uovu, tendo baya",
      "es": "el mal",
-     "fr": "le mal"
+     "fr": "le mal",
+     "sv": "ond gärning"
     },
     {
      "pi": "saṃvutaṃ",
@@ -2763,7 +2927,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "tīhi",
@@ -2779,7 +2944,8 @@
      "vi": "ba nơi",
      "sw": "katika (njia) tatu",
      "es": "en estas tres",
-     "fr": "en ces trois"
+     "fr": "en ces trois",
+     "sv": "på tre"
     },
     {
      "pi": "ṭhānehi",
@@ -2795,7 +2961,8 @@
      "vi": "điều",
      "sw": "mambo",
      "es": "cosas",
-     "fr": "choses"
+     "fr": "choses",
+     "sv": "ting, sätt"
     },
     {
      "pi": "taṃ",
@@ -2811,7 +2978,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -2827,7 +2995,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -2843,7 +3012,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -2859,7 +3029,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who does no wrong by body, speech or mind, restrained in these three ways: him I call a brahmin.",
@@ -2876,7 +3047,8 @@
     "si": "කයින්, වචනයෙන්, සිතින් කිසිදු වරදක් නොකරන, මේ කරුණු තුනෙන් සංවර වූ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không làm điều ác bằng thân, lời nói hay ý, chế ngự được ba nơi này: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule asiyetenda uovu kwa mwili, usemi au moyo, aliyejizuia katika njia hizi tatu: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui ne fait pas le mal en acte, en parole ou en pensée, retenu en ces trois domaines : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui ne fait pas le mal en acte, en parole ou en pensée, retenu en ces trois domaines : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som inte gör något ont med kropp, tal eller sinne, som behärskar sig på dessa tre sätt – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -2889,7 +3061,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2908,7 +3081,8 @@
     "si": "dhammapada/si_dhp_391.mp3",
     "vi": "dhammapada/vi_dhp_391.mp3",
     "sw": "dhammapada/sw_dhp_391.mp3",
-    "fr": "dhammapada/fr_dhp_391.mp3"
+    "fr": "dhammapada/fr_dhp_391.mp3",
+    "sv": "dhammapada/sv_dhp_391.mp3"
    },
    "verified": false
   },
@@ -2945,7 +3119,8 @@
      "vi": "từ ai",
      "sw": "kutoka kwa yeyote",
      "es": "de quien",
-     "fr": "de qui que ce soit"
+     "fr": "de qui que ce soit",
+     "sv": "av vem"
     },
     {
      "pi": "dhammaṃ",
@@ -2962,7 +3137,8 @@
      "vi": "Pháp",
      "sw": "Dhamma",
      "es": "el Dhamma",
-     "fr": "le Dhamma"
+     "fr": "le Dhamma",
+     "sv": "Dhamma"
     },
     {
      "pi": "vijāneyya",
@@ -2978,7 +3154,8 @@
      "vi": "học được",
      "sw": "unayejifunza",
      "es": "aprendas",
-     "fr": "tu apprennes"
+     "fr": "tu apprennes",
+     "sv": "man har lärt sig"
     },
     {
      "pi": "sammāsambuddhadesitaṃ",
@@ -2994,7 +3171,8 @@
      "vi": "do bậc Chánh Đẳng Giác giảng dạy",
      "sw": "iliyofundishwa na Aliyeamka Kikamilifu",
      "es": "enseñado por el Plenamente Despierto",
-     "fr": "enseigné par le Pleinement Éveillé"
+     "fr": "enseigné par le Pleinement Éveillé",
+     "sv": "som den fullkomligt Uppvaknade har lärt ut"
     },
     {
      "pi": "sakkaccaṃ",
@@ -3010,7 +3188,8 @@
      "vi": "cung kính",
      "sw": "kwa heshima",
      "es": "con respeto",
-     "fr": "avec respect"
+     "fr": "avec respect",
+     "sv": "med vördnad"
     },
     {
      "pi": "taṃ",
@@ -3026,7 +3205,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "namasseyya",
@@ -3042,7 +3222,8 @@
      "vi": "hãy cung kính",
      "sw": "amheshimu",
      "es": "hónralo",
-     "fr": "honore"
+     "fr": "honore",
+     "sv": "bör hedra"
     },
     {
      "pi": "aggihuttaṃ",
@@ -3058,7 +3239,8 @@
      "vi": "ngọn lửa tế thần",
      "sw": "moto mtakatifu",
      "es": "el fuego sagrado",
-     "fr": "le feu sacré"
+     "fr": "le feu sacré",
+     "sv": "den heliga elden"
     },
     {
      "pi": "va",
@@ -3074,7 +3256,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "brāhmaṇo",
@@ -3090,7 +3273,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "From whom one would learn the Dhamma taught by the Fully Awakened One, one should revere him respectfully, as a brahmin (reveres) the sacrificial fire.",
@@ -3107,7 +3291,8 @@
     "si": "සම්මා සම්බුදුරජාණන් වහන්සේ දේශනා කළ ධර්මය යමෙකුගෙන් උගත්තේ නම්, බ්‍රාහ්මණයෙකු ගිනි පුදන්නාක් මෙන් ඔහුට ගෞරවයෙන් වඳින්න.",
     "vi": "Học được Pháp do bậc Chánh Đẳng Giác giảng dạy từ ai, hãy cung kính người ấy, như Bà-la-môn cung kính ngọn lửa tế thần.",
     "sw": "Kutoka kwa yeyote unayejifunza Dhamma iliyofundishwa na Aliyeamka Kikamilifu, mheshimu mtu huyo kwa heshima, kama brāhmaṇa anavyouheshimu moto mtakatifu.",
-    "fr": "De qui que ce soit que tu apprennes le Dhamma enseigné par le Pleinement Éveillé, honore cette personne avec respect, comme le brahmane honore le feu sacré."
+    "fr": "De qui que ce soit que tu apprennes le Dhamma enseigné par le Pleinement Éveillé, honore cette personne avec respect, comme le brahmane honore le feu sacré.",
+    "sv": "Om någon har lärt dig den Dhamma som den fullkomligt Uppvaknade lärde ut, hedra den människan med vördnad, som brahminen hedrar den heliga elden."
    },
    "tr_status": {
     "en": "draft",
@@ -3120,7 +3305,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -3154,7 +3340,8 @@
     "si": "dhammapada/si_dhp_392.mp3",
     "vi": "dhammapada/vi_dhp_392.mp3",
     "sw": "dhammapada/sw_dhp_392.mp3",
-    "fr": "dhammapada/fr_dhp_392.mp3"
+    "fr": "dhammapada/fr_dhp_392.mp3",
+    "sv": "dhammapada/sv_dhp_392.mp3"
    },
    "verified": false
   },
@@ -3191,7 +3378,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "jaṭāhi",
@@ -3207,7 +3395,8 @@
      "vi": "nhờ bện tóc",
      "sw": "kwa nywele zilizosokotana",
      "es": "por el cabello enmarañado",
-     "fr": "par les cheveux tressés"
+     "fr": "par les cheveux tressés",
+     "sv": "genom tovigt hår"
     },
     {
      "pi": "na",
@@ -3223,7 +3412,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "gottena",
@@ -3239,7 +3429,8 @@
      "vi": "nhờ dòng họ",
      "sw": "kwa ukoo",
      "es": "por la familia (el linaje)",
-     "fr": "par la famille (le clan)"
+     "fr": "par la famille (le clan)",
+     "sv": "genom släkt"
     },
     {
      "pi": "na",
@@ -3255,7 +3446,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "jaccā",
@@ -3271,7 +3463,8 @@
      "vi": "nhờ xuất thân",
      "sw": "kwa kuzaliwa",
      "es": "por el nacimiento",
-     "fr": "par la naissance"
+     "fr": "par la naissance",
+     "sv": "genom börd"
     },
     {
      "pi": "hoti",
@@ -3287,7 +3480,8 @@
      "vi": "là",
      "sw": "ni, huwa",
      "es": "es, está",
-     "fr": "est"
+     "fr": "est",
+     "sv": "är"
     },
     {
      "pi": "brāhmaṇo",
@@ -3303,7 +3497,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     },
     {
      "pi": "yamhi",
@@ -3319,7 +3514,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye ndani yake",
      "es": "en quien",
-     "fr": "en qui"
+     "fr": "en qui",
+     "sv": "hos vilken"
     },
     {
      "pi": "saccaṃ",
@@ -3335,7 +3531,8 @@
      "vi": "chân thật",
      "sw": "ukweli",
      "es": "la verdad",
-     "fr": "la vérité"
+     "fr": "la vérité",
+     "sv": "sanning"
     },
     {
      "pi": "ca",
@@ -3351,7 +3548,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "dhammo",
@@ -3368,7 +3566,8 @@
      "vi": "Pháp",
      "sw": "Dhamma",
      "es": "el Dhamma",
-     "fr": "le Dhamma"
+     "fr": "le Dhamma",
+     "sv": "Dhamma"
     },
     {
      "pi": "ca",
@@ -3384,7 +3583,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "so",
@@ -3400,7 +3600,8 @@
      "vi": "người ấy",
      "sw": "yeye",
      "es": "él, ese",
-     "fr": "il, celui-là"
+     "fr": "il, celui-là",
+     "sv": "han, den"
     },
     {
      "pi": "sucī",
@@ -3416,7 +3617,8 @@
      "vi": "trong sạch",
      "sw": "safi",
      "es": "puro",
-     "fr": "pur"
+     "fr": "pur",
+     "sv": "ren"
     },
     {
      "pi": "so",
@@ -3432,7 +3634,8 @@
      "vi": "người ấy",
      "sw": "yeye",
      "es": "él, ese",
-     "fr": "il, celui-là"
+     "fr": "il, celui-là",
+     "sv": "han, den"
     },
     {
      "pi": "ca",
@@ -3448,7 +3651,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "brāhmaṇo",
@@ -3464,7 +3668,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Not by matted hair, nor by clan, nor by birth is one a brahmin. In whom there is truth and Dhamma, he is pure, and he is a brahmin.",
@@ -3481,7 +3686,8 @@
     "si": "ජටාවෙන් හෝ, ගෝත්‍රයෙන් හෝ, උපතින් හෝ කෙනෙකු බ්‍රාහ්මණයෙකු නොවේ. යමෙකු තුළ සත්‍යය හා ධර්මය ඇද්ද, ඔහු පිරිසිදු ය; ඔහු බ්‍රාහ්මණයා ය.",
     "vi": "Không phải nhờ bện tóc, nhờ dòng họ hay nhờ xuất thân mà thành Bà-la-môn. Ai có chân thật và Pháp, người ấy trong sạch, người ấy là Bà-la-môn.",
     "sw": "Si kwa nywele zilizosokotana, wala kwa ukoo, wala kwa kuzaliwa mtu huwa brāhmaṇa. Yule ambaye ndani yake kuna ukweli na Dhamma ni safi; huyo ni brāhmaṇa.",
-    "fr": "Ce n’est ni par les cheveux tressés, ni par la famille, ni par la naissance qu’on devient brahmane. Celui en qui sont vérité et Dhamma est pur ; celui-là est un brahmane."
+    "fr": "Ce n’est ni par les cheveux tressés, ni par la famille, ni par la naissance qu’on devient brahmane. Celui en qui sont vérité et Dhamma est pur ; celui-là est un brahmane.",
+    "sv": "Man blir inte brahmin genom tovigt hår, släkt eller börd. Den som har sanning och Dhamma är ren; den är en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -3494,7 +3700,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3513,7 +3720,8 @@
     "si": "dhammapada/si_dhp_393.mp3",
     "vi": "dhammapada/vi_dhp_393.mp3",
     "sw": "dhammapada/sw_dhp_393.mp3",
-    "fr": "dhammapada/fr_dhp_393.mp3"
+    "fr": "dhammapada/fr_dhp_393.mp3",
+    "sv": "dhammapada/sv_dhp_393.mp3"
    },
    "verified": false
   },
@@ -3550,7 +3758,8 @@
      "vi": "có ích gì",
      "sw": "faida gani",
      "es": "de qué sirve",
-     "fr": "à quoi bon"
+     "fr": "à quoi bon",
+     "sv": "vad hjälper"
     },
     {
      "pi": "te",
@@ -3566,7 +3775,8 @@
      "vi": "cho các bạn",
      "sw": "kwenu, kwako",
      "es": "os, te",
-     "fr": "vous, te"
+     "fr": "vous, te",
+     "sv": "för er, för dig"
     },
     {
      "pi": "jaṭāhi",
@@ -3582,7 +3792,8 @@
      "vi": "bện tóc",
      "sw": "nywele zilizosokotana",
      "es": "el cabello enmarañado",
-     "fr": "les cheveux emmêlés"
+     "fr": "les cheveux emmêlés",
+     "sv": "tovigt hår"
     },
     {
      "pi": "dummedha",
@@ -3598,7 +3809,8 @@
      "vi": "kẻ ngu",
      "sw": "mpumbavu",
      "es": "necio",
-     "fr": "insensé"
+     "fr": "insensé",
+     "sv": "dåre"
     },
     {
      "pi": "kiṃ",
@@ -3614,7 +3826,8 @@
      "vi": "có ích gì",
      "sw": "faida gani",
      "es": "de qué sirve",
-     "fr": "à quoi bon"
+     "fr": "à quoi bon",
+     "sv": "vad hjälper"
     },
     {
      "pi": "te",
@@ -3630,7 +3843,8 @@
      "vi": "cho các bạn",
      "sw": "kwenu, kwako",
      "es": "os, te",
-     "fr": "vous, te"
+     "fr": "vous, te",
+     "sv": "för er, för dig"
     },
     {
      "pi": "ajinasāṭiyā",
@@ -3646,7 +3860,8 @@
      "vi": "áo da linh dương",
      "sw": "ngozi ya swala",
      "es": "la piel de antílope",
-     "fr": "ta peau d’antilope"
+     "fr": "ta peau d’antilope",
+     "sv": "klädnad av antilopskinn"
     },
     {
      "pi": "abbhantaraṃ",
@@ -3662,7 +3877,8 @@
      "vi": "bên trong",
      "sw": "ndani",
      "es": "por dentro",
-     "fr": "au-dedans"
+     "fr": "au-dedans",
+     "sv": "inom"
     },
     {
      "pi": "te",
@@ -3678,7 +3894,8 @@
      "vi": "của ngươi",
      "sw": "yako, zako",
      "es": "tus, tu",
-     "fr": "tes, ton"
+     "fr": "tes, ton",
+     "sv": "dina, av dig"
     },
     {
      "pi": "gahanaṃ",
@@ -3694,7 +3911,8 @@
      "vi": "rừng rậm (phiền não)",
      "sw": "pori",
      "es": "una selva",
-     "fr": "une jungle"
+     "fr": "une jungle",
+     "sv": "en djungel"
     },
     {
      "pi": "bāhiraṃ",
@@ -3710,7 +3928,8 @@
      "vi": "bên ngoài",
      "sw": "nje",
      "es": "lo de fuera",
-     "fr": "l’extérieur"
+     "fr": "l’extérieur",
+     "sv": "utsidan"
     },
     {
      "pi": "parimajjasi",
@@ -3726,7 +3945,8 @@
      "vi": "ngươi đánh bóng",
      "sw": "unang’arisha",
      "es": "pules",
-     "fr": "tu polis"
+     "fr": "tu polis",
+     "sv": "du putsar"
     }
    ],
    "en_literal": "What use is matted hair to you, fool? What use your antelope-skin garment? Within you is a jungle, yet you polish the outside.",
@@ -3743,7 +3963,8 @@
     "si": "අඥානය, ඔබගේ ජටාවෙන් කුමන ප්‍රයෝජනයක් ද? ඔබගේ අඳුන් දිවි සමෙන් කුමන ප්‍රයෝජනයක් ද? ඔබ තුළ ඝන වනයක් ඇත; එහෙත් ඔබ පිටත ඔප දමයි.",
     "vi": "Hỡi kẻ ngu, bện tóc có ích gì cho ngươi? Áo da linh dương có ích gì? Bên trong ngươi là rừng rậm phiền não, mà ngươi lại chỉ lo đánh bóng bên ngoài.",
     "sw": "Nywele zako zilizosokotana zina faida gani, ewe mpumbavu? Ngozi yako ya swala ina faida gani? Ndani yako kuna pori, lakini unang’arisha nje.",
-    "fr": "À quoi bon tes cheveux tressés, insensé ? À quoi bon ta peau d’antilope ? Au-dedans de toi est une jungle, et tu polis l’extérieur."
+    "fr": "À quoi bon tes cheveux tressés, insensé ? À quoi bon ta peau d’antilope ? Au-dedans de toi est une jungle, et tu polis l’extérieur.",
+    "sv": "Vad hjälper dig ditt toviga hår, du oförståndiga? Vad hjälper dig ditt antilopskinn? Inom dig finns en djungel, men du putsar utsidan."
    },
    "tr_status": {
     "en": "draft",
@@ -3756,7 +3977,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3775,7 +3997,8 @@
     "si": "dhammapada/si_dhp_394.mp3",
     "vi": "dhammapada/vi_dhp_394.mp3",
     "sw": "dhammapada/sw_dhp_394.mp3",
-    "fr": "dhammapada/fr_dhp_394.mp3"
+    "fr": "dhammapada/fr_dhp_394.mp3",
+    "sv": "dhammapada/sv_dhp_394.mp3"
    },
    "verified": false
   },
@@ -3812,7 +4035,8 @@
      "vi": "mặc y phấn tảo",
      "sw": "anayevaa mavazi ya vitambaa vilivyotupwa",
      "es": "que viste hábitos de harapos desechados",
-     "fr": "qui porte des robes faites de haillons"
+     "fr": "qui porte des robes faites de haillons",
+     "sv": "som bär kläder av bortkastade trasor"
     },
     {
      "pi": "jantuṃ",
@@ -3828,7 +4052,8 @@
      "vi": "người",
      "sw": "mtu",
      "es": "la persona, el hombre",
-     "fr": "la personne, l’homme"
+     "fr": "la personne, l’homme",
+     "sv": "människa"
     },
     {
      "pi": "kisaṃ",
@@ -3844,7 +4069,8 @@
      "vi": "gầy gò",
      "sw": "aliyekonda",
      "es": "flaco",
-     "fr": "maigre"
+     "fr": "maigre",
+     "sv": "mager"
     },
     {
      "pi": "dhamanisanthataṃ",
@@ -3860,7 +4086,8 @@
      "vi": "gân nổi",
      "sw": "mishipa ikionekana",
      "es": "con las venas a la vista",
-     "fr": "les veines saillantes"
+     "fr": "les veines saillantes",
+     "sv": "med synliga ådror"
     },
     {
      "pi": "ekaṃ",
@@ -3876,7 +4103,8 @@
      "vi": "một mình",
      "sw": "peke yake, mwenyewe",
      "es": "solo, uno mismo",
-     "fr": "seul, soi-même"
+     "fr": "seul, soi-même",
+     "sv": "bara"
     },
     {
      "pi": "vanasmiṃ",
@@ -3892,7 +4120,8 @@
      "vi": "trong rừng",
      "sw": "msituni",
      "es": "en el bosque",
-     "fr": "dans la forêt"
+     "fr": "dans la forêt",
+     "sv": "i skogen"
     },
     {
      "pi": "jhāyantaṃ",
@@ -3908,7 +4137,8 @@
      "vi": "thiền định",
      "sw": "wakitafakari, anayetafakari",
      "es": "meditando",
-     "fr": "méditant"
+     "fr": "méditant",
+     "sv": "mediterande"
     },
     {
      "pi": "taṃ",
@@ -3924,7 +4154,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -3940,7 +4171,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -3956,7 +4188,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -3972,7 +4205,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "The person wearing rag-robes, lean, with veins showing, meditating alone in the forest: him I call a brahmin.",
@@ -3989,7 +4223,8 @@
     "si": "පාංශුකූල සිවුරු දරන, කෙට්ටු වූ, නහර මතු වූ ශරීරයක් ඇති, වනයේ තනිව භාවනා කරන – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Người mặc y phấn tảo, gầy gò, gân nổi, một mình thiền định trong rừng: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule anayevaa mavazi ya vitambaa vilivyotupwa, aliyekonda, mishipa ikionekana, akitafakari peke yake msituni: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui porte des robes faites de haillons, maigre, les veines saillantes, méditant seul dans la forêt : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui porte des robes faites de haillons, maigre, les veines saillantes, méditant seul dans la forêt : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som bär kläder av bortkastade trasor, mager, med synliga ådror, som mediterar ensam i skogen – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -4002,7 +4237,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -4021,7 +4257,8 @@
     "si": "dhammapada/si_dhp_395.mp3",
     "vi": "dhammapada/vi_dhp_395.mp3",
     "sw": "dhammapada/sw_dhp_395.mp3",
-    "fr": "dhammapada/fr_dhp_395.mp3"
+    "fr": "dhammapada/fr_dhp_395.mp3",
+    "sv": "dhammapada/sv_dhp_395.mp3"
    },
    "verified": false
   },
@@ -4059,7 +4296,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "ca",
@@ -4075,7 +4313,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "ahaṃ",
@@ -4091,7 +4330,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -4107,7 +4347,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     },
     {
      "pi": "brūmi",
@@ -4123,7 +4364,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "yonijaṃ",
@@ -4139,7 +4381,8 @@
      "vi": "sinh ra từ dòng dõi (thai)",
      "sw": "kwa sababu ya kuzaliwa",
      "es": "por su nacimiento",
-     "fr": "à cause de sa naissance"
+     "fr": "à cause de sa naissance",
+     "sv": "född ur ett sköte"
     },
     {
      "pi": "mattisambhavaṃ",
@@ -4155,7 +4398,8 @@
      "vi": "từ người mẹ",
      "sw": "kwa sababu ya mama yake",
      "es": "por su madre",
-     "fr": "à cause de sa mère"
+     "fr": "à cause de sa mère",
+     "sv": "kommen av en mor"
     },
     {
      "pi": "bhovādi",
@@ -4171,7 +4415,8 @@
      "vi": "kẻ quen gọi người khác là “ngài” (bho)",
      "sw": "anayewaambia wengine “bwana” (bho)",
      "es": "uno que dice «señor» a otros (bho)",
-     "fr": "un homme qui dit « monsieur » aux autres (bho)"
+     "fr": "un homme qui dit « monsieur » aux autres (bho)",
+     "sv": "en som säger ”min herre” (bho)"
     },
     {
      "pi": "nāma",
@@ -4187,7 +4432,8 @@
      "vi": "chỉ là",
      "sw": "tu",
      "es": "solo",
-     "fr": "ne… que"
+     "fr": "ne… que",
+     "sv": "bara, till namnet"
     },
     {
      "pi": "so",
@@ -4203,7 +4449,8 @@
      "vi": "người ấy",
      "sw": "yeye",
      "es": "él, ese",
-     "fr": "il, celui-là"
+     "fr": "il, celui-là",
+     "sv": "han, den"
     },
     {
      "pi": "hoti",
@@ -4219,7 +4466,8 @@
      "vi": "là",
      "sw": "ni, huwa",
      "es": "es, está",
-     "fr": "est"
+     "fr": "est",
+     "sv": "är"
     },
     {
      "pi": "sace",
@@ -4235,7 +4483,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "hoti",
@@ -4251,7 +4500,8 @@
      "vi": "nếu là",
      "sw": "yeye ni",
      "es": "es",
-     "fr": "il est"
+     "fr": "il est",
+     "sv": "han är"
     },
     {
      "pi": "sakiñcano",
@@ -4267,7 +4517,8 @@
      "vi": "còn của cải vướng bận",
      "sw": "mwenye mali",
      "es": "si tiene posesiones",
-     "fr": "s’il a des possessions"
+     "fr": "s’il a des possessions",
+     "sv": "som äger ting"
     },
     {
      "pi": "akiñcanaṃ",
@@ -4283,7 +4534,8 @@
      "vi": "không còn gì vướng bận",
      "sw": "asiye na kitu",
      "es": "que nada tiene",
-     "fr": "qui n’a rien"
+     "fr": "qui n’a rien",
+     "sv": "som inget äger"
     },
     {
      "pi": "anādānaṃ",
@@ -4299,7 +4551,8 @@
      "vi": "không chấp thủ",
      "sw": "asiyeshikilia chochote",
      "es": "que a nada se aferra",
-     "fr": "qui ne saisit rien"
+     "fr": "qui ne saisit rien",
+     "sv": "utan att gripa efter något"
     },
     {
      "pi": "taṃ",
@@ -4315,7 +4568,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -4331,7 +4585,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -4347,7 +4602,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -4363,7 +4619,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "I do not call one a brahmin just because he is born of a womb, sprung from a (brahmin) mother. He is just a 'bho'-sayer if he has possessions. One who has nothing, who does not grasp: him I call a brahmin.",
@@ -4380,7 +4637,8 @@
     "si": "උපත නිසා හෝ මව නිසා හෝ මම කෙනෙකු බ්‍රාහ්මණයා යැයි නොකියමි. ඔහුට වස්තුව ඇත්නම්, ඔහු අනුන්ට “භවත්” යැයි අමතන්නෙකු පමණි. කිසිවක් නැති, කිසිවක් අල්ලා නොගන්නා – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ta không gọi ai là Bà-la-môn chỉ vì sinh ra từ dòng dõi hay từ người mẹ. Nếu còn của cải vướng bận, người ấy chỉ là kẻ quen gọi người khác là “ngài”. Ai không còn gì vướng bận, không chấp thủ: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Simwiti mtu brāhmaṇa kwa sababu ya kuzaliwa au kwa sababu ya mama yake. Ikiwa ana mali, yeye ni mtu tu anayewaambia wengine “bwana”. Yule asiye na kitu na asiyeshikilia chochote: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Je n’appelle pas quelqu’un brahmane à cause de sa naissance ou de sa mère. S’il a des possessions, il n’est qu’un homme qui dit « monsieur » aux autres. Celui qui n’a rien et ne saisit rien : celui-là, je l’appelle un brahmane."
+    "fr": "Je n’appelle pas quelqu’un brahmane à cause de sa naissance ou de sa mère. S’il a des possessions, il n’est qu’un homme qui dit « monsieur » aux autres. Celui qui n’a rien et ne saisit rien : celui-là, je l’appelle un brahmane.",
+    "sv": "Jag kallar ingen brahmin på grund av börd eller mor. Den som äger ting är bara en som säger ”min herre” till andra. Den som inget äger och inget griper efter – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -4393,7 +4651,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -4427,7 +4686,8 @@
     "si": "dhammapada/si_dhp_396.mp3",
     "vi": "dhammapada/vi_dhp_396.mp3",
     "sw": "dhammapada/sw_dhp_396.mp3",
-    "fr": "dhammapada/fr_dhp_396.mp3"
+    "fr": "dhammapada/fr_dhp_396.mp3",
+    "sv": "dhammapada/sv_dhp_396.mp3"
    },
    "verified": false
   },
@@ -4464,7 +4724,8 @@
      "vi": "mọi kiết sử",
      "sw": "kila kifungo",
      "es": "toda atadura",
-     "fr": "toute entrave"
+     "fr": "toute entrave",
+     "sv": "varje boja"
     },
     {
      "pi": "chetvā",
@@ -4480,7 +4741,8 @@
      "vi": "đã bẻ gãy, đã cắt đứt",
      "sw": "akiwa amekata, baada ya kukata",
      "es": "habiendo cortado",
-     "fr": "ayant brisé, ayant coupé"
+     "fr": "ayant brisé, ayant coupé",
+     "sv": "efter att ha huggit av"
     },
     {
      "pi": "yo",
@@ -4496,7 +4758,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ve",
@@ -4512,7 +4775,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "na",
@@ -4528,7 +4792,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "paritassati",
@@ -4544,7 +4809,8 @@
      "vi": "run sợ",
      "sw": "hutetemeka",
      "es": "tiembla",
-     "fr": "tremble"
+     "fr": "tremble",
+     "sv": "bävar"
     },
     {
      "pi": "saṅgātigaṃ",
@@ -4560,7 +4826,8 @@
      "vi": "đã vượt khỏi mọi ràng buộc",
      "sw": "aliyevuka kushikamana",
      "es": "que ha ido más allá del apego",
-     "fr": "allé au-delà de l’attachement"
+     "fr": "allé au-delà de l’attachement",
+     "sv": "som har gått bortom banden"
     },
     {
      "pi": "visaṃyuttaṃ",
@@ -4576,7 +4843,8 @@
      "vi": "không trói buộc",
      "sw": "asiyefungwa",
      "es": "desatado",
-     "fr": "délié"
+     "fr": "délié",
+     "sv": "obunden"
     },
     {
      "pi": "taṃ",
@@ -4592,7 +4860,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -4608,7 +4877,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -4624,7 +4894,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -4640,7 +4911,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Having cut every fetter, one who indeed does not tremble, gone beyond ties, unfettered: him I call a brahmin.",
@@ -4657,7 +4929,8 @@
     "si": "සියලු බැඳීම් සිඳ දමා තවදුරටත් නොසැලෙන, ඇල්ම ඉක්මවා ගිය, බැඳීම්වලින් මිදුණු – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai đã cắt đứt mọi kiết sử, không còn run sợ, đã vượt khỏi mọi ràng buộc, không còn trói buộc: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliyekata kila kifungo na hatetemeki tena, aliyevuka kushikamana na asiyefungwa: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui a tranché toute entrave et ne tremble plus, qui est allé au-delà de l’attachement et est délié : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui a tranché toute entrave et ne tremble plus, qui est allé au-delà de l’attachement et est délié : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som har huggit av varje boja och inte längre bävar, som har gått bortom banden och är obunden – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -4670,7 +4943,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -4689,7 +4963,8 @@
     "si": "dhammapada/si_dhp_397.mp3",
     "vi": "dhammapada/vi_dhp_397.mp3",
     "sw": "dhammapada/sw_dhp_397.mp3",
-    "fr": "dhammapada/fr_dhp_397.mp3"
+    "fr": "dhammapada/fr_dhp_397.mp3",
+    "sv": "dhammapada/sv_dhp_397.mp3"
    },
    "verified": false
   },
@@ -4735,7 +5010,8 @@
      "vi": "đã bẻ gãy, đã cắt đứt",
      "sw": "akiwa amekata, baada ya kukata",
      "es": "habiendo cortado",
-     "fr": "ayant brisé, ayant coupé"
+     "fr": "ayant brisé, ayant coupé",
+     "sv": "efter att ha huggit av"
     },
     {
      "pi": "naddhiṃ",
@@ -4751,7 +5027,8 @@
      "vi": "dây đai (sân hận)",
      "sw": "ukanda (hasira)",
      "es": "la correa (la ira)",
-     "fr": "la courroie (la colère)"
+     "fr": "la courroie (la colère)",
+     "sv": "remmen (vrede)"
     },
     {
      "pi": "varattaṃ",
@@ -4767,7 +5044,8 @@
      "vi": "dây buộc (ái dục)",
      "sw": "kamba ya ngozi (kiu ya tamaa)",
      "es": "la cinta (el ansia)",
-     "fr": "la lanière (la soif)"
+     "fr": "la lanière (la soif)",
+     "sv": "snöret (törst)"
     },
     {
      "pi": "ca",
@@ -4783,7 +5061,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "sandānaṃ",
@@ -4799,7 +5078,8 @@
      "vi": "dây thừng (tà kiến)",
      "sw": "kamba (mitazamo)",
      "es": "la soga (las visiones)",
-     "fr": "la corde (les opinions)"
+     "fr": "la corde (les opinions)",
+     "sv": "repet (åsikter)"
     },
     {
      "pi": "sahanukkamaṃ",
@@ -4815,7 +5095,8 @@
      "vi": "cùng mọi thứ đi kèm",
      "sw": "pamoja na vyote vinavyoambatana nazo",
      "es": "con todo lo que las acompaña",
-     "fr": "avec tout ce qui s’y rattache"
+     "fr": "avec tout ce qui s’y rattache",
+     "sv": "med allt som hör till"
     },
     {
      "pi": "ukkhittapalighaṃ",
@@ -4831,7 +5112,8 @@
      "vi": "đã nhấc then cửa lên (vô minh)",
      "sw": "aliyeinua kizuizi (ujinga)",
      "es": "que ha levantado la barra (la ignorancia)",
-     "fr": "qui a levé la barre (l’ignorance)"
+     "fr": "qui a levé la barre (l’ignorance)",
+     "sv": "som har lyft bort bommen (okunnighet)"
     },
     {
      "pi": "buddhaṃ",
@@ -4847,7 +5129,8 @@
      "vi": "người đã giác ngộ",
      "sw": "aliyeamka",
      "es": "despierto",
-     "fr": "éveillé"
+     "fr": "éveillé",
+     "sv": "den uppvaknade"
     },
     {
      "pi": "taṃ",
@@ -4863,7 +5146,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -4879,7 +5163,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -4895,7 +5180,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -4911,7 +5197,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Having cut the strap, the thong and the rope with its appendages, the awakened one who has lifted the bar: him I call a brahmin.",
@@ -4928,7 +5215,8 @@
     "si": "පටිය ද, වරපට ද, ලණුව ද ඒවාට අයත් සියල්ල සමඟ සිඳ දමා, හරස් පොල්ල ඔසවා දැමූ, අවබෝධ කළ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai đã cắt đứt dây đai, dây buộc, dây thừng cùng mọi thứ đi kèm, đã nhấc then cửa lên, đã giác ngộ (dây đai là sân hận, dây buộc là ái dục, dây thừng là tà kiến, then cửa là vô minh): Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliyekata ukanda, kamba ya ngozi na kamba pamoja na vyote vinavyoambatana nazo, aliyeinua kizuizi na ameamka (ukanda: hasira; kamba ya ngozi: kiu ya tamaa; kamba: mitazamo; kizuizi: ujinga): huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui a tranché la courroie, la lanière et la corde avec tout ce qui s’y rattache, qui a levé la barre et est éveillé (courroie : la colère ; lanière : la soif ; corde : les opinions ; barre : l’ignorance) : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui a tranché la courroie, la lanière et la corde avec tout ce qui s’y rattache, qui a levé la barre et est éveillé (courroie : la colère ; lanière : la soif ; corde : les opinions ; barre : l’ignorance) : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som har huggit av remmen, snöret och repet med allt som hör till, som har lyft bort bommen och är uppvaknad (remmen är vrede, snöret törst, repet åsikter, bommen okunnighet) – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -4941,7 +5229,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -4975,7 +5264,8 @@
     "si": "dhammapada/si_dhp_398.mp3",
     "vi": "dhammapada/vi_dhp_398.mp3",
     "sw": "dhammapada/sw_dhp_398.mp3",
-    "fr": "dhammapada/fr_dhp_398.mp3"
+    "fr": "dhammapada/fr_dhp_398.mp3",
+    "sv": "dhammapada/sv_dhp_398.mp3"
    },
    "verified": false
   },
@@ -5012,7 +5302,8 @@
      "vi": "lời phỉ báng",
      "sw": "matusi",
      "es": "los insultos",
-     "fr": "les injures"
+     "fr": "les injures",
+     "sv": "förolämpning, smädelse"
     },
     {
      "pi": "vadhabandhaṃ",
@@ -5028,7 +5319,8 @@
      "vi": "đòn đánh và sự giam cầm",
      "sw": "vipigo na kifungo",
      "es": "golpes y prisión",
-     "fr": "les coups et les chaînes"
+     "fr": "les coups et les chaînes",
+     "sv": "slag och fängelse"
     },
     {
      "pi": "ca",
@@ -5044,7 +5336,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "aduṭṭho",
@@ -5060,7 +5353,8 @@
      "vi": "không giận dữ",
      "sw": "bila hasira",
      "es": "sin ira",
-     "fr": "sans colère"
+     "fr": "sans colère",
+     "sv": "utan vrede"
     },
     {
      "pi": "yo",
@@ -5076,7 +5370,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "titikkhati",
@@ -5092,7 +5387,8 @@
      "vi": "nhẫn chịu",
      "sw": "huvumilia",
      "es": "soporta",
-     "fr": "endure"
+     "fr": "endure",
+     "sv": "uthärdar"
     },
     {
      "pi": "khantībalaṃ",
@@ -5108,7 +5404,8 @@
      "vi": "lấy nhẫn nại làm sức mạnh",
      "sw": "ambaye nguvu yake ni uvumilivu",
      "es": "cuya fuerza es la paciencia",
-     "fr": "dont la force est la patience"
+     "fr": "dont la force est la patience",
+     "sv": "vars styrka är tålamod"
     },
     {
      "pi": "balānīkaṃ",
@@ -5124,7 +5421,8 @@
      "vi": "lấy sức mạnh ấy làm quân đội",
      "sw": "ambaye jeshi lake ni nguvu hiyo",
      "es": "cuyo ejército es esa fuerza",
-     "fr": "dont l’armée est cette force"
+     "fr": "dont l’armée est cette force",
+     "sv": "vars här är styrkan"
     },
     {
      "pi": "taṃ",
@@ -5140,7 +5438,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -5156,7 +5455,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -5172,7 +5472,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -5188,7 +5489,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who without anger endures abuse, beating and binding, whose strength is patience, whose army is (that) strength: him I call a brahmin.",
@@ -5205,7 +5507,8 @@
     "si": "නින්දා, පහරදීම් හා සිර දඬුවම් කෝප නොවී ඉවසන, ඉවසීම බලය කරගත්, ඒ බලය සේනාව කරගත් – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không giận dữ mà nhẫn chịu lời mắng nhiếc, đòn đánh và sự giam cầm, lấy nhẫn nại làm sức mạnh, lấy sức mạnh ấy làm quân đội: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule anayevumilia bila hasira matusi, vipigo na kifungo, ambaye nguvu yake ni uvumilivu na jeshi lake ni nguvu hiyo: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui, sans colère, endure les insultes, les coups et les chaînes, dont la force est la patience et l’armée cette force : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui, sans colère, endure les insultes, les coups et les chaînes, dont la force est la patience et l’armée cette force : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som utan vrede uthärdar smädelser, slag och fängelse, vars styrka är tålamod och vars här är den styrkan – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -5218,7 +5521,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -5237,7 +5541,8 @@
     "si": "dhammapada/si_dhp_399.mp3",
     "vi": "dhammapada/vi_dhp_399.mp3",
     "sw": "dhammapada/sw_dhp_399.mp3",
-    "fr": "dhammapada/fr_dhp_399.mp3"
+    "fr": "dhammapada/fr_dhp_399.mp3",
+    "sv": "dhammapada/sv_dhp_399.mp3"
    },
    "verified": false
   },
@@ -5274,7 +5579,8 @@
      "vi": "không sân hận",
      "sw": "huru kutoka kwa hasira",
      "es": "libre de ira",
-     "fr": "libre de colère"
+     "fr": "libre de colère",
+     "sv": "fri från vrede"
     },
     {
      "pi": "vatavantaṃ",
@@ -5290,7 +5596,8 @@
      "vi": "trọn bổn phận",
      "sw": "mtimizaji wa wajibu",
      "es": "cumplidor",
-     "fr": "dévoué"
+     "fr": "dévoué",
+     "sv": "plikttrogen"
     },
     {
      "pi": "sīlavantaṃ",
@@ -5306,7 +5613,8 @@
      "vi": "có giới đức",
      "sw": "mwenye maadili",
      "es": "virtuoso",
-     "fr": "vertueux"
+     "fr": "vertueux",
+     "sv": "dygdig"
     },
     {
      "pi": "anussadaṃ",
@@ -5322,7 +5630,8 @@
      "vi": "không tham dục",
      "sw": "huru kutoka kwa tamaa (asiyejivuna)",
      "es": "libre de pasión",
-     "fr": "libre de convoitise"
+     "fr": "libre de convoitise",
+     "sv": "utan begär (inte uppblåst)"
     },
     {
      "pi": "dantaṃ",
@@ -5339,7 +5648,8 @@
      "vi": "đã điều phục",
      "sw": "uliotawaliwa",
      "es": "domada",
-     "fr": "dompté"
+     "fr": "dompté",
+     "sv": "tämjd"
     },
     {
      "pi": "antimasārīraṃ",
@@ -5355,7 +5665,8 @@
      "vi": "mang thân cuối cùng",
      "sw": "aliye katika mwili wake wa mwisho",
      "es": "en su último cuerpo",
-     "fr": "en son dernier corps"
+     "fr": "en son dernier corps",
+     "sv": "som bär sin sista kropp"
     },
     {
      "pi": "taṃ",
@@ -5371,7 +5682,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -5387,7 +5699,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -5403,7 +5716,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -5419,7 +5733,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Free from anger, dutiful, virtuous, without lust, tamed, bearing the last body: him I call a brahmin.",
@@ -5436,7 +5751,8 @@
     "si": "කෝපයෙන් තොර, යුතුකම් ඉටු කරන, සිල්වත්, රාගයෙන් තොර, දමනය වූ, අවසාන ශරීරය දරන – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không sân hận, giữ tròn bổn phận, có giới hạnh, không tham dục, đã tự điều phục, mang thân cuối cùng: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliye huru kutoka kwa hasira, mtimizaji wa wajibu, mwenye maadili, huru kutoka kwa tamaa, aliyejitawala, aliye katika mwili wake wa mwisho: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui est libre de colère, fidèle à ses devoirs, vertueux, libre de convoitise, maître de lui, en son dernier corps : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui est libre de colère, fidèle à ses devoirs, vertueux, libre de convoitise, maître de lui, en son dernier corps : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som är utan vrede, plikttrogen, dygdig, utan begär, tämjd, i sin sista kropp – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -5449,7 +5765,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -5468,7 +5785,8 @@
     "si": "dhammapada/si_dhp_400.mp3",
     "vi": "dhammapada/vi_dhp_400.mp3",
     "sw": "dhammapada/sw_dhp_400.mp3",
-    "fr": "dhammapada/fr_dhp_400.mp3"
+    "fr": "dhammapada/fr_dhp_400.mp3",
+    "sv": "dhammapada/sv_dhp_400.mp3"
    },
    "verified": false
   },
@@ -5510,7 +5828,8 @@
      "vi": "nước",
      "sw": "maji",
      "es": "el agua",
-     "fr": "l’eau"
+     "fr": "l’eau",
+     "sv": "vatten"
     },
     {
      "pi": "pokkharapatte",
@@ -5526,7 +5845,8 @@
      "vi": "trên lá sen",
      "sw": "juu ya jani la yungiyungi",
      "es": "en la hoja de loto",
-     "fr": "sur une feuille de lotus"
+     "fr": "sur une feuille de lotus",
+     "sv": "på ett lotusblad"
     },
     {
      "pi": "iva",
@@ -5542,7 +5862,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "āragge",
@@ -5558,7 +5879,8 @@
      "vi": "trên đầu mũi kim",
      "sw": "kwenye ncha ya sindano",
      "es": "en la punta de una aguja",
-     "fr": "sur la pointe d’une aiguille"
+     "fr": "sur la pointe d’une aiguille",
+     "sv": "på en nålsspets"
     },
     {
      "pi": "iva",
@@ -5575,7 +5897,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "sāsapo",
@@ -5591,7 +5914,8 @@
      "vi": "hạt cải",
      "sw": "punje ya haradali",
      "es": "el grano de mostaza",
-     "fr": "une graine de moutarde"
+     "fr": "une graine de moutarde",
+     "sv": "ett senapskorn"
     },
     {
      "pi": "yo",
@@ -5607,7 +5931,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "na",
@@ -5623,7 +5948,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "limpati",
@@ -5639,7 +5965,8 @@
      "vi": "bám víu",
      "sw": "hushikamana",
      "es": "se aferra, se pega",
-     "fr": "s’attache, colle"
+     "fr": "s’attache, colle",
+     "sv": "fastnar"
     },
     {
      "pi": "kāmesu",
@@ -5656,7 +5983,8 @@
      "vi": "trong dục lạc",
      "sw": "na anasa za hisia",
      "es": "a los placeres sensuales",
-     "fr": "aux plaisirs des sens"
+     "fr": "aux plaisirs des sens",
+     "sv": "vid sinnenas njutningar"
     },
     {
      "pi": "taṃ",
@@ -5672,7 +6000,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -5688,7 +6017,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -5704,7 +6034,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -5720,7 +6051,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Like water on a lotus leaf, like a mustard seed on the point of a needle, one who does not cling to sensual pleasures: him I call a brahmin.",
@@ -5737,7 +6069,8 @@
     "si": "නෙළුම් කොළයක ජලය මෙන්, ඉදිකටු තුඩක අබ ඇටයක් මෙන්, කාමයන්හි නොඇලෙන – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Như nước trên lá sen, như hạt cải trên đầu mũi kim, ai không bám víu vào dục lạc: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule asiyeshikamana na anasa za hisia, kama maji juu ya jani la yungiyungi au punje ya haradali kwenye ncha ya sindano: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui ne s’attache pas aux plaisirs des sens, comme l’eau sur une feuille de lotus ou une graine de moutarde sur la pointe d’une aiguille : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui ne s’attache pas aux plaisirs des sens, comme l’eau sur une feuille de lotus ou une graine de moutarde sur la pointe d’une aiguille : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som inte fastnar vid sinnenas njutningar, som vatten inte fastnar på ett lotusblad eller ett senapskorn på en nålsspets – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -5750,7 +6083,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -5769,7 +6103,8 @@
     "si": "dhammapada/si_dhp_401.mp3",
     "vi": "dhammapada/vi_dhp_401.mp3",
     "sw": "dhammapada/sw_dhp_401.mp3",
-    "fr": "dhammapada/fr_dhp_401.mp3"
+    "fr": "dhammapada/fr_dhp_401.mp3",
+    "sv": "dhammapada/sv_dhp_401.mp3"
    },
    "verified": false
   },
@@ -5806,7 +6141,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "dukkhassa",
@@ -5822,7 +6158,8 @@
      "vi": "của Khổ",
      "sw": "wa mateso",
      "es": "del sufrimiento",
-     "fr": "de la souffrance"
+     "fr": "de la souffrance",
+     "sv": "lidandets"
     },
     {
      "pi": "pajānāti",
@@ -5838,7 +6175,8 @@
      "vi": "biết",
      "sw": "anajua",
      "es": "conoce",
-     "fr": "sait, connaît"
+     "fr": "sait, connaît",
+     "sv": "vet, förstår"
     },
     {
      "pi": "idha",
@@ -5854,7 +6192,8 @@
      "vi": "ngay trong đời này",
      "sw": "hapa (katika maisha haya)",
      "es": "aquí, en esta vida",
-     "fr": "ici-bas, en cette vie"
+     "fr": "ici-bas, en cette vie",
+     "sv": "redan här"
     },
     {
      "pi": "eva",
@@ -5870,7 +6209,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "khayaṃ",
@@ -5886,7 +6226,8 @@
      "vi": "sự đoạn tận",
      "sw": "kuharibika, kuangamia",
      "es": "la ruina, la destrucción",
-     "fr": "la ruine, la destruction"
+     "fr": "la ruine, la destruction",
+     "sv": "förstörelse, slut"
     },
     {
      "pi": "attano",
@@ -5903,7 +6244,8 @@
      "vi": "của chính mình",
      "sw": "yake mwenyewe",
      "es": "propio, de sí mismo",
-     "fr": "propre, de soi-même"
+     "fr": "propre, de soi-même",
+     "sv": "sin egen, sina egna"
     },
     {
      "pi": "pannabhāraṃ",
@@ -5919,7 +6261,8 @@
      "vi": "đã đặt gánh nặng xuống",
      "sw": "aliyeweka chini mzigo",
      "es": "que ha dejado la carga",
-     "fr": "qui a déposé le fardeau"
+     "fr": "qui a déposé le fardeau",
+     "sv": "som har lagt ner bördan"
     },
     {
      "pi": "visaṃyuttaṃ",
@@ -5935,7 +6278,8 @@
      "vi": "không trói buộc",
      "sw": "asiyefungwa",
      "es": "desatado",
-     "fr": "délié"
+     "fr": "délié",
+     "sv": "obunden"
     },
     {
      "pi": "taṃ",
@@ -5951,7 +6295,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -5967,7 +6312,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -5983,7 +6329,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -5999,7 +6346,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who knows right here the destruction of his own suffering, who has laid down the burden, unfettered: him I call a brahmin.",
@@ -6016,7 +6364,8 @@
     "si": "මේ ජීවිතයේදීම තමාගේ දුකේ කෙළවර දන්නා, බර බිම තැබූ, බැඳීම්වලින් මිදුණු – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai ngay trong đời này biết được sự chấm dứt khổ đau của mình, đã đặt gánh nặng xuống, không còn trói buộc: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule ambaye hapa katika maisha haya anajua mwisho wa mateso yake, aliyeweka chini mzigo na asiyefungwa: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui ici-bas, en cette vie, connaît la fin de sa souffrance, qui a déposé le fardeau et est délié : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui ici-bas, en cette vie, connaît la fin de sa souffrance, qui a déposé le fardeau et est délié : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som redan här i livet känner slutet på sitt lidande, som har lagt ner bördan och är obunden – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -6029,7 +6378,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -6048,7 +6398,8 @@
     "si": "dhammapada/si_dhp_402.mp3",
     "vi": "dhammapada/vi_dhp_402.mp3",
     "sw": "dhammapada/sw_dhp_402.mp3",
-    "fr": "dhammapada/fr_dhp_402.mp3"
+    "fr": "dhammapada/fr_dhp_402.mp3",
+    "sv": "dhammapada/sv_dhp_402.mp3"
    },
    "verified": false
   },
@@ -6085,7 +6436,8 @@
      "vi": "có trí tuệ sâu xa",
      "sw": "mwenye hekima ya kina",
      "es": "de profunda sabiduría",
-     "fr": "à la sagesse profonde"
+     "fr": "à la sagesse profonde",
+     "sv": "med djup vishet"
     },
     {
      "pi": "medhāviṃ",
@@ -6101,7 +6453,8 @@
      "vi": "sáng suốt",
      "sw": "mwenye akili",
      "es": "inteligente",
-     "fr": "intelligent"
+     "fr": "intelligent",
+     "sv": "klok"
     },
     {
      "pi": "maggāmaggassa",
@@ -6117,7 +6470,8 @@
      "vi": "đường chánh và đường tà",
      "sw": "njia sahihi na isiyo sahihi",
      "es": "el camino recto del errado",
-     "fr": "le bon chemin du mauvais"
+     "fr": "le bon chemin du mauvais",
+     "sv": "i rätt väg och fel väg"
     },
     {
      "pi": "kovidaṃ",
@@ -6133,7 +6487,8 @@
      "vi": "biết rõ",
      "sw": "anayejua, stadi",
      "es": "que distingue, diestro",
-     "fr": "qui sait distinguer, habile"
+     "fr": "qui sait distinguer, habile",
+     "sv": "kunnig"
     },
     {
      "pi": "uttamatthaṃ",
@@ -6149,7 +6504,8 @@
      "vi": "mục đích tối thượng",
      "sw": "lengo kuu",
      "es": "la meta suprema",
-     "fr": "le but suprême"
+     "fr": "le but suprême",
+     "sv": "det högsta målet"
     },
     {
      "pi": "anuppattaṃ",
@@ -6165,7 +6521,8 @@
      "vi": "đã đạt",
      "sw": "amefikia",
      "es": "que ha alcanzado",
-     "fr": "parvenu à"
+     "fr": "parvenu à",
+     "sv": "som har nått"
     },
     {
      "pi": "taṃ",
@@ -6181,7 +6538,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -6197,7 +6555,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -6213,7 +6572,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -6229,7 +6589,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One of deep wisdom, intelligent, skilled in (knowing) path and non-path, who has attained the highest goal: him I call a brahmin.",
@@ -6246,7 +6607,8 @@
     "si": "ගැඹුරු ප්‍රඥාවෙන් යුත්, බුද්ධිමත්, නිවැරදි මඟ හා වැරදි මඟ හඳුනන, උතුම් අරමුණට පැමිණි – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai có trí tuệ sâu xa, sáng suốt, biết rõ đường chánh và đường tà, đã đạt mục đích tối thượng: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule mwenye hekima ya kina, mwenye akili, anayejua njia sahihi na isiyo sahihi na amefikia lengo kuu: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui a une sagesse profonde, intelligent, qui sait distinguer le bon chemin du mauvais et a atteint le but suprême : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui a une sagesse profonde, intelligent, qui sait distinguer le bon chemin du mauvais et a atteint le but suprême : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som har djup vishet, är klok, skiljer rätt väg från fel väg och har nått det högsta målet – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -6259,7 +6621,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -6278,7 +6641,8 @@
     "si": "dhammapada/si_dhp_403.mp3",
     "vi": "dhammapada/vi_dhp_403.mp3",
     "sw": "dhammapada/sw_dhp_403.mp3",
-    "fr": "dhammapada/fr_dhp_403.mp3"
+    "fr": "dhammapada/fr_dhp_403.mp3",
+    "sv": "dhammapada/sv_dhp_403.mp3"
    },
    "verified": false
   },
@@ -6315,7 +6679,8 @@
      "vi": "không giao du",
      "sw": "anayejitenga",
      "es": "que se mantiene apartado",
-     "fr": "qui se tient à l’écart"
+     "fr": "qui se tient à l’écart",
+     "sv": "som håller sig skild"
     },
     {
      "pi": "gahaṭṭhehi",
@@ -6331,7 +6696,8 @@
      "vi": "với người tại gia",
      "sw": "na wenye nyumba",
      "es": "de los que tienen hogar",
-     "fr": "des gens du foyer"
+     "fr": "des gens du foyer",
+     "sv": "från dem som har hem"
     },
     {
      "pi": "anāgārehi",
@@ -6347,7 +6713,8 @@
      "vi": "với người xuất gia",
      "sw": "na wasio na nyumba",
      "es": "de los que no lo tienen",
-     "fr": "des sans-foyer"
+     "fr": "des sans-foyer",
+     "sv": "från de hemlösa"
     },
     {
      "pi": "ca",
@@ -6363,7 +6730,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "ubhayaṃ",
@@ -6379,7 +6747,8 @@
      "vi": "cả hai",
      "sw": "wote wawili, zote mbili",
      "es": "ambos",
-     "fr": "les deux"
+     "fr": "les deux",
+     "sv": "båda"
     },
     {
      "pi": "anokasāriṃ",
@@ -6395,7 +6764,8 @@
      "vi": "sống không nhà",
      "sw": "anayetangatanga bila makazi",
      "es": "que va sin hogar",
-     "fr": "qui erre sans demeure"
+     "fr": "qui erre sans demeure",
+     "sv": "som vandrar utan hem"
     },
     {
      "pi": "appicchaṃ",
@@ -6411,7 +6781,8 @@
      "vi": "ít ham muốn",
      "sw": "anatamani kidogo",
      "es": "que desea poco",
-     "fr": "qui désire peu"
+     "fr": "qui désire peu",
+     "sv": "som önskar sig lite"
     },
     {
      "pi": "taṃ",
@@ -6427,7 +6798,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -6443,7 +6815,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -6459,7 +6832,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -6475,7 +6849,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One not mixing with either householders or the homeless, wandering without a home, of few wishes: him I call a brahmin.",
@@ -6492,7 +6867,8 @@
     "si": "ගිහියන්ගෙන් හා පැවිද්දන්ගෙන් යන දෙපසින්ම වෙන්ව සිටින, නිවසක් නැතිව හැසිරෙන, අල්පේච්ඡ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không giao du với cả người tại gia lẫn người xuất gia, sống không nhà, ít ham muốn: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule anayejitenga na wenye nyumba na wasio na nyumba pia, anayetangatanga bila makazi na anatamani kidogo: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui se tient à l’écart des gens du foyer comme des sans-foyer, qui erre sans demeure et désire peu : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui se tient à l’écart des gens du foyer comme des sans-foyer, qui erre sans demeure et désire peu : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som håller sig skild från både dem som har hem och dem som är hemlösa, som vandrar utan hem och önskar sig lite – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -6505,7 +6881,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -6524,7 +6901,8 @@
     "si": "dhammapada/si_dhp_404.mp3",
     "vi": "dhammapada/vi_dhp_404.mp3",
     "sw": "dhammapada/sw_dhp_404.mp3",
-    "fr": "dhammapada/fr_dhp_404.mp3"
+    "fr": "dhammapada/fr_dhp_404.mp3",
+    "sv": "dhammapada/sv_dhp_404.mp3"
    },
    "verified": false
   },
@@ -6561,7 +6939,8 @@
      "vi": "đã buông bỏ",
      "sw": "aliyeweka chini",
      "es": "habiendo dejado",
-     "fr": "ayant renoncé à, ayant déposé"
+     "fr": "ayant renoncé à, ayant déposé",
+     "sv": "efter att ha lagt ner"
     },
     {
      "pi": "daṇḍaṃ",
@@ -6577,7 +6956,8 @@
      "vi": "bạo lực (gậy gộc)",
      "sw": "jeuri (fimbo)",
      "es": "la violencia (la vara)",
-     "fr": "la violence (le bâton)"
+     "fr": "la violence (le bâton)",
+     "sv": "staven, våldet"
     },
     {
      "pi": "bhūtesu",
@@ -6593,7 +6973,8 @@
      "vi": "đối với chúng sinh",
      "sw": "dhidi ya viumbe",
      "es": "hacia los seres",
-     "fr": "envers les êtres"
+     "fr": "envers les êtres",
+     "sv": "mot varelser"
     },
     {
      "pi": "tasesu",
@@ -6609,7 +6990,8 @@
      "vi": "yếu (run sợ)",
      "sw": "wenye hofu (wanaotetemeka)",
      "es": "los temerosos",
-     "fr": "craintifs"
+     "fr": "craintifs",
+     "sv": "de rädda (rörliga)"
     },
     {
      "pi": "thāvaresu",
@@ -6625,7 +7007,8 @@
      "vi": "vẫn còn",
      "sw": "bado",
      "es": "los inmóviles",
-     "fr": "les fermes (immobiles)"
+     "fr": "les fermes (immobiles)",
+     "sv": "de trygga (orörliga)"
     },
     {
      "pi": "ca",
@@ -6641,7 +7024,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "yo",
@@ -6657,7 +7041,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "na",
@@ -6673,7 +7058,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "hanti",
@@ -6689,7 +7075,8 @@
      "vi": "giết hại",
      "sw": "huua",
      "es": "mata",
-     "fr": "tue"
+     "fr": "tue",
+     "sv": "dödar"
     },
     {
      "pi": "na",
@@ -6705,7 +7092,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "ghāteti",
@@ -6721,7 +7109,8 @@
      "vi": "bảo người khác giết hại",
      "sw": "husababisha kuua",
      "es": "hace matar",
-     "fr": "fait tuer"
+     "fr": "fait tuer",
+     "sv": "får någon att döda"
     },
     {
      "pi": "taṃ",
@@ -6737,7 +7126,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -6753,7 +7143,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -6769,7 +7160,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -6785,7 +7177,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Having laid down the rod toward beings, moving or still, one who neither kills nor causes to kill: him I call a brahmin.",
@@ -6802,7 +7195,8 @@
     "si": "බියපත් හා ස්ථිර සියලු සත්ත්වයන් කෙරෙහි හිංසාව අත්හළ, නොමරන, අනුන් ලවා නොමරවන – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai đã buông bỏ bạo lực với mọi chúng sinh, dù yếu hay mạnh, không giết hại, không bảo người khác giết hại: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliyeweka chini jeuri dhidi ya viumbe wote, wenye hofu na walio imara, asiyeua wala kusababisha kuua: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui a déposé la violence envers tous les êtres, craintifs ou fermes, qui ne tue ni ne fait tuer : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui a déposé la violence envers tous les êtres, craintifs ou fermes, qui ne tue ni ne fait tuer : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som har lagt ner våldet mot alla varelser, de rädda och de trygga, som inte dödar och inte får någon annan att döda – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -6815,7 +7209,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -6834,7 +7229,8 @@
     "si": "dhammapada/si_dhp_405.mp3",
     "vi": "dhammapada/vi_dhp_405.mp3",
     "sw": "dhammapada/sw_dhp_405.mp3",
-    "fr": "dhammapada/fr_dhp_405.mp3"
+    "fr": "dhammapada/fr_dhp_405.mp3",
+    "sv": "dhammapada/sv_dhp_405.mp3"
    },
    "verified": false
   },
@@ -6871,7 +7267,8 @@
      "vi": "không thù địch",
      "sw": "mwenye urafiki (bila uadui)",
      "es": "amistoso",
-     "fr": "amical"
+     "fr": "amical",
+     "sv": "vänlig, utan fiendskap"
     },
     {
      "pi": "viruddhesu",
@@ -6887,7 +7284,8 @@
      "vi": "giữa những người oán hận",
      "sw": "kati ya wenye chuki",
      "es": "entre quienes odian",
-     "fr": "parmi ceux qui haïssent"
+     "fr": "parmi ceux qui haïssent",
+     "sv": "bland de fientliga"
     },
     {
      "pi": "attadaṇḍesu",
@@ -6903,7 +7301,8 @@
      "vi": "giữa những kẻ cầm gậy gộc",
      "sw": "kati ya wenye jeuri",
      "es": "entre los violentos",
-     "fr": "parmi les violents"
+     "fr": "parmi les violents",
+     "sv": "bland våldsamma"
     },
     {
      "pi": "nibbutaṃ",
@@ -6919,7 +7318,8 @@
      "vi": "an tịnh",
      "sw": "ya amani, mwenye amani",
      "es": "en paz, sereno",
-     "fr": "paisible, apaisé"
+     "fr": "paisible, apaisé",
+     "sv": "fridfull"
     },
     {
      "pi": "sādānesu",
@@ -6935,7 +7335,8 @@
      "vi": "giữa những người chấp thủ",
      "sw": "kati ya wanaoshikilia",
      "es": "entre los que se aferran",
-     "fr": "parmi ceux qui saisissent"
+     "fr": "parmi ceux qui saisissent",
+     "sv": "bland dem som griper"
     },
     {
      "pi": "anādānaṃ",
@@ -6951,7 +7352,8 @@
      "vi": "không chấp thủ",
      "sw": "asiyeshikilia chochote",
      "es": "que a nada se aferra",
-     "fr": "qui ne saisit rien"
+     "fr": "qui ne saisit rien",
+     "sv": "utan att gripa efter något"
     },
     {
      "pi": "taṃ",
@@ -6967,7 +7369,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -6983,7 +7386,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -6999,7 +7403,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -7015,7 +7420,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Unhostile among the hostile, peaceful among those with weapons, not grasping among the grasping: him I call a brahmin.",
@@ -7032,7 +7438,8 @@
     "si": "සතුරන් අතර මිත්‍රශීලී, හිංසකයන් අතර සංසුන්, අල්ලා ගන්නන් අතර කිසිවක් අල්ලා නොගන්නා – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không thù địch giữa những kẻ thù địch, an hòa giữa những kẻ cầm gậy gộc, không chấp thủ giữa những người chấp thủ: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliye mwenye urafiki kati ya wenye uadui, mwenye amani kati ya wenye jeuri, huru kutoka kwa kushikilia kati ya wanaoshikilia: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui est amical parmi les hostiles, paisible parmi les violents, sans saisie parmi ceux qui saisissent : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui est amical parmi les hostiles, paisible parmi les violents, sans saisie parmi ceux qui saisissent : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som är vänlig bland fientliga, fridfull bland våldsamma, utan gripande bland dem som griper – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -7045,7 +7452,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -7064,7 +7472,8 @@
     "si": "dhammapada/si_dhp_406.mp3",
     "vi": "dhammapada/vi_dhp_406.mp3",
     "sw": "dhammapada/sw_dhp_406.mp3",
-    "fr": "dhammapada/fr_dhp_406.mp3"
+    "fr": "dhammapada/fr_dhp_406.mp3",
+    "sv": "dhammapada/sv_dhp_406.mp3"
    },
    "verified": false
   },
@@ -7106,7 +7515,8 @@
      "vi": "từ ai",
      "sw": "kutoka kwa yeyote",
      "es": "de quien",
-     "fr": "de qui que ce soit"
+     "fr": "de qui que ce soit",
+     "sv": "av vem"
     },
     {
      "pi": "rāgo",
@@ -7123,7 +7533,8 @@
      "vi": "tham",
      "sw": "tamaa",
      "es": "la pasión",
-     "fr": "la convoitise"
+     "fr": "la convoitise",
+     "sv": "begär"
     },
     {
      "pi": "ca",
@@ -7139,7 +7550,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "doso",
@@ -7155,7 +7567,8 @@
      "vi": "sân hận",
      "sw": "chuki",
      "es": "el odio",
-     "fr": "la haine"
+     "fr": "la haine",
+     "sv": "hat"
     },
     {
      "pi": "ca",
@@ -7171,7 +7584,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "māno",
@@ -7188,7 +7602,8 @@
      "vi": "kiêu mạn",
      "sw": "kiburi",
      "es": "la vanidad, el orgullo",
-     "fr": "l’orgueil"
+     "fr": "l’orgueil",
+     "sv": "högmod"
     },
     {
      "pi": "makkho",
@@ -7204,7 +7619,8 @@
      "vi": "khinh miệt",
      "sw": "dharau",
      "es": "el desprecio",
-     "fr": "le mépris"
+     "fr": "le mépris",
+     "sv": "förakt"
     },
     {
      "pi": "ca",
@@ -7220,7 +7636,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "pātito",
@@ -7236,7 +7653,8 @@
      "vi": "đã rơi rụng",
      "sw": "vimemdondoka",
      "es": "han caído",
-     "fr": "sont tombés"
+     "fr": "sont tombés",
+     "sv": "som har fallit av"
     },
     {
      "pi": "sāsapo",
@@ -7252,7 +7670,8 @@
      "vi": "hạt cải",
      "sw": "punje ya haradali",
      "es": "el grano de mostaza",
-     "fr": "une graine de moutarde"
+     "fr": "une graine de moutarde",
+     "sv": "ett senapskorn"
     },
     {
      "pi": "iva",
@@ -7269,7 +7688,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "āraggā",
@@ -7285,7 +7705,8 @@
      "vi": "khỏi đầu mũi kim",
      "sw": "kutoka kwenye ncha ya sindano",
      "es": "de la punta de una aguja",
-     "fr": "de la pointe d’une aiguille"
+     "fr": "de la pointe d’une aiguille",
+     "sv": "från en nålsspets"
     },
     {
      "pi": "taṃ",
@@ -7301,7 +7722,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -7317,7 +7739,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -7333,7 +7756,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -7349,7 +7773,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One from whom lust and hatred, conceit and contempt have fallen away, like a mustard seed from the point of a needle: him I call a brahmin.",
@@ -7366,7 +7791,8 @@
     "si": "ඉදිකටු තුඩකින් අබ ඇටයක් ගිලිහී යන්නාක් මෙන්, රාගය, ද්වේෂය, මානය හා ගුණමකුකම ගිලිහී ගිය – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai đã rơi rụng tham dục, sân hận, kiêu mạn và khinh miệt, như hạt cải rơi khỏi đầu mũi kim: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule ambaye tamaa na chuki, kiburi na dharau vimemdondoka kama punje ya haradali kutoka kwenye ncha ya sindano: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui de qui la convoitise et la haine, l’orgueil et le mépris sont tombés comme une graine de moutarde de la pointe d’une aiguille : celui-là, je l’appelle un brahmane."
+    "fr": "Celui de qui la convoitise et la haine, l’orgueil et le mépris sont tombés comme une graine de moutarde de la pointe d’une aiguille : celui-là, je l’appelle un brahmane.",
+    "sv": "Den från vilken begär och hat, högmod och förakt har fallit av, som ett senapskorn från en nålsspets – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -7379,7 +7805,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -7398,7 +7825,8 @@
     "si": "dhammapada/si_dhp_407.mp3",
     "vi": "dhammapada/vi_dhp_407.mp3",
     "sw": "dhammapada/sw_dhp_407.mp3",
-    "fr": "dhammapada/fr_dhp_407.mp3"
+    "fr": "dhammapada/fr_dhp_407.mp3",
+    "sv": "dhammapada/sv_dhp_407.mp3"
    },
    "verified": false
   },
@@ -7440,7 +7868,8 @@
      "vi": "không thô ác",
      "sw": "ya upole",
      "es": "amables",
-     "fr": "douces"
+     "fr": "douces",
+     "sv": "mild, inte hård"
     },
     {
      "pi": "viññāpaniṃ",
@@ -7456,7 +7885,8 @@
      "vi": "có ích cho người nghe",
      "sw": "yaliyo wazi",
      "es": "claras",
-     "fr": "claires"
+     "fr": "claires",
+     "sv": "klargörande"
     },
     {
      "pi": "giraṃ",
@@ -7472,7 +7902,8 @@
      "vi": "lời nói",
      "sw": "maneno",
      "es": "la palabra",
-     "fr": "la parole"
+     "fr": "la parole",
+     "sv": "tal"
     },
     {
      "pi": "saccaṃ",
@@ -7488,7 +7919,8 @@
      "vi": "chân thật",
      "sw": "ya kweli",
      "es": "verdaderas",
-     "fr": "vraies"
+     "fr": "vraies",
+     "sv": "sann"
     },
     {
      "pi": "udīraye",
@@ -7504,7 +7936,8 @@
      "vi": "nói",
      "sw": "anayesema",
      "es": "dice",
-     "fr": "dit"
+     "fr": "dit",
+     "sv": "skulle uttala"
     },
     {
      "pi": "yāya",
@@ -7520,7 +7953,8 @@
      "vi": "bởi điều mà",
      "sw": "kwa sababu ya, ambayo kwayo",
      "es": "por lo cual",
-     "fr": "par quoi, parce que"
+     "fr": "par quoi, parce que",
+     "sv": "genom vilket"
     },
     {
      "pi": "na",
@@ -7536,7 +7970,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "abhisaje",
@@ -7552,7 +7987,8 @@
      "vi": "làm phật lòng",
      "sw": "yasiyomkwaza",
      "es": "ofenden",
-     "fr": "offensent"
+     "fr": "offensent",
+     "sv": "skulle såra"
     },
     {
      "pi": "kañci",
@@ -7568,7 +8004,8 @@
      "vi": "ai",
      "sw": "yeyote",
      "es": "alguien",
-     "fr": "quelqu’un"
+     "fr": "quelqu’un",
+     "sv": "någon"
     },
     {
      "pi": "taṃ",
@@ -7584,7 +8021,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -7600,7 +8038,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -7616,7 +8055,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -7632,7 +8072,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who would utter speech not harsh, instructive, true, by which he would offend no one: him I call a brahmin.",
@@ -7649,7 +8090,8 @@
     "si": "මෘදු, පැහැදිලි, සත්‍ය වූ, කිසිවෙකුගේ සිත නොරිදවන වචන කතා කරන – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai nói lời không thô ác, có ích cho người nghe, chân thật, không làm ai phật lòng: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule anayesema maneno ya upole, yaliyo wazi na ya kweli, maneno yasiyomkwaza mtu yeyote: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui dit des paroles douces, claires et vraies, des paroles qui n’offensent personne : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui dit des paroles douces, claires et vraies, des paroles qui n’offensent personne : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som talar ord som är milda, klara och sanna, ord som inte sårar någon – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -7662,7 +8104,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -7681,7 +8124,8 @@
     "si": "dhammapada/si_dhp_408.mp3",
     "vi": "dhammapada/vi_dhp_408.mp3",
     "sw": "dhammapada/sw_dhp_408.mp3",
-    "fr": "dhammapada/fr_dhp_408.mp3"
+    "fr": "dhammapada/fr_dhp_408.mp3",
+    "sv": "dhammapada/sv_dhp_408.mp3"
    },
    "verified": false
   },
@@ -7723,7 +8167,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "idha",
@@ -7739,7 +8184,8 @@
      "vi": "ở đây",
      "sw": "hapa",
      "es": "aquí",
-     "fr": "ici"
+     "fr": "ici",
+     "sv": "här"
     },
     {
      "pi": "dīghaṃ",
@@ -7755,7 +8201,8 @@
      "vi": "dài",
      "sw": "mrefu, ndefu",
      "es": "largo, larga",
-     "fr": "long, longue"
+     "fr": "long, longue",
+     "sv": "lång"
     },
     {
      "pi": "va",
@@ -7771,7 +8218,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "rassaṃ",
@@ -7787,7 +8235,8 @@
      "vi": "ngắn",
      "sw": "kifupi",
      "es": "corto",
-     "fr": "court"
+     "fr": "court",
+     "sv": "kort"
     },
     {
      "pi": "vā",
@@ -7803,7 +8252,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "aṇuṃ",
@@ -7819,7 +8269,8 @@
      "vi": "nhỏ",
      "sw": "kidogo",
      "es": "pequeño",
-     "fr": "petit"
+     "fr": "petit",
+     "sv": "liten"
     },
     {
      "pi": "thūlaṃ",
@@ -7835,7 +8286,8 @@
      "vi": "lớn",
      "sw": "kikubwa",
      "es": "grande",
-     "fr": "grand"
+     "fr": "grand",
+     "sv": "stor"
     },
     {
      "pi": "subhāsubhaṃ",
@@ -7851,7 +8303,8 @@
      "vi": "đẹp hay xấu",
      "sw": "kizuri au kibaya",
      "es": "bello o no",
-     "fr": "beau ou laid"
+     "fr": "beau ou laid",
+     "sv": "vackert eller fult"
     },
     {
      "pi": "loke",
@@ -7867,7 +8320,8 @@
      "vi": "ở đời",
      "sw": "katika dunia",
      "es": "en el mundo",
-     "fr": "dans le monde"
+     "fr": "dans le monde",
+     "sv": "i världen"
     },
     {
      "pi": "adinnaṃ",
@@ -7883,7 +8337,8 @@
      "vi": "của không cho",
      "sw": "kisichotolewa",
      "es": "lo que no le han dado",
-     "fr": "ce qui ne lui est pas donné"
+     "fr": "ce qui ne lui est pas donné",
+     "sv": "det som inte är givet"
     },
     {
      "pi": "na",
@@ -7899,7 +8354,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "ādiyati",
@@ -7915,7 +8371,8 @@
      "vi": "lấy",
      "sw": "huchukua",
      "es": "toma",
-     "fr": "prend"
+     "fr": "prend",
+     "sv": "tar"
     },
     {
      "pi": "taṃ",
@@ -7931,7 +8388,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -7947,7 +8405,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -7963,7 +8422,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -7979,7 +8439,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who here in the world does not take what is not given, long or short, small or large, fair or foul: him I call a brahmin.",
@@ -7996,7 +8457,8 @@
     "si": "දිගු හෝ කෙටි, කුඩා හෝ විශාල, ලස්සන හෝ අවලස්සන, නුදුන් කිසිවක් ලෝකයේ නොගන්නා – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai ở đời không lấy vật gì không được cho, dù dài hay ngắn, nhỏ hay lớn, đẹp hay xấu: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule asiyechukua duniani kitu chochote ambacho hakijatolewa, kirefu au kifupi, kidogo au kikubwa, kizuri au kibaya: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui ne prend rien en ce monde qui ne lui soit donné, long ou court, petit ou grand, beau ou laid : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui ne prend rien en ce monde qui ne lui soit donné, long ou court, petit ou grand, beau ou laid : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som inte tar något i världen som inte är givet, vare sig långt eller kort, litet eller stort, vackert eller fult – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -8009,7 +8471,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -8028,7 +8491,8 @@
     "si": "dhammapada/si_dhp_409.mp3",
     "vi": "dhammapada/vi_dhp_409.mp3",
     "sw": "dhammapada/sw_dhp_409.mp3",
-    "fr": "dhammapada/fr_dhp_409.mp3"
+    "fr": "dhammapada/fr_dhp_409.mp3",
+    "sv": "dhammapada/sv_dhp_409.mp3"
    },
    "verified": false
   },
@@ -8070,7 +8534,8 @@
      "vi": "mong cầu",
      "sw": "tamaa",
      "es": "el anhelo",
-     "fr": "le désir"
+     "fr": "le désir",
+     "sv": "önskningar, längtan"
     },
     {
      "pi": "yassa",
@@ -8086,7 +8551,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye ndani yake",
      "es": "en quien",
-     "fr": "en qui"
+     "fr": "en qui",
+     "sv": "hos vilken"
     },
     {
      "pi": "na",
@@ -8102,7 +8568,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "vijjanti",
@@ -8118,7 +8585,8 @@
      "vi": "có",
      "sw": "hupatikana, kuna",
      "es": "hay",
-     "fr": "il y a"
+     "fr": "il y a",
+     "sv": "finns"
     },
     {
      "pi": "asmiṃ",
@@ -8134,7 +8602,8 @@
      "vi": "trong (đời) này",
      "sw": "katika hii",
      "es": "en este",
-     "fr": "en ce"
+     "fr": "en ce",
+     "sv": "i denna"
     },
     {
      "pi": "loke",
@@ -8150,7 +8619,8 @@
      "vi": "thế gian, đời",
      "sw": "dunia, ulimwengu",
      "es": "el mundo",
-     "fr": "le monde"
+     "fr": "le monde",
+     "sv": "värld"
     },
     {
      "pi": "paramhi",
@@ -8166,7 +8636,8 @@
      "vi": "ở đời sau",
      "sw": "katika ile ijayo",
      "es": "en el próximo",
-     "fr": "dans l’autre"
+     "fr": "dans l’autre",
+     "sv": "i nästa"
     },
     {
      "pi": "ca",
@@ -8182,7 +8653,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "nirāsāsaṃ",
@@ -8198,7 +8670,8 @@
      "vi": "không còn khao khát",
      "sw": "huru kutoka kwa tamaa",
      "es": "libre de anhelo",
-     "fr": "libre de désir"
+     "fr": "libre de désir",
+     "sv": "fri från längtan"
     },
     {
      "pi": "visaṃyuttaṃ",
@@ -8214,7 +8687,8 @@
      "vi": "không trói buộc",
      "sw": "asiyefungwa",
      "es": "desatado",
-     "fr": "délié"
+     "fr": "délié",
+     "sv": "obunden"
     },
     {
      "pi": "taṃ",
@@ -8230,7 +8704,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -8246,7 +8721,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -8262,7 +8738,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -8278,7 +8755,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One in whom desires are not found, for this world or the next, desireless, unfettered: him I call a brahmin.",
@@ -8295,7 +8773,8 @@
     "si": "මෙලොව ගැන හෝ පරලොව ගැන හෝ ආශාවක් නැති, ආශාවෙන් තොර, බැඳීම්වලින් මිදුණු – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không còn mong cầu đời này hay đời sau, không còn khao khát, không còn trói buộc: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule asiye na tamaa ya dunia hii wala ya ile ijayo, aliye huru kutoka kwa tamaa na asiyefungwa: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui n’a de désir ni pour ce monde ni pour l’autre, qui est libre de désir et délié : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui n’a de désir ni pour ce monde ni pour l’autre, qui est libre de désir et délié : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som inte har någon längtan efter denna värld eller nästa, som är fri från längtan och obunden – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -8308,7 +8787,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -8327,7 +8807,8 @@
     "si": "dhammapada/si_dhp_410.mp3",
     "vi": "dhammapada/vi_dhp_410.mp3",
     "sw": "dhammapada/sw_dhp_410.mp3",
-    "fr": "dhammapada/fr_dhp_410.mp3"
+    "fr": "dhammapada/fr_dhp_410.mp3",
+    "sv": "dhammapada/sv_dhp_410.mp3"
    },
    "verified": false
   },
@@ -8364,7 +8845,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye ndani yake",
      "es": "en quien",
-     "fr": "en qui"
+     "fr": "en qui",
+     "sv": "hos vilken"
     },
     {
      "pi": "ālayā",
@@ -8380,7 +8862,8 @@
      "vi": "luyến ái",
      "sw": "kushikamana",
      "es": "los apegos",
-     "fr": "les attachements"
+     "fr": "les attachements",
+     "sv": "sådant man fäster sig vid"
     },
     {
      "pi": "na",
@@ -8396,7 +8879,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "vijjanti",
@@ -8412,7 +8896,8 @@
      "vi": "có",
      "sw": "hupatikana, kuna",
      "es": "hay",
-     "fr": "il y a"
+     "fr": "il y a",
+     "sv": "finns"
     },
     {
      "pi": "aññāya",
@@ -8428,7 +8913,8 @@
      "vi": "nhờ hiểu biết",
      "sw": "kwa ufahamu",
      "es": "por la comprensión",
-     "fr": "par la compréhension"
+     "fr": "par la compréhension",
+     "sv": "genom förståelse"
     },
     {
      "pi": "akathaṅkathī",
@@ -8444,7 +8930,8 @@
      "vi": "dứt mọi nghi ngờ",
      "sw": "huru kutoka kwa shaka",
      "es": "libre de duda",
-     "fr": "libre de doute"
+     "fr": "libre de doute",
+     "sv": "fri från tvivel"
     },
     {
      "pi": "amatogadhaṃ",
@@ -8460,7 +8947,8 @@
      "vi": "đã thể nhập vào bất tử",
      "sw": "aliyezama katika hali ya kutokufa",
      "es": "que se ha sumergido en lo inmortal",
-     "fr": "qui a plongé dans l’Immortel"
+     "fr": "qui a plongé dans l’Immortel",
+     "sv": "djupet av det dödlösa"
     },
     {
      "pi": "anuppattaṃ",
@@ -8476,7 +8964,8 @@
      "vi": "đã đạt",
      "sw": "amefikia",
      "es": "que ha alcanzado",
-     "fr": "parvenu à"
+     "fr": "parvenu à",
+     "sv": "som har nått"
     },
     {
      "pi": "taṃ",
@@ -8492,7 +8981,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -8508,7 +8998,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -8524,7 +9015,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -8540,7 +9032,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One in whom attachments are not found, who through knowing is free from doubt, who has attained the plunge into the deathless: him I call a brahmin.",
@@ -8557,7 +9050,8 @@
     "si": "ඇල්මක් නැති, අවබෝධයෙන් සැකයෙන් තොර වූ, අමෘතයට (නිවනට) බැස ගත් – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không còn luyến ái, nhờ hiểu biết mà dứt mọi nghi ngờ, đã thể nhập vào bất tử: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule asiye na kushikamana, ambaye kwa ufahamu yuko huru kutoka kwa shaka na amezama katika hali ya kutokufa: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui n’a pas d’attachements, qui, par la compréhension, est libre de doute et a plongé dans l’Immortel : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui n’a pas d’attachements, qui, par la compréhension, est libre de doute et a plongé dans l’Immortel : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som inte fäster sig vid något, som genom förståelse är fri från tvivel och har nått djupt in i det dödlösa – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -8570,7 +9064,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -8589,7 +9084,8 @@
     "si": "dhammapada/si_dhp_411.mp3",
     "vi": "dhammapada/vi_dhp_411.mp3",
     "sw": "dhammapada/sw_dhp_411.mp3",
-    "fr": "dhammapada/fr_dhp_411.mp3"
+    "fr": "dhammapada/fr_dhp_411.mp3",
+    "sv": "dhammapada/sv_dhp_411.mp3"
    },
    "verified": false
   },
@@ -8626,7 +9122,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "idha",
@@ -8642,7 +9139,8 @@
      "vi": "ở đây",
      "sw": "hapa",
      "es": "aquí",
-     "fr": "ici"
+     "fr": "ici",
+     "sv": "här"
     },
     {
      "pi": "puññaṃ",
@@ -8659,7 +9157,8 @@
      "vi": "phước đức",
      "sw": "wema",
      "es": "el mérito",
-     "fr": "le mérite"
+     "fr": "le mérite",
+     "sv": "förtjänst"
     },
     {
      "pi": "ca",
@@ -8675,7 +9174,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "pāpaṃ",
@@ -8692,7 +9192,8 @@
      "vi": "ác",
      "sw": "ovu, mabaya",
      "es": "malo, el mal",
-     "fr": "mauvais, le mal"
+     "fr": "mauvais, le mal",
+     "sv": "ont"
     },
     {
      "pi": "ca",
@@ -8708,7 +9209,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "ubho",
@@ -8724,7 +9226,8 @@
      "vi": "cả hai",
      "sw": "wote wawili, zote mbili",
      "es": "ambos",
-     "fr": "les deux"
+     "fr": "les deux",
+     "sv": "båda"
     },
     {
      "pi": "saṅgaṃ",
@@ -8740,7 +9243,8 @@
      "vi": "sự vướng mắc",
      "sw": "kushikamana",
      "es": "el apego",
-     "fr": "l’attachement"
+     "fr": "l’attachement",
+     "sv": "bundenhet"
     },
     {
      "pi": "upaccagā",
@@ -8756,7 +9260,8 @@
      "vi": "đã vượt qua",
      "sw": "amevuka",
      "es": "ha ido más allá",
-     "fr": "est allé au-delà"
+     "fr": "est allé au-delà",
+     "sv": "har gått bortom"
     },
     {
      "pi": "asokaṃ",
@@ -8772,7 +9277,8 @@
      "vi": "không sầu muộn",
      "sw": "huru kutoka kwa huzuni",
      "es": "libre de pena",
-     "fr": "libre de chagrin"
+     "fr": "libre de chagrin",
+     "sv": "fri från sorg"
     },
     {
      "pi": "virajaṃ",
@@ -8788,7 +9294,8 @@
      "vi": "không còn vết nhơ",
      "sw": "bila doa",
      "es": "sin mancha",
-     "fr": "sans souillure"
+     "fr": "sans souillure",
+     "sv": "fläckfri"
     },
     {
      "pi": "suddhaṃ",
@@ -8804,7 +9311,8 @@
      "vi": "trong sạch",
      "sw": "safi",
      "es": "puro",
-     "fr": "pur"
+     "fr": "pur",
+     "sv": "ren"
     },
     {
      "pi": "taṃ",
@@ -8820,7 +9328,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -8836,7 +9345,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -8852,7 +9362,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -8868,7 +9379,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who here has gone beyond attachment to both merit and evil, sorrowless, stainless, pure: him I call a brahmin.",
@@ -8885,7 +9397,8 @@
     "si": "මෙහිදී පින හා පව යන දෙකටම ඇති ඇල්ම ඉක්මවා ගිය, ශෝකයෙන් තොර, කිලුටු නැති, පිරිසිදු – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai ở đời này đã vượt qua sự dính mắc vào cả phước lẫn tội, không sầu muộn, không cấu uế, thanh tịnh: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule ambaye hapa amevuka kushikamana na mema na mabaya, aliye huru kutoka kwa huzuni, asiye na waa na safi: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui ici-bas est allé au-delà de l’attachement au bien comme au mal, libre de chagrin, sans tache et pur : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui ici-bas est allé au-delà de l’attachement au bien comme au mal, libre de chagrin, sans tache et pur : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som här har gått bortom bundenheten vid både gott och ont, som är fri från sorg, fläckfri och ren – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -8898,7 +9411,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -8917,7 +9431,8 @@
     "si": "dhammapada/si_dhp_412.mp3",
     "vi": "dhammapada/vi_dhp_412.mp3",
     "sw": "dhammapada/sw_dhp_412.mp3",
-    "fr": "dhammapada/fr_dhp_412.mp3"
+    "fr": "dhammapada/fr_dhp_412.mp3",
+    "sv": "dhammapada/sv_dhp_412.mp3"
    },
    "verified": false
   },
@@ -8954,7 +9469,8 @@
      "vi": "vầng trăng",
      "sw": "mwezi",
      "es": "la luna",
-     "fr": "la lune"
+     "fr": "la lune",
+     "sv": "månen"
     },
     {
      "pi": "va",
@@ -8970,7 +9486,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "vimalaṃ",
@@ -8986,7 +9503,8 @@
      "vi": "không tì vết",
      "sw": "asiye na doa",
      "es": "inmaculado",
-     "fr": "sans tache"
+     "fr": "sans tache",
+     "sv": "fläckfri"
     },
     {
      "pi": "suddhaṃ",
@@ -9002,7 +9520,8 @@
      "vi": "trong sạch",
      "sw": "safi",
      "es": "puro",
-     "fr": "pur"
+     "fr": "pur",
+     "sv": "ren"
     },
     {
      "pi": "vippasannaṃ",
@@ -9018,7 +9537,8 @@
      "vi": "trong lặng",
      "sw": "safi",
      "es": "claro",
-     "fr": "clair"
+     "fr": "clair",
+     "sv": "klar"
     },
     {
      "pi": "anāvilaṃ",
@@ -9034,7 +9554,8 @@
      "vi": "tĩnh lặng",
      "sw": "mtulivu",
      "es": "sereno",
-     "fr": "serein"
+     "fr": "serein",
+     "sv": "stilla, utan grums"
     },
     {
      "pi": "nandībhavaparikkhīṇaṃ",
@@ -9050,7 +9571,8 @@
      "vi": "đã dứt hết niềm vui thích trong sự hiện hữu",
      "sw": "ambaye furaha ya kuwepo imekwisha ndani yake",
      "es": "en quien se ha agotado el deleite en la existencia",
-     "fr": "en qui le plaisir d’exister est épuisé"
+     "fr": "en qui le plaisir d’exister est épuisé",
+     "sv": "hos vilken lusten till tillvaro är slut"
     },
     {
      "pi": "taṃ",
@@ -9066,7 +9588,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -9082,7 +9605,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -9098,7 +9622,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -9114,7 +9639,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Like the moon, spotless, pure, clear, undisturbed, in whom delight in existence is exhausted: him I call a brahmin.",
@@ -9131,7 +9657,8 @@
     "si": "සඳ මෙන් නිකැළැල්, පිරිසිදු, පැහැදිලි, නොකැළඹුණු, භවයෙහි ඇල්ම ක්ෂය වූ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai như vầng trăng không tì vết, trong sạch, trong sáng, tĩnh lặng, đã dứt hết niềm vui thích trong sự hiện hữu: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule asiye na doa kama mwezi, safi, angavu na mtulivu, ambaye furaha ya kuwepo imekwisha ndani yake: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui est sans tache comme la lune, pur, clair et serein, en qui le plaisir d’exister est épuisé : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui est sans tache comme la lune, pur, clair et serein, en qui le plaisir d’exister est épuisé : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som är fläckfri som månen, ren, klar och stilla, hos vilken lusten till tillvaro är slut – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -9144,7 +9671,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -9163,7 +9691,8 @@
     "si": "dhammapada/si_dhp_413.mp3",
     "vi": "dhammapada/vi_dhp_413.mp3",
     "sw": "dhammapada/sw_dhp_413.mp3",
-    "fr": "dhammapada/fr_dhp_413.mp3"
+    "fr": "dhammapada/fr_dhp_413.mp3",
+    "sv": "dhammapada/sv_dhp_413.mp3"
    },
    "verified": false
   },
@@ -9210,7 +9739,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "imaṃ",
@@ -9226,7 +9756,8 @@
      "vi": "này, điều này",
      "sw": "hii, hili, huyu",
      "es": "esto, este",
-     "fr": "ceci, ce"
+     "fr": "ceci, ce",
+     "sv": "detta"
     },
     {
      "pi": "palipathaṃ",
@@ -9242,7 +9773,8 @@
      "vi": "con đường lầy lội",
      "sw": "njia yenye matope",
      "es": "el camino fangoso",
-     "fr": "le chemin boueux"
+     "fr": "le chemin boueux",
+     "sv": "lerig väg"
     },
     {
      "pi": "duggaṃ",
@@ -9258,7 +9790,8 @@
      "vi": "hiểm trở",
      "sw": "ngumu",
      "es": "difícil",
-     "fr": "difficile"
+     "fr": "difficile",
+     "sv": "svår"
     },
     {
      "pi": "saṃsāraṃ",
@@ -9274,7 +9807,8 @@
      "vi": "luân hồi",
      "sw": "saṃsāra",
      "es": "el saṃsāra",
-     "fr": "le saṃsāra"
+     "fr": "le saṃsāra",
+     "sv": "saṃsāra"
     },
     {
      "pi": "mohaṃ",
@@ -9291,7 +9825,8 @@
      "vi": "si",
      "sw": "ujinga",
      "es": "la confusión",
-     "fr": "l’égarement"
+     "fr": "l’égarement",
+     "sv": "villfarelse"
     },
     {
      "pi": "accagā",
@@ -9307,7 +9842,8 @@
      "vi": "đã vượt qua",
      "sw": "aliyepita",
      "es": "ha dejado atrás",
-     "fr": "a franchi"
+     "fr": "a franchi",
+     "sv": "har tagit sig förbi"
     },
     {
      "pi": "tiṇṇo",
@@ -9323,7 +9859,8 @@
      "vi": "đã sang được bờ bên kia",
      "sw": "aliyevuka",
      "es": "ha cruzado",
-     "fr": "a traversé"
+     "fr": "a traversé",
+     "sv": "som har kommit över"
     },
     {
      "pi": "pāragato",
@@ -9339,7 +9876,8 @@
      "vi": "đã sang bờ bên kia",
      "sw": "aliyevuka hadi ng’ambo",
      "es": "habiendo ido más allá (a la otra orilla)",
-     "fr": "parvenu au-delà (sur l’autre rive)"
+     "fr": "parvenu au-delà (sur l’autre rive)",
+     "sv": "som har nått den andra stranden"
     },
     {
      "pi": "jhāyī",
@@ -9355,7 +9893,8 @@
      "vi": "thiền định",
      "sw": "wakitafakari, anayetafakari",
      "es": "meditando",
-     "fr": "méditant"
+     "fr": "méditant",
+     "sv": "mediterande"
     },
     {
      "pi": "anejo",
@@ -9371,7 +9910,8 @@
      "vi": "bất động",
      "sw": "asiyetikisika",
      "es": "inconmovible",
-     "fr": "inébranlable"
+     "fr": "inébranlable",
+     "sv": "orubblig"
     },
     {
      "pi": "akathaṅkathī",
@@ -9387,7 +9927,8 @@
      "vi": "dứt mọi nghi ngờ",
      "sw": "huru kutoka kwa shaka",
      "es": "libre de duda",
-     "fr": "libre de doute"
+     "fr": "libre de doute",
+     "sv": "fri från tvivel"
     },
     {
      "pi": "anupādāya",
@@ -9403,7 +9944,8 @@
      "vi": "không chấp thủ",
      "sw": "bila kushikamana",
      "es": "sin aferrarse",
-     "fr": "sans s’attacher"
+     "fr": "sans s’attacher",
+     "sv": "utan att klamra sig fast"
     },
     {
      "pi": "nibbuto",
@@ -9419,7 +9961,8 @@
      "vi": "đã tịch tịnh",
      "sw": "wenye amani (waliotulia)",
      "es": "en paz (apagados)",
-     "fr": "apaisés (éteints)"
+     "fr": "apaisés (éteints)",
+     "sv": "fridfull, utslocknad"
     },
     {
      "pi": "taṃ",
@@ -9435,7 +9978,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -9451,7 +9995,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -9467,7 +10012,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -9483,7 +10029,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who has passed beyond this miry road, this difficult (path), saṃsāra, delusion; who has crossed over, gone to the far shore, meditating, unmoving, free from doubt, quenched without clinging: him I call a brahmin.",
@@ -9500,7 +10047,8 @@
     "si": "සසර හා මෝහය නම් වූ මේ දුෂ්කර, මඩ සහිත මඟ ඉක්මවා, එතෙර වී පරතෙරට පැමිණි, භාවනා කරන, නොසැලෙන, සැකයෙන් තොර, සංසුන්, කිසිවකට නොඇලෙන – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai đã vượt qua con đường lầy lội, hiểm trở này, là luân hồi và si mê, đã sang được bờ bên kia, thiền định, bất động, không nghi ngờ, không chấp thủ mà tịch tịnh: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliyepita njia hii ngumu yenye matope ya saṃsāra na ujinga, aliyevuka na kufikia ng’ambo ya pili, anayetafakari, asiyetikisika, asiye na shaka, mwenye amani na asiyeshikamana na chochote: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui a franchi ce chemin difficile et boueux du saṃsāra et de l’égarement, qui a traversé et atteint l’autre rive, méditant, inébranlable, libre de doute, apaisé et ne s’attachant à rien : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui a franchi ce chemin difficile et boueux du saṃsāra et de l’égarement, qui a traversé et atteint l’autre rive, méditant, inébranlable, libre de doute, apaisé et ne s’attachant à rien : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som har tagit sig förbi denna svåra, leriga väg, saṃsāra och villfarelse, som har kommit över och nått den andra stranden, mediterande, orubblig, utan tvivel, fridfull och utan att klamra sig fast vid något – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -9513,7 +10061,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -9532,7 +10081,8 @@
     "si": "dhammapada/si_dhp_414.mp3",
     "vi": "dhammapada/vi_dhp_414.mp3",
     "sw": "dhammapada/sw_dhp_414.mp3",
-    "fr": "dhammapada/fr_dhp_414.mp3"
+    "fr": "dhammapada/fr_dhp_414.mp3",
+    "sv": "dhammapada/sv_dhp_414.mp3"
    },
    "verified": false
   },
@@ -9578,7 +10128,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "idha",
@@ -9594,7 +10145,8 @@
      "vi": "ở đây",
      "sw": "hapa",
      "es": "aquí",
-     "fr": "ici"
+     "fr": "ici",
+     "sv": "här"
     },
     {
      "pi": "kāme",
@@ -9611,7 +10163,8 @@
      "vi": "các dục",
      "sw": "tamaa za hisia",
      "es": "los deseos sensuales",
-     "fr": "les désirs sensuels"
+     "fr": "les désirs sensuels",
+     "sv": "sinnliga begär"
     },
     {
      "pi": "pahantvāna",
@@ -9627,7 +10180,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "anāgāro",
@@ -9643,7 +10197,8 @@
      "vi": "không nhà",
      "sw": "bila nyumba",
      "es": "sin hogar",
-     "fr": "sans foyer"
+     "fr": "sans foyer",
+     "sv": "hemlös"
     },
     {
      "pi": "paribbaje",
@@ -9659,7 +10214,8 @@
      "vi": "sống đời xuất gia",
      "sw": "kutangatanga",
      "es": "va (sin hogar)",
-     "fr": "va (sans foyer)"
+     "fr": "va (sans foyer)",
+     "sv": "skulle vandra ut"
     },
     {
      "pi": "kāmabhavaparikkhīṇaṃ",
@@ -9675,7 +10231,8 @@
      "vi": "đã dứt hết dục và hữu",
      "sw": "ambaye tamaa za hisia na kuwepo vimekwisha ndani yake",
      "es": "en quien se han agotado el deseo sensual y el devenir",
-     "fr": "en qui le désir sensuel et l’existence sont épuisés"
+     "fr": "en qui le désir sensuel et l’existence sont épuisés",
+     "sv": "hos vilken sinnligt begär och tillvaro är slut"
     },
     {
      "pi": "taṃ",
@@ -9691,7 +10248,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -9707,7 +10265,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -9723,7 +10282,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -9739,7 +10299,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who here, having abandoned sensual desires, would wander forth homeless, in whom sensual desire and existence are exhausted: him I call a brahmin.",
@@ -9756,7 +10317,8 @@
     "si": "මෙහිදී කාමය අත්හැර නිවසක් නැතිව පැවිදි වූ, කාමය හා භවය ක්ෂය වූ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai ở đời này đã từ bỏ các dục, sống đời không nhà, đã dứt hết dục và hữu: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule ambaye hapa ameacha tamaa za hisia na kutangatanga bila nyumba, ambaye tamaa za hisia na kuwepo vimekwisha ndani yake: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui ici-bas a abandonné le désir sensuel et va sans foyer, en qui le désir sensuel et l’existence sont épuisés : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui ici-bas a abandonné le désir sensuel et va sans foyer, en qui le désir sensuel et l’existence sont épuisés : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som här har lämnat det sinnliga begäret och vandrar hemlös, hos vilken sinnligt begär och tillvaro är slut – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -9769,7 +10331,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -9788,7 +10351,8 @@
     "si": "dhammapada/si_dhp_415.mp3",
     "vi": "dhammapada/vi_dhp_415.mp3",
     "sw": "dhammapada/sw_dhp_415.mp3",
-    "fr": "dhammapada/fr_dhp_415.mp3"
+    "fr": "dhammapada/fr_dhp_415.mp3",
+    "sv": "dhammapada/sv_dhp_415.mp3"
    },
    "verified": false
   },
@@ -9825,7 +10389,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "idha",
@@ -9841,7 +10406,8 @@
      "vi": "ở đây",
      "sw": "hapa",
      "es": "aquí",
-     "fr": "ici"
+     "fr": "ici",
+     "sv": "här"
     },
     {
      "pi": "taṇhaṃ",
@@ -9857,7 +10423,8 @@
      "vi": "ái dục",
      "sw": "tamaa",
      "es": "el ansia",
-     "fr": "la soif"
+     "fr": "la soif",
+     "sv": "törst"
     },
     {
      "pi": "pahantvāna",
@@ -9873,7 +10440,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "anāgāro",
@@ -9889,7 +10457,8 @@
      "vi": "không nhà",
      "sw": "bila nyumba",
      "es": "sin hogar",
-     "fr": "sans foyer"
+     "fr": "sans foyer",
+     "sv": "hemlös"
     },
     {
      "pi": "paribbaje",
@@ -9905,7 +10474,8 @@
      "vi": "sống đời xuất gia",
      "sw": "kutangatanga",
      "es": "va (sin hogar)",
-     "fr": "va (sans foyer)"
+     "fr": "va (sans foyer)",
+     "sv": "skulle vandra ut"
     },
     {
      "pi": "taṇhābhavaparikkhīṇaṃ",
@@ -9921,7 +10491,8 @@
      "vi": "đã dứt hết ái dục và hữu",
      "sw": "ambaye kiu ya tamaa na kuwepo vimekwisha ndani yake",
      "es": "en quien se han agotado el ansia y el devenir",
-     "fr": "en qui la soif et l’existence sont épuisées"
+     "fr": "en qui la soif et l’existence sont épuisées",
+     "sv": "hos vilken törst och tillvaro är slut"
     },
     {
      "pi": "taṃ",
@@ -9937,7 +10508,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -9953,7 +10525,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -9969,7 +10542,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -9985,7 +10559,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who here, having abandoned craving, would wander forth homeless, in whom craving and existence are exhausted: him I call a brahmin.",
@@ -10002,7 +10577,8 @@
     "si": "මෙහිදී තණ්හාව අත්හැර නිවසක් නැතිව පැවිදි වූ, තණ්හාව හා භවය ක්ෂය වූ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai ở đời này đã từ bỏ ái dục, sống đời không nhà, đã dứt hết ái dục và hữu: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule ambaye hapa ameacha kiu ya tamaa na kutangatanga bila nyumba, ambaye kiu ya tamaa na kuwepo vimekwisha ndani yake: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui ici-bas a abandonné la soif et va sans foyer, en qui la soif et l’existence sont épuisées : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui ici-bas a abandonné la soif et va sans foyer, en qui la soif et l’existence sont épuisées : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som här har lämnat törsten och vandrar hemlös, hos vilken törst och tillvaro är slut – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -10015,7 +10591,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -10034,7 +10611,8 @@
     "si": "dhammapada/si_dhp_416.mp3",
     "vi": "dhammapada/vi_dhp_416.mp3",
     "sw": "dhammapada/sw_dhp_416.mp3",
-    "fr": "dhammapada/fr_dhp_416.mp3"
+    "fr": "dhammapada/fr_dhp_416.mp3",
+    "sv": "dhammapada/sv_dhp_416.mp3"
    },
    "verified": false
   },
@@ -10071,7 +10649,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "mānusakaṃ",
@@ -10087,7 +10666,8 @@
      "vi": "của loài người",
      "sw": "wa kibinadamu",
      "es": "humanas",
-     "fr": "humains"
+     "fr": "humains",
+     "sv": "mänsklig"
     },
     {
      "pi": "yogaṃ",
@@ -10103,7 +10683,8 @@
      "vi": "trói buộc",
      "sw": "kifungo",
      "es": "la atadura",
-     "fr": "le lien"
+     "fr": "le lien",
+     "sv": "band"
     },
     {
      "pi": "dibbaṃ",
@@ -10119,7 +10700,8 @@
      "vi": "của cõi trời",
      "sw": "wa miungu",
      "es": "celestiales",
-     "fr": "célestes"
+     "fr": "célestes",
+     "sv": "himmelsk"
     },
     {
      "pi": "yogaṃ",
@@ -10135,7 +10717,8 @@
      "vi": "trói buộc",
      "sw": "kifungo",
      "es": "la atadura",
-     "fr": "le lien"
+     "fr": "le lien",
+     "sv": "band"
     },
     {
      "pi": "upaccagā",
@@ -10151,7 +10734,8 @@
      "vi": "đã vượt qua",
      "sw": "amevuka",
      "es": "ha ido más allá",
-     "fr": "est allé au-delà"
+     "fr": "est allé au-delà",
+     "sv": "har gått bortom"
     },
     {
      "pi": "sabbayogavisaṃyuttaṃ",
@@ -10167,7 +10751,8 @@
      "vi": "thoát khỏi mọi trói buộc",
      "sw": "huru kutoka kwa vifungo vyote",
      "es": "libre de toda atadura",
-     "fr": "libre de tous les liens"
+     "fr": "libre de tous les liens",
+     "sv": "fri från alla band"
     },
     {
      "pi": "taṃ",
@@ -10183,7 +10768,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -10199,7 +10785,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -10215,7 +10802,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -10231,7 +10819,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Having abandoned the human bond, one who has gone beyond the divine bond, freed from all bonds: him I call a brahmin.",
@@ -10248,7 +10837,8 @@
     "si": "මිනිස් බැඳීම් අත්හැර, දිව්‍ය බැඳීම් ද ඉක්මවා ගිය, සියලු බැඳීම්වලින් මිදුණු – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai đã từ bỏ trói buộc của loài người, vượt qua trói buộc của cõi trời, thoát khỏi mọi trói buộc: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliyeacha vifungo vya kibinadamu na kuvuka vifungo vya miungu, aliye huru kutoka kwa vifungo vyote: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui a laissé les liens humains et dépassé les liens célestes, libre de tous les liens : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui a laissé les liens humains et dépassé les liens célestes, libre de tous les liens : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som har lämnat de mänskliga banden och gått bortom de himmelska banden, fri från alla band – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -10261,7 +10851,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -10280,7 +10871,8 @@
     "si": "dhammapada/si_dhp_417.mp3",
     "vi": "dhammapada/vi_dhp_417.mp3",
     "sw": "dhammapada/sw_dhp_417.mp3",
-    "fr": "dhammapada/fr_dhp_417.mp3"
+    "fr": "dhammapada/fr_dhp_417.mp3",
+    "sv": "dhammapada/sv_dhp_417.mp3"
    },
    "verified": false
   },
@@ -10317,7 +10909,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "ratiṃ",
@@ -10333,7 +10926,8 @@
      "vi": "niềm vui",
      "sw": "furaha, hufurahia",
      "es": "el deleite",
-     "fr": "la joie, le plaisir"
+     "fr": "la joie, le plaisir",
+     "sv": "glädje"
     },
     {
      "pi": "ca",
@@ -10349,7 +10943,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "aratiṃ",
@@ -10365,7 +10960,8 @@
      "vi": "không ưa thích",
      "sw": "kutopenda",
      "es": "el disgusto",
-     "fr": "le déplaisir"
+     "fr": "le déplaisir",
+     "sv": "olust"
     },
     {
      "pi": "ca",
@@ -10381,7 +10977,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "sītibhūtaṃ",
@@ -10397,7 +10994,8 @@
      "vi": "mát mẻ",
      "sw": "aliyepoa",
      "es": "sereno (enfriado)",
-     "fr": "devenu frais (apaisé)"
+     "fr": "devenu frais (apaisé)",
+     "sv": "som har svalnat"
     },
     {
      "pi": "nirūpadhiṃ",
@@ -10413,7 +11011,8 @@
      "vi": "không còn y cứ tái sinh",
      "sw": "huru kutoka kwa kushikamana (bila msingi wa kuzaliwa upya)",
      "es": "libre de apego (sin base para renacer)",
-     "fr": "sans attachement (sans base pour renaître)"
+     "fr": "sans attachement (sans base pour renaître)",
+     "sv": "fri från bindningar"
     },
     {
      "pi": "sabbalokābhibhuṃ",
@@ -10429,7 +11028,8 @@
      "vi": "đã chiến thắng toàn thế gian",
      "sw": "aliyeshinda ulimwengu wote",
      "es": "que ha vencido al mundo entero",
-     "fr": "qui a vaincu le monde entier"
+     "fr": "qui a vaincu le monde entier",
+     "sv": "som har övervunnit hela världen"
     },
     {
      "pi": "vīraṃ",
@@ -10445,7 +11045,8 @@
      "vi": "bậc anh hùng",
      "sw": "shujaa",
      "es": "el héroe",
-     "fr": "le héros"
+     "fr": "le héros",
+     "sv": "hjälte"
     },
     {
      "pi": "taṃ",
@@ -10461,7 +11062,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -10477,7 +11079,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -10493,7 +11096,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -10509,7 +11113,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "Having abandoned delight and discontent, cooled, without substrate (of rebirth), the hero who has conquered all the world: him I call a brahmin.",
@@ -10526,7 +11131,8 @@
     "si": "ඇල්ම හා නොඇල්ම අත්හළ, සිසිල් වූ, උපධිවලින් තොර, මුළු ලෝකයම ජය ගත් වීරයා – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai đã từ bỏ ưa thích và không ưa thích, trở nên mát mẻ, không còn y cứ tái sinh, bậc anh hùng đã chiến thắng toàn thế gian: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule aliyeacha kupenda na kutopenda, aliyepoa na huru kutoka kwa kushikamana, shujaa aliyeshinda ulimwengu wote: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui a abandonné le plaisir et le déplaisir, devenu frais et sans attachement, le héros qui a vaincu le monde entier : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui a abandonné le plaisir et le déplaisir, devenu frais et sans attachement, le héros qui a vaincu le monde entier : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som har lämnat lust och olust, som har svalnat och är fri från bindningar, hjälten som har övervunnit hela världen – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -10539,7 +11145,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -10558,7 +11165,8 @@
     "si": "dhammapada/si_dhp_418.mp3",
     "vi": "dhammapada/vi_dhp_418.mp3",
     "sw": "dhammapada/sw_dhp_418.mp3",
-    "fr": "dhammapada/fr_dhp_418.mp3"
+    "fr": "dhammapada/fr_dhp_418.mp3",
+    "sv": "dhammapada/sv_dhp_418.mp3"
    },
    "verified": false
   },
@@ -10595,7 +11203,8 @@
      "vi": "sự chết",
      "sw": "kufa",
      "es": "la muerte",
-     "fr": "la mort"
+     "fr": "la mort",
+     "sv": "död, bortgång"
     },
     {
      "pi": "yo",
@@ -10611,7 +11220,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "vedi",
@@ -10627,7 +11237,8 @@
      "vi": "biết",
      "sw": "anajua",
      "es": "conoce",
-     "fr": "sait, connaît"
+     "fr": "sait, connaît",
+     "sv": "vet, förstår"
     },
     {
      "pi": "sattānaṃ",
@@ -10643,7 +11254,8 @@
      "vi": "của chúng sinh",
      "sw": "kwa viumbe",
      "es": "de los seres",
-     "fr": "des êtres"
+     "fr": "des êtres",
+     "sv": "varelsernas"
     },
     {
      "pi": "upapattiṃ",
@@ -10659,7 +11271,8 @@
      "vi": "tái sinh",
      "sw": "kuzaliwa upya",
      "es": "el renacimiento",
-     "fr": "la renaissance"
+     "fr": "la renaissance",
+     "sv": "återfödelse"
     },
     {
      "pi": "ca",
@@ -10675,7 +11288,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "sabbaso",
@@ -10691,7 +11305,8 @@
      "vi": "mọi mặt",
      "sw": "kikamilifu",
      "es": "plenamente",
-     "fr": "pleinement"
+     "fr": "pleinement",
+     "sv": "helt, på alla sätt"
     },
     {
      "pi": "asattaṃ",
@@ -10707,7 +11322,8 @@
      "vi": "không bám víu",
      "sw": "asiyeshikamana",
      "es": "que no se apega",
-     "fr": "détaché"
+     "fr": "détaché",
+     "sv": "obunden"
     },
     {
      "pi": "sugataṃ",
@@ -10723,7 +11339,8 @@
      "vi": "khéo đi (Thiện Thệ)",
      "sw": "aliyekwenda vizuri",
      "es": "bien ido",
-     "fr": "bien allé"
+     "fr": "bien allé",
+     "sv": "väl gången"
     },
     {
      "pi": "buddhaṃ",
@@ -10739,7 +11356,8 @@
      "vi": "đã giác ngộ",
      "sw": "ameamka",
      "es": "despierto",
-     "fr": "éveillé"
+     "fr": "éveillé",
+     "sv": "uppvaknad"
     },
     {
      "pi": "taṃ",
@@ -10755,7 +11373,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -10771,7 +11390,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -10787,7 +11407,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -10803,7 +11424,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who knows in every way the passing away and rebirth of beings, unattached, well-gone, awakened: him I call a brahmin.",
@@ -10820,7 +11442,8 @@
     "si": "සත්ත්වයන්ගේ චුතිය හා උපත සම්පූර්ණයෙන් දන්නා, නොඇලුණු, සුගත වූ, අවබෝධ කළ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai biết rõ mọi mặt sự chết và tái sinh của chúng sinh, không dính mắc, khéo đi, đã giác ngộ: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule anayejua kikamilifu kufa na kuzaliwa upya kwa viumbe, asiyeshikamana, aliyekwenda vizuri na ameamka: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui connaît pleinement la mort et la renaissance des êtres, sans attachement, bien allé et éveillé : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui connaît pleinement la mort et la renaissance des êtres, sans attachement, bien allé et éveillé : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som helt känner varelsernas död och återfödelse, som är obunden, väl gången och uppvaknad – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -10833,7 +11456,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -10852,7 +11476,8 @@
     "si": "dhammapada/si_dhp_419.mp3",
     "vi": "dhammapada/vi_dhp_419.mp3",
     "sw": "dhammapada/sw_dhp_419.mp3",
-    "fr": "dhammapada/fr_dhp_419.mp3"
+    "fr": "dhammapada/fr_dhp_419.mp3",
+    "sv": "dhammapada/sv_dhp_419.mp3"
    },
    "verified": false
   },
@@ -10889,7 +11514,8 @@
      "vi": "những ai mà",
      "sw": "ambao ... wao, ambaye ... wake",
      "es": "cuyo, cuya",
-     "fr": "dont"
+     "fr": "dont",
+     "sv": "vars"
     },
     {
      "pi": "gatiṃ",
@@ -10905,7 +11531,8 @@
      "vi": "cõi, nơi đến",
      "sw": "hali (ya kuzaliwa upya)",
      "es": "destino",
-     "fr": "destination"
+     "fr": "destination",
+     "sv": "väg, tillvaro efter döden"
     },
     {
      "pi": "na",
@@ -10921,7 +11548,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "jānanti",
@@ -10937,7 +11565,8 @@
      "vi": "hãy biết",
      "sw": "elewa, wanajua",
      "es": "entiende, saben",
-     "fr": "comprends, savent"
+     "fr": "comprends, savent",
+     "sv": "vet"
     },
     {
      "pi": "devā",
@@ -10953,7 +11582,8 @@
      "vi": "chư thiên",
      "sw": "miungu",
      "es": "dioses",
-     "fr": "dieux"
+     "fr": "dieux",
+     "sv": "gudar"
     },
     {
      "pi": "gandhabbamānusā",
@@ -10969,7 +11599,8 @@
      "vi": "Càn-thát-bà và loài người",
      "sw": "gandhabba na binadamu",
      "es": "los gandhabbas y los humanos",
-     "fr": "les musiciens célestes (gandhabbas) et les humains"
+     "fr": "les musiciens célestes (gandhabbas) et les humains",
+     "sv": "himmelska musikanter och människor"
     },
     {
      "pi": "khīṇāsavaṃ",
@@ -10985,7 +11616,8 @@
      "vi": "đã đoạn tận lậu hoặc",
      "sw": "ambaye machafu yake ya moyo yameangamizwa",
      "es": "cuyas impurezas están destruidas",
-     "fr": "dont les influx sont détruits"
+     "fr": "dont les influx sont détruits",
+     "sv": "vars flöden har sinat"
     },
     {
      "pi": "arahantaṃ",
@@ -11001,7 +11633,8 @@
      "vi": "bậc A-la-hán",
      "sw": "arahant",
      "es": "un arahant",
-     "fr": "l’arahant"
+     "fr": "l’arahant",
+     "sv": "arahanten"
     },
     {
      "pi": "taṃ",
@@ -11017,7 +11650,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -11033,7 +11667,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -11049,7 +11684,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -11065,7 +11701,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One whose destination gods, gandhabbas and humans do not know, the arahant whose taints are destroyed: him I call a brahmin.",
@@ -11082,7 +11719,8 @@
     "si": "දෙවියන්ට, ගන්ධර්වයන්ට හා මිනිසුන්ට යමෙකුගේ ගමනාන්තය නොදැනේ ද, ආස්‍රව ක්ෂය කළ ඒ රහතන් වහන්සේ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai mà chư thiên, Càn-thát-bà và loài người không biết được nơi đến, bậc A-la-hán đã đoạn tận lậu hoặc: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule ambaye mwisho wake haujulikani na miungu, gandhabba wala binadamu, arahant ambaye machafu yake ya moyo yameangamizwa: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui dont ni les dieux, ni les musiciens célestes, ni les humains ne connaissent la destination, l’arahant dont les influx sont détruits : celui-là, je l’appelle un brahmane."
+    "fr": "Celui dont ni les dieux, ni les musiciens célestes, ni les humains ne connaissent la destination, l’arahant dont les influx sont détruits : celui-là, je l’appelle un brahmane.",
+    "sv": "Den vars väg varken gudar, himmelska musikanter eller människor känner, en arahant vars flöden har sinat – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -11095,7 +11733,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -11114,7 +11753,8 @@
     "si": "dhammapada/si_dhp_420.mp3",
     "vi": "dhammapada/vi_dhp_420.mp3",
     "sw": "dhammapada/sw_dhp_420.mp3",
-    "fr": "dhammapada/fr_dhp_420.mp3"
+    "fr": "dhammapada/fr_dhp_420.mp3",
+    "sv": "dhammapada/sv_dhp_420.mp3"
    },
    "verified": false
   },
@@ -11151,7 +11791,8 @@
      "vi": "nơi người mà",
      "sw": "ambaye kwake",
      "es": "en quien, para quien",
-     "fr": "en qui, pour qui"
+     "fr": "en qui, pour qui",
+     "sv": "för vilken, för vilka"
     },
     {
      "pi": "pure",
@@ -11167,7 +11808,8 @@
      "vi": "trước kia",
      "sw": "yaliyopita (kabla)",
      "es": "en el pasado (antes)",
-     "fr": "dans le passé (avant)"
+     "fr": "dans le passé (avant)",
+     "sv": "före (i det förflutna)"
     },
     {
      "pi": "ca",
@@ -11183,7 +11825,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "pacchā",
@@ -11199,7 +11842,8 @@
      "vi": "tương lai",
      "sw": "yajayo (baadaye)",
      "es": "el futuro (después)",
-     "fr": "l’avenir (après)"
+     "fr": "l’avenir (après)",
+     "sv": "efter (i framtiden)"
     },
     {
      "pi": "ca",
@@ -11215,7 +11859,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "majjhe",
@@ -11231,7 +11876,8 @@
      "vi": "hiện tại",
      "sw": "yaliyopo sasa (katikati)",
      "es": "el presente (en medio)",
-     "fr": "le présent (au milieu)"
+     "fr": "le présent (au milieu)",
+     "sv": "mitt emellan (i nuet)"
     },
     {
      "pi": "ca",
@@ -11247,7 +11893,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "natthi",
@@ -11263,7 +11910,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "kiñcanaṃ",
@@ -11279,7 +11927,8 @@
      "vi": "điều gì (vướng bận)",
      "sw": "kitu chochote",
      "es": "nada",
-     "fr": "rien"
+     "fr": "rien",
+     "sv": "något"
     },
     {
      "pi": "akiñcanaṃ",
@@ -11295,7 +11944,8 @@
      "vi": "không còn gì vướng bận",
      "sw": "asiye na kitu",
      "es": "que nada tiene",
-     "fr": "qui n’a rien"
+     "fr": "qui n’a rien",
+     "sv": "som inget äger"
     },
     {
      "pi": "anādānaṃ",
@@ -11311,7 +11961,8 @@
      "vi": "không chấp thủ",
      "sw": "asiyeshikilia chochote",
      "es": "que a nada se aferra",
-     "fr": "qui ne saisit rien"
+     "fr": "qui ne saisit rien",
+     "sv": "utan att gripa efter något"
     },
     {
      "pi": "taṃ",
@@ -11327,7 +11978,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -11343,7 +11995,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -11359,7 +12012,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -11375,7 +12029,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One for whom there is nothing before, after, or in the middle, who has nothing, who does not grasp: him I call a brahmin.",
@@ -11392,7 +12047,8 @@
     "si": "අතීතයේ, අනාගතයේ හෝ වර්තමානයේ කිසිවක් නැති, කිසිවක් තමාගේ යැයි නැති, කිසිවක් අල්ලා නොගන්නා – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai không còn gì vướng bận trong quá khứ, tương lai và hiện tại, không có gì, không chấp thủ: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule asiye na kitu katika yaliyopita, yajayo au yaliyopo sasa, asiyemiliki kitu na asiyeshikilia chochote: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui n’a rien dans le passé, l’avenir ni le présent, qui ne possède rien et ne saisit rien : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui n’a rien dans le passé, l’avenir ni le présent, qui ne possède rien et ne saisit rien : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som inte har något i det förflutna, i framtiden eller i nuet, som inget äger och inget griper efter – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -11405,7 +12061,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -11424,7 +12081,8 @@
     "si": "dhammapada/si_dhp_421.mp3",
     "vi": "dhammapada/vi_dhp_421.mp3",
     "sw": "dhammapada/sw_dhp_421.mp3",
-    "fr": "dhammapada/fr_dhp_421.mp3"
+    "fr": "dhammapada/fr_dhp_421.mp3",
+    "sv": "dhammapada/sv_dhp_421.mp3"
    },
    "verified": false
   },
@@ -11466,7 +12124,8 @@
      "vi": "như ngưu vương",
      "sw": "fahali mtukufu",
      "es": "el toro",
-     "fr": "le taureau"
+     "fr": "le taureau",
+     "sv": "tjuren"
     },
     {
      "pi": "pavaraṃ",
@@ -11482,7 +12141,8 @@
      "vi": "tốt, cao quý",
      "sw": "bora",
      "es": "excelentes, mejor",
-     "fr": "excellents, mieux"
+     "fr": "excellents, mieux",
+     "sv": "utmärkt, ädel"
     },
     {
      "pi": "vīraṃ",
@@ -11498,7 +12158,8 @@
      "vi": "bậc anh hùng",
      "sw": "shujaa",
      "es": "el héroe",
-     "fr": "le héros"
+     "fr": "le héros",
+     "sv": "hjälte"
     },
     {
      "pi": "mahesiṃ",
@@ -11514,7 +12175,8 @@
      "vi": "đại hiền giả",
      "sw": "mjuzi mkuu",
      "es": "el gran sabio",
-     "fr": "le grand sage"
+     "fr": "le grand sage",
+     "sv": "den stora visa"
     },
     {
      "pi": "vijitāvinaṃ",
@@ -11530,7 +12192,8 @@
      "vi": "bậc chiến thắng",
      "sw": "mshindi",
      "es": "el vencedor",
-     "fr": "le vainqueur"
+     "fr": "le vainqueur",
+     "sv": "segraren"
     },
     {
      "pi": "anejaṃ",
@@ -11546,7 +12209,8 @@
      "vi": "bất động",
      "sw": "asiyetikisika",
      "es": "inconmovible",
-     "fr": "inébranlable"
+     "fr": "inébranlable",
+     "sv": "orubblig"
     },
     {
      "pi": "nhātakaṃ",
@@ -11562,7 +12226,8 @@
      "vi": "đã gột sạch",
      "sw": "aliyetakasika",
      "es": "purificado",
-     "fr": "le purifié"
+     "fr": "le purifié",
+     "sv": "renad"
     },
     {
      "pi": "buddhaṃ",
@@ -11578,7 +12243,8 @@
      "vi": "đã giác ngộ",
      "sw": "ameamka",
      "es": "despierto",
-     "fr": "éveillé"
+     "fr": "éveillé",
+     "sv": "uppvaknad"
     },
     {
      "pi": "taṃ",
@@ -11594,7 +12260,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -11610,7 +12277,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -11626,7 +12294,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -11642,7 +12311,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "The bull, the excellent, the hero, the great sage, the victor, the unmoving, the cleansed, the awakened: him I call a brahmin.",
@@ -11659,7 +12329,8 @@
     "si": "උතුම් වෘෂභයා වූ, වීරයා වූ, මහා ඍෂිවරයා වූ, ජයග්‍රාහකයා වූ, නොසැලෙන, කිලුටු සෝදා හළ, අවබෝධ කළ – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Bậc như ngưu vương, cao quý, anh hùng, đại hiền giả, bậc chiến thắng, bất động, đã gột sạch, đã giác ngộ: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Fahali mtukufu, shujaa, mjuzi mkuu, mshindi, asiyetikisika, aliyetakasika na aliyeamka: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Le noble taureau, le héros, le grand sage, le vainqueur, l’inébranlable, le purifié, l’éveillé : celui-là, je l’appelle un brahmane."
+    "fr": "Le noble taureau, le héros, le grand sage, le vainqueur, l’inébranlable, le purifié, l’éveillé : celui-là, je l’appelle un brahmane.",
+    "sv": "Den ädla tjuren, hjälten, den stora visa, segraren, den orubbliga, renade och uppvaknade – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -11672,7 +12343,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -11691,7 +12363,8 @@
     "si": "dhammapada/si_dhp_422.mp3",
     "vi": "dhammapada/vi_dhp_422.mp3",
     "sw": "dhammapada/sw_dhp_422.mp3",
-    "fr": "dhammapada/fr_dhp_422.mp3"
+    "fr": "dhammapada/fr_dhp_422.mp3",
+    "sv": "dhammapada/sv_dhp_422.mp3"
    },
    "verified": false
   },
@@ -11729,7 +12402,8 @@
      "vi": "các đời trước",
      "sw": "maisha ya zamani",
      "es": "sus vidas anteriores",
-     "fr": "ses vies antérieures"
+     "fr": "ses vies antérieures",
+     "sv": "tidigare liv"
     },
     {
      "pi": "yo",
@@ -11745,7 +12419,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "vedi",
@@ -11761,7 +12436,8 @@
      "vi": "biết",
      "sw": "anajua",
      "es": "conoce",
-     "fr": "sait, connaît"
+     "fr": "sait, connaît",
+     "sv": "vet, förstår"
     },
     {
      "pi": "saggāpāyaṃ",
@@ -11777,7 +12453,8 @@
      "vi": "cõi trời và cõi khổ",
      "sw": "ulimwengu wa furaha na ulimwengu wa mateso",
      "es": "el cielo y los estados de desdicha",
-     "fr": "le ciel et les états de malheur"
+     "fr": "le ciel et les états de malheur",
+     "sv": "himlen och de olyckliga världarna"
     },
     {
      "pi": "ca",
@@ -11793,7 +12470,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "passati",
@@ -11809,7 +12487,8 @@
      "vi": "thấy, gặp",
      "sw": "huona",
      "es": "ve, conoce",
-     "fr": "voit, connaît"
+     "fr": "voit, connaît",
+     "sv": "ser"
     },
     {
      "pi": "atho",
@@ -11825,7 +12504,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "jātikkhayaṃ",
@@ -11841,7 +12521,8 @@
      "vi": "sự chấm dứt tái sinh",
      "sw": "mwisho wa kuzaliwa",
      "es": "el fin del nacimiento",
-     "fr": "la fin des naissances"
+     "fr": "la fin des naissances",
+     "sv": "slutet på födelse"
     },
     {
      "pi": "patto",
@@ -11857,7 +12538,8 @@
      "vi": "đã đạt đến",
      "sw": "alifikia",
      "es": "llegó, alcanzado",
-     "fr": "parvint, atteint"
+     "fr": "parvint, atteint",
+     "sv": "som har nått"
     },
     {
      "pi": "abhiññāvosito",
@@ -11873,7 +12555,8 @@
      "vi": "viên mãn thắng trí",
      "sw": "aliyekamilika katika ujuzi wa juu",
      "es": "perfecto en el conocimiento superior",
-     "fr": "accompli dans la connaissance supérieure"
+     "fr": "accompli dans la connaissance supérieure",
+     "sv": "fulländad i högre kunskap"
     },
     {
      "pi": "muni",
@@ -11889,7 +12572,8 @@
      "vi": "bậc Mâu-ni (muni)",
      "sw": "muni (mjuzi)",
      "es": "sabio (muni)",
-     "fr": "un muni (sage)"
+     "fr": "un muni (sage)",
+     "sv": "en vis"
     },
     {
      "pi": "sabbavositavosānaṃ",
@@ -11905,7 +12589,8 @@
      "vi": "đã hoàn tất mọi điều cần hoàn tất",
      "sw": "aliyekamilisha yote yanayopaswa kukamilishwa",
      "es": "que ha completado todo lo que había que completar",
-     "fr": "qui a achevé tout ce qui était à achever"
+     "fr": "qui a achevé tout ce qui était à achever",
+     "sv": "som har fullbordat allt som ska fullbordas"
     },
     {
      "pi": "taṃ",
@@ -11921,7 +12606,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -11937,7 +12623,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "brūmi",
@@ -11953,7 +12640,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "brāhmaṇaṃ",
@@ -11969,7 +12657,8 @@
      "vi": "Bà-la-môn",
      "sw": "brāhmaṇa",
      "es": "un brahmán",
-     "fr": "un brahmane"
+     "fr": "un brahmane",
+     "sv": "en brahmin"
     }
    ],
    "en_literal": "One who knows his former lives, sees heaven and the states of woe, and has reached the end of birth, a sage perfected in higher knowledge, who has completed all that is to be completed: him I call a brahmin.",
@@ -11986,7 +12675,8 @@
     "si": "පෙර ජාති දන්නා, සුගතිය හා අපාය දකින, ජාතිය ක්ෂය කළ, විශිෂ්ට ඥානයෙන් සම්පූර්ණ වූ, නිම කළ යුතු සියල්ල නිම කළ මුනිවරයා – ඔහු මම බ්‍රාහ්මණයා යැයි කියමි.",
     "vi": "Ai biết được các đời trước, thấy cõi trời và cõi khổ, đã đạt đến sự chấm dứt tái sinh, bậc hiền giả viên mãn thắng trí, đã hoàn tất mọi điều cần hoàn tất: Người ấy ta gọi là Bà-la-môn.",
     "sw": "Yule anayejua maisha yake ya zamani, anayeona ulimwengu wa furaha na ulimwengu wa mateso, aliyefikia mwisho wa kuzaliwa, mjuzi aliyekamilika katika ujuzi wa juu, aliyekamilisha yote yanayopaswa kukamilishwa: huyo ndiye ninayemwita brāhmaṇa.",
-    "fr": "Celui qui connaît ses vies antérieures, qui voit le ciel et les états de malheur, qui a atteint la fin des naissances, le sage accompli dans la connaissance supérieure, qui a achevé tout ce qui était à achever : celui-là, je l’appelle un brahmane."
+    "fr": "Celui qui connaît ses vies antérieures, qui voit le ciel et les états de malheur, qui a atteint la fin des naissances, le sage accompli dans la connaissance supérieure, qui a achevé tout ce qui était à achever : celui-là, je l’appelle un brahmane.",
+    "sv": "Den som känner sina tidigare liv, som ser himlen och de olyckliga världarna, som har nått slutet på födelse, en vis som är fulländad i högre kunskap och har fullbordat allt som ska fullbordas – den kallar jag en brahmin."
    },
    "tr_status": {
     "en": "draft",
@@ -11999,7 +12689,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -12014,6 +12705,13 @@
      "type": "context",
      "text": "Hii ni mistari ya mwisho ya Dhammapada. Inamweleza Buddha na arahant: wamekamilisha njia yote na hawatazaliwa tena.",
      "basis": "msamiati wa mradi (glossary)",
+     "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "context",
+     "text": "Detta är Dhammapadas sista verser. De beskriver Buddha och arahanten, som har fullbordat hela vägen och inte föds på nytt.",
+     "basis": "projektets ordlista",
      "by": "draft"
     }
    ],
@@ -12033,7 +12731,8 @@
     "si": "dhammapada/si_dhp_423.mp3",
     "vi": "dhammapada/vi_dhp_423.mp3",
     "sw": "dhammapada/sw_dhp_423.mp3",
-    "fr": "dhammapada/fr_dhp_423.mp3"
+    "fr": "dhammapada/fr_dhp_423.mp3",
+    "sv": "dhammapada/sv_dhp_423.mp3"
    },
    "verified": false
   }

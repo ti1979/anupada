@@ -37,11 +37,13 @@ Work from the Pāli, the word-by-word gloss and the literal English. Do not copy
 Then put it into the data and look at the page:
 
 ```bash
-python3 scripts/apply_draft.py 1            # check only
-python3 scripts/apply_draft.py 1 --write
+python3 scripts/apply_draft.py 1 --lang id            # check only
+python3 scripts/apply_draft.py 1 --lang id --write
 python3 scripts/make_review.py 1
 python3 asr/web/serve.py
 ```
+
+Always give `--lang` with your language code. Without it, every language in the draft files is written again.
 
 You can translate a few verses at a time. "no draft" in the output only means that a verse is not in your file yet.
 

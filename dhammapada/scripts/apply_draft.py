@@ -3,6 +3,10 @@
 
   python3 scripts/apply_draft.py 1           # chapter 1, check only
   python3 scripts/apply_draft.py 1 --write
+  python3 scripts/apply_draft.py 1 --lang sv --write   # only this language
+
+Use --lang when adding a language: without it every draft file of the chapter is applied again, and the
+glosses are rebuilt from the drafts, which removes gloss translations and audio keys added later.
 
 A draft file holds TR = {verse: dict(<lang>='translation', notes_<lang>=[(type, text, basis)])};
 see docs/templates/ch01_xx.py. It may also hold D with a gloss, a literal version and notes; then the
@@ -16,10 +20,10 @@ from build_chapters import fold
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 ORDER = ['todo', 'draft', 'checked', 'reviewed', 'verified']
 
-def load_drafts(ch):
+def load_drafts(ch, only=None):
     """Collect D (gloss, literal version, notes) and TR (translations) from all draft files of a chapter."""
     D, TR = {}, {}
-    for f in sorted(glob.glob(os.path.join(ROOT, f'drafts/ch{ch:02d}_*.py'))):
+    for f in sorted(glob.glob(os.path.join(ROOT, f'drafts/ch{ch:02d}_{only or "*"}.py'))):
         g = {}
         exec(open(f, encoding='utf-8').read(), g)
         for vid, d in g.get('D', {}).items():
@@ -65,7 +69,10 @@ def check(v, gloss):
 
 def main():
     ch = int(sys.argv[1]); write = '--write' in sys.argv
-    D = load_drafts(ch)
+    only = sys.argv[sys.argv.index('--lang') + 1] if '--lang' in sys.argv else None
+    D = load_drafts(ch, only)
+    if only:   # keep nothing but this language's translation and notes
+        D = {k: {x: d[x] for x in (only, 'notes_' + only) if x in d} for k, d in D.items() if not k.startswith('_')}
     GIDX = load_glossary()
     langs = [l['code'] for l in json.load(open(os.path.join(ROOT, '..', 'languages.json'), encoding='utf-8'))['languages']]
     p = os.path.join(ROOT, f'data/chapters/dhp_ch{ch:02d}.json')

@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 8,
  "range": "100-115",
@@ -51,7 +51,8 @@
      "vi": "ngàn",
      "sw": "elfu",
      "es": "mil",
-     "fr": "mille"
+     "fr": "mille",
+     "sv": "tusen"
     },
     {
      "pi": "api",
@@ -67,7 +68,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "ce",
@@ -83,7 +85,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "vācā",
@@ -99,7 +102,8 @@
      "vi": "lời nói",
      "sw": "maneno",
      "es": "las palabras",
-     "fr": "les paroles"
+     "fr": "les paroles",
+     "sv": "ord, tal"
     },
     {
      "pi": "anatthapadasaṃhitā",
@@ -116,7 +120,8 @@
      "vi": "gồm những lời vô ích",
      "sw": "ya maneno yasiyo na faida",
      "es": "de palabras inútiles",
-     "fr": "de paroles inutiles"
+     "fr": "de paroles inutiles",
+     "sv": "gjort av ord utan mening"
     },
     {
      "pi": "ekaṃ",
@@ -132,7 +137,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "atthapadaṃ",
@@ -149,7 +155,8 @@
      "vi": "lời có ý nghĩa",
      "sw": "neno lenye maana",
      "es": "una palabra con sentido",
-     "fr": "une parole pleine de sens"
+     "fr": "une parole pleine de sens",
+     "sv": "meningsfullt ord"
     },
     {
      "pi": "seyyo",
@@ -165,7 +172,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "yaṃ",
@@ -181,7 +189,8 @@
      "vi": "mà, cái mà",
      "sw": "ambayo (amba-)",
      "es": "que, la cual",
-     "fr": "que, qui"
+     "fr": "que, qui",
+     "sv": "som, vilken"
     },
     {
      "pi": "sutvā",
@@ -197,7 +206,8 @@
      "vi": "khi nghe",
      "sw": "wakisikia, baada ya kusikia",
      "es": "al escuchar",
-     "fr": "en entendant"
+     "fr": "en entendant",
+     "sv": "efter att ha hört"
     },
     {
      "pi": "upasammati",
@@ -213,7 +223,8 @@
      "vi": "tâm được an tịnh",
      "sw": "mtu hutulia",
      "es": "uno halla la paz",
-     "fr": "on trouve la paix"
+     "fr": "on trouve la paix",
+     "sv": "man blir stilla"
     }
    ],
    "en_literal": "Even if a speech is a thousand (words), made of meaningless words, better is one meaningful word, hearing which one becomes calm.",
@@ -230,7 +241,8 @@
     "si": "අර්ථ නැති වචන දහසකට වඩා, ඇසූ විට සිත සංසුන් කරන අර්ථවත් එක් වචනයක් උතුම් ය.",
     "vi": "Hơn ngàn lời nói vô ích là một lời có ý nghĩa, nghe xong tâm được an tịnh.",
     "sw": "Bora kuliko maneno elfu yasiyo na faida ni neno moja lenye maana linaloleta amani kwa anayelisikia.",
-    "fr": "Mieux que mille paroles inutiles vaut une seule parole pleine de sens, qui apporte la paix à celui qui l’entend."
+    "fr": "Mieux que mille paroles inutiles vaut une seule parole pleine de sens, qui apporte la paix à celui qui l’entend.",
+    "sv": "Bättre än tusen ord utan mening är ett enda meningsfullt ord som ger frid åt den som hör det."
    },
    "tr_status": {
     "en": "draft",
@@ -243,7 +255,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -277,7 +290,8 @@
     "si": "dhammapada/si_dhp_100.mp3",
     "vi": "dhammapada/vi_dhp_100.mp3",
     "sw": "dhammapada/sw_dhp_100.mp3",
-    "fr": "dhammapada/fr_dhp_100.mp3"
+    "fr": "dhammapada/fr_dhp_100.mp3",
+    "sv": "dhammapada/sv_dhp_100.mp3"
    },
    "verified": false
   },
@@ -314,7 +328,8 @@
      "vi": "ngàn",
      "sw": "elfu",
      "es": "mil",
-     "fr": "mille"
+     "fr": "mille",
+     "sv": "tusen"
     },
     {
      "pi": "api",
@@ -330,7 +345,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "ce",
@@ -346,7 +362,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "gāthā",
@@ -362,7 +379,8 @@
      "vi": "câu kệ",
      "sw": "mistari ya shairi",
      "es": "versos",
-     "fr": "des vers"
+     "fr": "des vers",
+     "sv": "verser"
     },
     {
      "pi": "anatthapadasaṃhitā",
@@ -379,7 +397,8 @@
      "vi": "gồm những lời vô ích",
      "sw": "ya maneno yasiyo na faida",
      "es": "de palabras inútiles",
-     "fr": "de paroles inutiles"
+     "fr": "de paroles inutiles",
+     "sv": "gjort av ord utan mening"
     },
     {
      "pi": "ekaṃ",
@@ -395,7 +414,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "gāthāpadaṃ",
@@ -411,7 +431,8 @@
      "vi": "một câu kệ",
      "sw": "mstari wa shairi",
      "es": "un verso",
-     "fr": "un vers"
+     "fr": "un vers",
+     "sv": "versrad"
     },
     {
      "pi": "seyyo",
@@ -427,7 +448,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "yaṃ",
@@ -443,7 +465,8 @@
      "vi": "mà, cái mà",
      "sw": "ambayo (amba-)",
      "es": "que, la cual",
-     "fr": "que, qui"
+     "fr": "que, qui",
+     "sv": "som, vilken"
     },
     {
      "pi": "sutvā",
@@ -459,7 +482,8 @@
      "vi": "khi nghe",
      "sw": "wakisikia, baada ya kusikia",
      "es": "al escuchar",
-     "fr": "en entendant"
+     "fr": "en entendant",
+     "sv": "efter att ha hört"
     },
     {
      "pi": "upasammati",
@@ -475,7 +499,8 @@
      "vi": "tâm được an tịnh",
      "sw": "mtu hutulia",
      "es": "uno halla la paz",
-     "fr": "on trouve la paix"
+     "fr": "on trouve la paix",
+     "sv": "man blir stilla"
     }
    ],
    "en_literal": "Even if there are a thousand verses made of meaningless words, better is one line of verse, hearing which one becomes calm.",
@@ -492,7 +517,8 @@
     "si": "අර්ථ නැති ගාථා දහසකට වඩා, ඇසූ විට සිත සංසුන් කරන එක් ගාථා පදයක් උතුම් ය.",
     "vi": "Hơn ngàn câu kệ vô ích là một câu kệ, nghe xong tâm được an tịnh.",
     "sw": "Bora kuliko mistari elfu ya shairi isiyo na faida ni mstari mmoja wa shairi unaoleta amani kwa anayeusikia.",
-    "fr": "Mieux que mille vers inutiles vaut un seul vers qui apporte la paix à celui qui l’entend."
+    "fr": "Mieux que mille vers inutiles vaut un seul vers qui apporte la paix à celui qui l’entend.",
+    "sv": "Bättre än tusen verser utan mening är en enda versrad som ger frid åt den som hör den."
    },
    "tr_status": {
     "en": "draft",
@@ -505,7 +531,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -546,7 +573,8 @@
     "si": "dhammapada/si_dhp_101.mp3",
     "vi": "dhammapada/vi_dhp_101.mp3",
     "sw": "dhammapada/sw_dhp_101.mp3",
-    "fr": "dhammapada/fr_dhp_101.mp3"
+    "fr": "dhammapada/fr_dhp_101.mp3",
+    "sv": "dhammapada/sv_dhp_101.mp3"
    },
    "verified": false
   },
@@ -588,7 +616,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -604,7 +633,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "gāthā",
@@ -620,7 +650,8 @@
      "vi": "câu kệ",
      "sw": "mistari ya shairi",
      "es": "versos",
-     "fr": "des vers"
+     "fr": "des vers",
+     "sv": "verser"
     },
     {
      "pi": "sataṃ",
@@ -637,7 +668,8 @@
      "vi": "trăm",
      "sw": "mia",
      "es": "cien",
-     "fr": "cent"
+     "fr": "cent",
+     "sv": "hundra"
     },
     {
      "pi": "bhāse",
@@ -653,7 +685,8 @@
      "vi": "tụng đọc",
      "sw": "akariri",
      "es": "recite",
-     "fr": "récite"
+     "fr": "récite",
+     "sv": "skulle recitera"
     },
     {
      "pi": "anatthapadasaṃhitā",
@@ -670,7 +703,8 @@
      "vi": "gồm những lời vô ích",
      "sw": "ya maneno yasiyo na faida",
      "es": "de palabras inútiles",
-     "fr": "de paroles inutiles"
+     "fr": "de paroles inutiles",
+     "sv": "gjort av ord utan mening"
     },
     {
      "pi": "ekaṃ",
@@ -686,7 +720,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "dhammapadaṃ",
@@ -703,7 +738,8 @@
      "vi": "lời Pháp",
      "sw": "neno la Dhamma",
      "es": "una palabra del Dhamma",
-     "fr": "une parole du Dhamma"
+     "fr": "une parole du Dhamma",
+     "sv": "ord av Dhamma"
     },
     {
      "pi": "seyyo",
@@ -719,7 +755,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "yaṃ",
@@ -735,7 +772,8 @@
      "vi": "mà, cái mà",
      "sw": "ambayo (amba-)",
      "es": "que, la cual",
-     "fr": "que, qui"
+     "fr": "que, qui",
+     "sv": "som, vilken"
     },
     {
      "pi": "sutvā",
@@ -751,7 +789,8 @@
      "vi": "khi nghe",
      "sw": "wakisikia, baada ya kusikia",
      "es": "al escuchar",
-     "fr": "en entendant"
+     "fr": "en entendant",
+     "sv": "efter att ha hört"
     },
     {
      "pi": "upasammati",
@@ -767,7 +806,8 @@
      "vi": "tâm được an tịnh",
      "sw": "mtu hutulia",
      "es": "uno halla la paz",
-     "fr": "on trouve la paix"
+     "fr": "on trouve la paix",
+     "sv": "man blir stilla"
     }
    ],
    "en_literal": "And one who should recite a hundred verses made of meaningless words: better is one word of the Dhamma, hearing which one becomes calm.",
@@ -784,7 +824,8 @@
     "si": "අර්ථ නැති ගාථා සියයක් කීමට වඩා, ඇසූ විට සිත සංසුන් කරන එක් ධර්ම පදයක් උතුම් ය.",
     "vi": "Hơn tụng đọc trăm câu kệ vô ích là một lời Pháp, nghe xong tâm được an tịnh.",
     "sw": "Bora kuliko kukariri mistari mia ya shairi isiyo na faida ni neno moja la Dhamma linaloleta amani kwa anayelisikia.",
-    "fr": "Mieux que réciter cent vers inutiles vaut une seule parole du Dhamma qui apporte la paix à celui qui l’entend."
+    "fr": "Mieux que réciter cent vers inutiles vaut une seule parole du Dhamma qui apporte la paix à celui qui l’entend.",
+    "sv": "Bättre än att recitera hundra verser utan mening är ett enda ord av Dhamma som ger frid åt den som hör det."
    },
    "tr_status": {
     "en": "draft",
@@ -797,7 +838,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -824,7 +866,8 @@
     "si": "dhammapada/si_dhp_102.mp3",
     "vi": "dhammapada/vi_dhp_102.mp3",
     "sw": "dhammapada/sw_dhp_102.mp3",
-    "fr": "dhammapada/fr_dhp_102.mp3"
+    "fr": "dhammapada/fr_dhp_102.mp3",
+    "sv": "dhammapada/sv_dhp_102.mp3"
    },
    "verified": false
   },
@@ -866,7 +909,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "sahassaṃ",
@@ -882,7 +926,8 @@
      "vi": "ngàn",
      "sw": "elfu",
      "es": "mil",
-     "fr": "mille"
+     "fr": "mille",
+     "sv": "tusen"
     },
     {
      "pi": "sahassena",
@@ -898,7 +943,8 @@
      "vi": "ngàn lần",
      "sw": "mara elfu, kwa elfu",
      "es": "mil veces",
-     "fr": "mille fois"
+     "fr": "mille fois",
+     "sv": "med tusen"
     },
     {
      "pi": "saṅgāme",
@@ -914,7 +960,8 @@
      "vi": "nơi chiến trường",
      "sw": "vitani",
      "es": "en batalla",
-     "fr": "au combat"
+     "fr": "au combat",
+     "sv": "i strid"
     },
     {
      "pi": "mānuse",
@@ -930,7 +977,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     },
     {
      "pi": "jine",
@@ -946,7 +994,8 @@
      "vi": "chiến thắng",
      "sw": "angeshinda",
      "es": "venza, puede vencer",
-     "fr": "vaincrait, peut vaincre"
+     "fr": "vaincrait, peut vaincre",
+     "sv": "skulle besegra"
     },
     {
      "pi": "ekaṃ",
@@ -962,7 +1011,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "ca",
@@ -978,7 +1028,8 @@
      "vi": "còn, nhưng",
      "sw": "lakini",
      "es": "pero",
-     "fr": "mais"
+     "fr": "mais",
+     "sv": "men"
     },
     {
      "pi": "jeyya",
@@ -994,7 +1045,8 @@
      "vi": "chiến thắng",
      "sw": "angeshinda",
      "es": "venza, puede vencer",
-     "fr": "vaincrait, peut vaincre"
+     "fr": "vaincrait, peut vaincre",
+     "sv": "skulle besegra"
     },
     {
      "pi": "attānaṃ",
@@ -1012,7 +1064,8 @@
      "vi": "chính mình",
      "sw": "mwenyewe",
      "es": "a sí mismo, uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "sig själv"
     },
     {
      "pi": "sa",
@@ -1028,7 +1081,8 @@
      "vi": "người ấy",
      "sw": "yeye",
      "es": "él, ese",
-     "fr": "il, celui-là"
+     "fr": "il, celui-là",
+     "sv": "han, den"
     },
     {
      "pi": "ve",
@@ -1044,7 +1098,8 @@
      "vi": "quả thật",
      "sw": "hakika, kweli",
      "es": "en verdad",
-     "fr": "vraiment"
+     "fr": "vraiment",
+     "sv": "sannerligen"
     },
     {
      "pi": "saṅgāmajuttamo",
@@ -1060,7 +1115,8 @@
      "vi": "người chiến thắng tối thượng",
      "sw": "mshindi mkuu vitani",
      "es": "el mayor vencedor",
-     "fr": "le plus grand des vainqueurs"
+     "fr": "le plus grand des vainqueurs",
+     "sv": "den största segraren i strid"
     }
    ],
    "en_literal": "One who should conquer in battle a thousand times a thousand people, and one who should conquer the one, himself: he truly is the greatest of victors in battle.",
@@ -1077,7 +1133,8 @@
     "si": "යුද බිමේ දී දහස් ගණන් දහසක් දෙනා දිනුවද, තමාම දිනූ තැනැත්තා ම සැබවින්ම උතුම් ජයග්‍රාහකයා ය.",
     "vi": "Dù chiến thắng ngàn lần ngàn quân địch nơi chiến trường, người tự thắng được chính mình mới thật là người chiến thắng tối thượng.",
     "sw": "Mtu anaweza kushinda watu elfu mara elfu vitani, lakini anayejishinda mwenyewe ndiye mshindi mkuu kweli.",
-    "fr": "On peut vaincre au combat mille fois mille hommes, mais celui qui se vainc lui-même est vraiment le plus grand des vainqueurs."
+    "fr": "On peut vaincre au combat mille fois mille hommes, mais celui qui se vainc lui-même est vraiment le plus grand des vainqueurs.",
+    "sv": "Någon kan besegra tusen gånger tusen människor i strid, men den som besegrar sig själv är i sanning den största segraren."
    },
    "tr_status": {
     "en": "draft",
@@ -1090,7 +1147,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1117,7 +1175,8 @@
     "si": "dhammapada/si_dhp_103.mp3",
     "vi": "dhammapada/vi_dhp_103.mp3",
     "sw": "dhammapada/sw_dhp_103.mp3",
-    "fr": "dhammapada/fr_dhp_103.mp3"
+    "fr": "dhammapada/fr_dhp_103.mp3",
+    "sv": "dhammapada/sv_dhp_103.mp3"
    },
    "verified": false
   },
@@ -1155,7 +1214,8 @@
      "vi": "chính mình",
      "sw": "mwenyewe",
      "es": "a sí mismo, uno mismo",
-     "fr": "soi-même"
+     "fr": "soi-même",
+     "sv": "sig själv"
     },
     {
      "pi": "have",
@@ -1171,7 +1231,8 @@
      "vi": "quả thật",
      "sw": "hakika, kweli",
      "es": "en verdad",
-     "fr": "vraiment"
+     "fr": "vraiment",
+     "sv": "sannerligen"
     },
     {
      "pi": "jitaṃ",
@@ -1187,7 +1248,8 @@
      "vi": "đã thắng",
      "sw": "aliyeshinda, ushindi",
      "es": "vencido, la victoria",
-     "fr": "vaincu, la victoire"
+     "fr": "vaincu, la victoire",
+     "sv": "besegrad"
     },
     {
      "pi": "seyyo",
@@ -1203,7 +1265,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "yā",
@@ -1219,7 +1282,8 @@
      "vi": "điều mà",
      "sw": "ile ambayo",
      "es": "el que, lo que",
-     "fr": "ce qui, celle qui"
+     "fr": "ce qui, celle qui",
+     "sv": "det som"
     },
     {
      "pi": "ca",
@@ -1235,7 +1299,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "ayaṃ",
@@ -1251,7 +1316,8 @@
      "vi": "này, những điều này",
      "sw": "hawa, hivi, haya",
      "es": "estos, este",
-     "fr": "ceux-ci, ce"
+     "fr": "ceux-ci, ce",
+     "sv": "dessa"
     },
     {
      "pi": "itarā",
@@ -1267,7 +1333,8 @@
      "vi": "khác",
      "sw": "mwingine, wengine",
      "es": "otro",
-     "fr": "autre"
+     "fr": "autre",
+     "sv": "andra"
     },
     {
      "pi": "pajā",
@@ -1283,7 +1350,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     },
     {
      "pi": "attadantassa",
@@ -1300,7 +1368,8 @@
      "vi": "đã tự điều phục",
      "sw": "aliyejitawala mwenyewe",
      "es": "que se ha domado a sí mismo",
-     "fr": "qui s’est dompté lui-même"
+     "fr": "qui s’est dompté lui-même",
+     "sv": "av den som har tämjt sig själv"
     },
     {
      "pi": "posassa",
@@ -1316,7 +1385,8 @@
      "vi": "của người",
      "sw": "wa mtu",
      "es": "de una persona",
-     "fr": "d’une personne"
+     "fr": "d’une personne",
+     "sv": "en människas"
     },
     {
      "pi": "niccaṃ",
@@ -1332,7 +1402,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "saññatacārino",
@@ -1348,7 +1419,8 @@
      "vi": "luôn sống tự chế",
      "sw": "anayeishi kwa kujizuia",
      "es": "que vive con contención",
-     "fr": "qui vit avec retenue"
+     "fr": "qui vit avec retenue",
+     "sv": "som lever med återhållsamhet"
     }
    ],
    "en_literal": "Truly, oneself conquered is better than these other people (conquered). Of a person who has tamed himself, always living with restraint —",
@@ -1365,7 +1437,8 @@
     "si": "අනුන් දිනීමට වඩා තමා දිනීම සැබවින්ම උතුම් ය. තමා දමනය කරගත්, සැම විටම සංයමයෙන් වසන පුද්ගලයාගේ,",
     "vi": "Thật vậy, tự thắng mình tốt hơn thắng người khác. Với người đã tự điều phục và luôn sống tự chế,",
     "sw": "Kwa kweli, kujishinda mwenyewe ni bora kuliko kuwashinda wengine. Kwa yule aliyejitawala mwenyewe na daima anaishi kwa kujizuia",
-    "fr": "Vraiment, se vaincre soi-même vaut mieux que vaincre les autres. Pour celui qui s’est dompté lui-même et vit toujours avec retenue"
+    "fr": "Vraiment, se vaincre soi-même vaut mieux que vaincre les autres. Pour celui qui s’est dompté lui-même et vit toujours avec retenue",
+    "sv": "Att besegra sig själv är verkligen bättre än att besegra andra. För den som har tämjt sig själv och alltid lever med återhållsamhet"
    },
    "tr_status": {
     "en": "draft",
@@ -1378,7 +1451,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1405,7 +1479,8 @@
     "si": "dhammapada/si_dhp_104.mp3",
     "vi": "dhammapada/vi_dhp_104.mp3",
     "sw": "dhammapada/sw_dhp_104.mp3",
-    "fr": "dhammapada/fr_dhp_104.mp3"
+    "fr": "dhammapada/fr_dhp_104.mp3",
+    "sv": "dhammapada/sv_dhp_104.mp3"
    },
    "verified": false,
    "muller_note": "Müller translates verses 104, 105 together."
@@ -1443,7 +1518,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "eva",
@@ -1459,7 +1535,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "devo",
@@ -1475,7 +1552,8 @@
      "vi": "chư thiên",
      "sw": "mmoja wa miungu (deva)",
      "es": "un dios",
-     "fr": "un dieu"
+     "fr": "un dieu",
+     "sv": "en gud"
     },
     {
      "pi": "na",
@@ -1491,7 +1569,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "gandhabbo",
@@ -1507,7 +1586,8 @@
      "vi": "Càn-thát-bà (nhạc thần cõi trời)",
      "sw": "gandhabba (mwanamuziki wa ulimwengu wa miungu)",
      "es": "un músico celestial (gandhabba)",
-     "fr": "un musicien céleste (gandhabba)"
+     "fr": "un musicien céleste (gandhabba)",
+     "sv": "en himmelsk musikant (gandhabba)"
     },
     {
      "pi": "na",
@@ -1523,7 +1603,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "māro",
@@ -1540,7 +1621,8 @@
      "vi": "Ma vương",
      "sw": "Māra",
      "es": "Māra",
-     "fr": "Māra"
+     "fr": "Māra",
+     "sv": "Māra"
     },
     {
      "pi": "saha",
@@ -1556,7 +1638,8 @@
      "vi": "cùng với",
      "sw": "pamoja na",
      "es": "junto con",
-     "fr": "avec"
+     "fr": "avec",
+     "sv": "tillsammans med"
     },
     {
      "pi": "brahmunā",
@@ -1572,7 +1655,8 @@
      "vi": "Phạm thiên",
      "sw": "Brahmā",
      "es": "Brahmā",
-     "fr": "Brahmā"
+     "fr": "Brahmā",
+     "sv": "Brahmā"
     },
     {
      "pi": "jitaṃ",
@@ -1588,7 +1672,8 @@
      "vi": "chiến thắng",
      "sw": "ushindi",
      "es": "la victoria",
-     "fr": "la victoire"
+     "fr": "la victoire",
+     "sv": "seger"
     },
     {
      "pi": "apajitaṃ",
@@ -1604,7 +1689,8 @@
      "vi": "thất bại",
      "sw": "kushindwa",
      "es": "derrota",
-     "fr": "la défaite"
+     "fr": "la défaite",
+     "sv": "nederlag"
     },
     {
      "pi": "kayirā",
@@ -1620,7 +1706,8 @@
      "vi": "có thể biến",
      "sw": "anaweza kufanya, kugeuza",
      "es": "podría convertir",
-     "fr": "pourrait changer en"
+     "fr": "pourrait changer en",
+     "sv": "kunde göra"
     },
     {
      "pi": "tathārūpassa",
@@ -1636,7 +1723,8 @@
      "vi": "như vậy",
      "sw": "wa (mtu) kama huyo",
      "es": "de tal",
-     "fr": "d’un tel"
+     "fr": "d’un tel",
+     "sv": "en sådan"
     },
     {
      "pi": "jantuno",
@@ -1652,7 +1740,8 @@
      "vi": "người, chúng sinh",
      "sw": "kiumbe, mtu",
      "es": "ser, siendo",
-     "fr": "être, étant"
+     "fr": "être, étant",
+     "sv": "varelse"
     }
    ],
    "en_literal": "— neither a god nor a gandhabba, nor Māra together with Brahmā, could turn into defeat the victory of such a being.",
@@ -1669,7 +1758,8 @@
     "si": "ඒ ජයග්‍රහණය දෙවියෙකුට හෝ ගන්ධර්වයෙකුට හෝ, බ්‍රහ්මයා සමඟ මාරයාට හෝ පරාජයක් බවට පෙරළිය නොහැක.",
     "vi": "thì dù là chư thiên hay Càn-thát-bà, dù là Ma vương cùng với Phạm thiên, cũng không thể biến chiến thắng ấy thành thất bại.",
     "sw": "— si mmoja wa miungu wala gandhabba, wala Māra pamoja na Brahmā, anayeweza kugeuza ushindi huo kuwa kushindwa.",
-    "fr": "— ni dieu ni musicien céleste, ni Māra avec Brahmā, ne peut changer cette victoire en défaite."
+    "fr": "— ni dieu ni musicien céleste, ni Māra avec Brahmā, ne peut changer cette victoire en défaite.",
+    "sv": "– för den kan varken gud eller himmelsk musikant, varken Māra eller Brahmā, vända segern till nederlag."
    },
    "tr_status": {
     "en": "draft",
@@ -1682,7 +1772,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1705,6 +1796,13 @@
      "text": "Gandhabba ni wanamuziki wa miungu; Brahmā ni kiumbe mkuu wa ulimwengu wa juu katika imani za kale za India. Wote, pamoja na miungu, nao huzaliwa na kufa.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Himmelsk musikant” återger gandhabba, gudarnas musikanter. Brahmā är den högsta varelsen i de högre världarna enligt det gamla Indiens föreställningar. Liksom gudarna föds och dör de alla.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -1723,7 +1821,8 @@
     "si": "dhammapada/si_dhp_105.mp3",
     "vi": "dhammapada/vi_dhp_105.mp3",
     "sw": "dhammapada/sw_dhp_105.mp3",
-    "fr": "dhammapada/fr_dhp_105.mp3"
+    "fr": "dhammapada/fr_dhp_105.mp3",
+    "sv": "dhammapada/sv_dhp_105.mp3"
    },
    "verified": false,
    "muller_note": "Müller translates verses 104, 105 together."
@@ -1762,7 +1861,8 @@
      "vi": "tháng",
      "sw": "mwezi",
      "es": "mes",
-     "fr": "mois"
+     "fr": "mois",
+     "sv": "månad"
     },
     {
      "pi": "māse",
@@ -1778,7 +1878,8 @@
      "vi": "tháng",
      "sw": "mwezi",
      "es": "mes",
-     "fr": "mois"
+     "fr": "mois",
+     "sv": "månad"
     },
     {
      "pi": "sahassena",
@@ -1794,7 +1895,8 @@
      "vi": "với ngàn (đồng)",
      "sw": "kwa (sarafu) elfu",
      "es": "con mil (monedas)",
-     "fr": "avec mille (pièces)"
+     "fr": "avec mille (pièces)",
+     "sv": "med tusen (mynt)"
     },
     {
      "pi": "yo",
@@ -1810,7 +1912,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "yajetha",
@@ -1827,7 +1930,8 @@
      "vi": "tế lễ",
      "sw": "atoe matoleo",
      "es": "ofrezca en sacrificio",
-     "fr": "offrirait en sacrifice"
+     "fr": "offrirait en sacrifice",
+     "sv": "skulle offra"
     },
     {
      "pi": "sataṃ",
@@ -1844,7 +1948,8 @@
      "vi": "trăm (năm)",
      "sw": "(miaka) mia",
      "es": "cien (años)",
-     "fr": "cent (ans)"
+     "fr": "cent (ans)",
+     "sv": "hundra (år)"
     },
     {
      "pi": "samaṃ",
@@ -1860,7 +1965,8 @@
      "vi": "năm",
      "sw": "miaka",
      "es": "años",
-     "fr": "ans"
+     "fr": "ans",
+     "sv": "år"
     },
     {
      "pi": "ekaṃ",
@@ -1876,7 +1982,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "ca",
@@ -1892,7 +1999,8 @@
      "vi": "còn, nhưng",
      "sw": "lakini",
      "es": "pero",
-     "fr": "mais"
+     "fr": "mais",
+     "sv": "men"
     },
     {
      "pi": "bhāvitattānaṃ",
@@ -1909,7 +2017,8 @@
      "vi": "bậc đã tu tập tự thân",
      "sw": "aliyejikuza mwenyewe",
      "es": "a quien se ha cultivado a sí mismo",
-     "fr": "celui qui s’est développé lui-même"
+     "fr": "celui qui s’est développé lui-même",
+     "sv": "den som har utvecklat sig själv"
     },
     {
      "pi": "muhuttaṃ",
@@ -1925,7 +2034,8 @@
      "vi": "chốc lát",
      "sw": "muda mfupi",
      "es": "un momento",
-     "fr": "un instant"
+     "fr": "un instant",
+     "sv": "ett ögonblick"
     },
     {
      "pi": "api",
@@ -1941,7 +2051,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "pūjaye",
@@ -1957,7 +2068,8 @@
      "vi": "nếu tôn kính",
      "sw": "amheshimu",
      "es": "honre",
-     "fr": "honorerait"
+     "fr": "honorerait",
+     "sv": "skulle hedra"
     },
     {
      "pi": "sā",
@@ -1973,7 +2085,8 @@
      "vi": "điều ấy",
      "sw": "hilo, huyo",
      "es": "eso, ese",
-     "fr": "cela, ce"
+     "fr": "cela, ce",
+     "sv": "det, den"
     },
     {
      "pi": "yeva",
@@ -1989,7 +2102,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "pūjanā",
@@ -2005,7 +2119,8 @@
      "vi": "sự tôn kính",
      "sw": "kuheshimu",
      "es": "honrar, el honrar",
-     "fr": "honorer, l’hommage"
+     "fr": "honorer, l’hommage",
+     "sv": "att hedra"
     },
     {
      "pi": "seyyo",
@@ -2021,7 +2136,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "yaṃ",
@@ -2037,7 +2153,8 @@
      "vi": "điều mà",
      "sw": "ile ambayo",
      "es": "el que, lo que",
-     "fr": "ce qui, celle qui"
+     "fr": "ce qui, celle qui",
+     "sv": "det som"
     },
     {
      "pi": "ce",
@@ -2053,7 +2170,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "vassasataṃ",
@@ -2069,7 +2187,8 @@
      "vi": "suốt trăm năm",
      "sw": "kwa miaka mia",
      "es": "durante cien años",
-     "fr": "pendant cent ans"
+     "fr": "pendant cent ans",
+     "sv": "i hundra år"
     },
     {
      "pi": "hutaṃ",
@@ -2086,7 +2205,8 @@
      "vi": "tế lễ",
      "sw": "matoleo yaliyotolewa",
      "es": "el sacrificio, lo sacrificado",
-     "fr": "les offrandes, ce qui est sacrifié"
+     "fr": "les offrandes, ce qui est sacrifié",
+     "sv": "offrat"
     }
    ],
    "en_literal": "One who month after month for a hundred years should sacrifice with a thousand, and one who should honour even for a moment one who has developed himself: that honouring is better than what was sacrificed for a hundred years.",
@@ -2103,7 +2223,8 @@
     "si": "සියවසක් පුරා මාසයක් පාසා දහසක් වියදම් කොට යාග කළ ද, තමා දියුණු කරගත් කෙනෙකුට මොහොතක් ගෞරව කිරීම, ඒ සියවසක යාගයට වඩා උතුම් ය.",
     "vi": "Dù mỗi tháng bỏ ra ngàn đồng để tế lễ, suốt một trăm năm, thì tôn kính bậc đã tu tập tự thân dù chỉ trong khoảnh khắc vẫn hơn trăm năm tế lễ ấy.",
     "sw": "Hata kama mtu akitoa sarafu elfu kama matoleo kwa miungu kila mwezi kwa miaka mia, kumheshimu kwa muda mfupi tu yule aliyejikuza mwenyewe ni bora kuliko miaka mia ya matoleo kwa miungu.",
-    "fr": "Même si l’on offrait chaque mois mille pièces aux dieux pendant cent ans, honorer un seul instant celui qui s’est développé lui-même vaut mieux que cent ans d’offrandes aux dieux."
+    "fr": "Même si l’on offrait chaque mois mille pièces aux dieux pendant cent ans, honorer un seul instant celui qui s’est développé lui-même vaut mieux que cent ans d’offrandes aux dieux.",
+    "sv": "Någon kan offra tusen mynt varje månad i hundra år. Att för ett enda ögonblick hedra en människa som har utvecklat sig själv är bättre än hundra år av offer."
    },
    "tr_status": {
     "en": "draft",
@@ -2116,7 +2237,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2139,6 +2261,13 @@
      "text": "“Matoleo kwa miungu” (yañña) hapa ni ibada za kale za India: kutoa mali, chakula au wanyama kwa miungu, na kumimina matoleo katika moto mtakatifu. Kwa hiyo neno hili lina maana pana kuliko kuchinja mnyama. Buddha alifundisha kwamba kumheshimu mtu mwema ni bora kuliko ibada hizo.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "context",
+     "text": "”Offer” återger yañña: riter i det gamla Indien där man gav gåvor, mat eller djur åt gudarna och göt offergåvor i den heliga elden. Ordet är alltså vidare än ”djuroffer”.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -2157,7 +2286,8 @@
     "si": "dhammapada/si_dhp_106.mp3",
     "vi": "dhammapada/vi_dhp_106.mp3",
     "sw": "dhammapada/sw_dhp_106.mp3",
-    "fr": "dhammapada/fr_dhp_106.mp3"
+    "fr": "dhammapada/fr_dhp_106.mp3",
+    "sv": "dhammapada/sv_dhp_106.mp3"
    },
    "verified": false
   },
@@ -2195,7 +2325,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -2211,7 +2342,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vassasataṃ",
@@ -2227,7 +2359,8 @@
      "vi": "suốt trăm năm",
      "sw": "kwa miaka mia",
      "es": "durante cien años",
-     "fr": "pendant cent ans"
+     "fr": "pendant cent ans",
+     "sv": "i hundra år"
     },
     {
      "pi": "jantu",
@@ -2243,7 +2376,8 @@
      "vi": "người",
      "sw": "mtu",
      "es": "una persona",
-     "fr": "une personne"
+     "fr": "une personne",
+     "sv": "en människa"
     },
     {
      "pi": "aggiṃ",
@@ -2259,7 +2393,8 @@
      "vi": "lửa (thờ)",
      "sw": "moto (mtakatifu)",
      "es": "el fuego (sagrado)",
-     "fr": "le feu (sacré)"
+     "fr": "le feu (sacré)",
+     "sv": "den (heliga) elden"
     },
     {
      "pi": "paricare",
@@ -2275,7 +2410,8 @@
      "vi": "thờ phụng",
      "sw": "atunze",
      "es": "cuide",
-     "fr": "entretiendrait"
+     "fr": "entretiendrait",
+     "sv": "skulle sköta"
     },
     {
      "pi": "vane",
@@ -2291,7 +2427,8 @@
      "vi": "trong rừng",
      "sw": "msituni",
      "es": "en el bosque",
-     "fr": "dans la forêt"
+     "fr": "dans la forêt",
+     "sv": "i skogen"
     },
     {
      "pi": "ekaṃ",
@@ -2307,7 +2444,8 @@
      "vi": "một",
      "sw": "moja, mmoja",
      "es": "uno, una sola",
-     "fr": "un, un seul"
+     "fr": "un, un seul",
+     "sv": "en, ett"
     },
     {
      "pi": "ca",
@@ -2323,7 +2461,8 @@
      "vi": "còn, nhưng",
      "sw": "lakini",
      "es": "pero",
-     "fr": "mais"
+     "fr": "mais",
+     "sv": "men"
     },
     {
      "pi": "bhāvitattānaṃ",
@@ -2340,7 +2479,8 @@
      "vi": "bậc đã tu tập tự thân",
      "sw": "aliyejikuza mwenyewe",
      "es": "a quien se ha cultivado a sí mismo",
-     "fr": "celui qui s’est développé lui-même"
+     "fr": "celui qui s’est développé lui-même",
+     "sv": "den som har utvecklat sig själv"
     },
     {
      "pi": "muhuttaṃ",
@@ -2356,7 +2496,8 @@
      "vi": "chốc lát",
      "sw": "muda mfupi",
      "es": "un momento",
-     "fr": "un instant"
+     "fr": "un instant",
+     "sv": "ett ögonblick"
     },
     {
      "pi": "api",
@@ -2372,7 +2513,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "pūjaye",
@@ -2388,7 +2530,8 @@
      "vi": "nếu tôn kính",
      "sw": "amheshimu",
      "es": "honre",
-     "fr": "honorerait"
+     "fr": "honorerait",
+     "sv": "skulle hedra"
     },
     {
      "pi": "sā",
@@ -2404,7 +2547,8 @@
      "vi": "điều ấy",
      "sw": "hilo, huyo",
      "es": "eso, ese",
-     "fr": "cela, ce"
+     "fr": "cela, ce",
+     "sv": "det, den"
     },
     {
      "pi": "yeva",
@@ -2420,7 +2564,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "pūjanā",
@@ -2436,7 +2581,8 @@
      "vi": "sự tôn kính",
      "sw": "kuheshimu",
      "es": "honrar, el honrar",
-     "fr": "honorer, l’hommage"
+     "fr": "honorer, l’hommage",
+     "sv": "att hedra"
     },
     {
      "pi": "seyyo",
@@ -2452,7 +2598,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "yaṃ",
@@ -2468,7 +2615,8 @@
      "vi": "điều mà",
      "sw": "ile ambayo",
      "es": "el que, lo que",
-     "fr": "ce qui, celle qui"
+     "fr": "ce qui, celle qui",
+     "sv": "det som"
     },
     {
      "pi": "ce",
@@ -2484,7 +2632,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "vassasataṃ",
@@ -2500,7 +2649,8 @@
      "vi": "suốt trăm năm",
      "sw": "kwa miaka mia",
      "es": "durante cien años",
-     "fr": "pendant cent ans"
+     "fr": "pendant cent ans",
+     "sv": "i hundra år"
     },
     {
      "pi": "hutaṃ",
@@ -2517,7 +2667,8 @@
      "vi": "tế lễ",
      "sw": "matoleo yaliyotolewa",
      "es": "el sacrificio, lo sacrificado",
-     "fr": "les offrandes, ce qui est sacrifié"
+     "fr": "les offrandes, ce qui est sacrifié",
+     "sv": "offrat"
     }
    ],
    "en_literal": "And a person who for a hundred years should tend the fire in the forest, and one who should honour even for a moment one who has developed himself: that honouring is better than what was sacrificed for a hundred years.",
@@ -2534,7 +2685,8 @@
     "si": "සියවසක් පුරා වනයේ ගිනි පූජා කළ ද, තමා දියුණු කරගත් කෙනෙකුට මොහොතක් ගෞරව කිරීම, ඒ සියවසක යාගයට වඩා උතුම් ය.",
     "vi": "Dù suốt một trăm năm thờ lửa trong rừng, thì tôn kính bậc đã tu tập tự thân dù chỉ trong khoảnh khắc vẫn hơn trăm năm tế lễ ấy.",
     "sw": "Hata kama mtu akitunza moto mtakatifu msituni kwa miaka mia, kumheshimu kwa muda mfupi tu yule aliyejikuza mwenyewe ni bora kuliko miaka mia ya matoleo kwa miungu.",
-    "fr": "Même si l’on entretenait le feu sacré dans la forêt pendant cent ans, honorer un seul instant celui qui s’est développé lui-même vaut mieux que cent ans d’offrandes aux dieux."
+    "fr": "Même si l’on entretenait le feu sacré dans la forêt pendant cent ans, honorer un seul instant celui qui s’est développé lui-même vaut mieux que cent ans d’offrandes aux dieux.",
+    "sv": "Någon kan sköta den heliga elden i skogen i hundra år. Att för ett enda ögonblick hedra en människa som har utvecklat sig själv är bättre än hundra år av offer."
    },
    "tr_status": {
     "en": "draft",
@@ -2547,7 +2699,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2588,7 +2741,8 @@
     "si": "dhammapada/si_dhp_107.mp3",
     "vi": "dhammapada/vi_dhp_107.mp3",
     "sw": "dhammapada/sw_dhp_107.mp3",
-    "fr": "dhammapada/fr_dhp_107.mp3"
+    "fr": "dhammapada/fr_dhp_107.mp3",
+    "sv": "dhammapada/sv_dhp_107.mp3"
    },
    "verified": false
   },
@@ -2630,7 +2784,8 @@
      "vi": "điều gì",
      "sw": "chochote, yoyote",
      "es": "lo que, cualquier cosa",
-     "fr": "quoi que, quel que soit"
+     "fr": "quoi que, quel que soit",
+     "sv": "vad som än"
     },
     {
      "pi": "kiñci",
@@ -2646,7 +2801,8 @@
      "vi": "điều gì",
      "sw": "chochote, yoyote",
      "es": "lo que, cualquier cosa",
-     "fr": "quoi que, quel que soit"
+     "fr": "quoi que, quel que soit",
+     "sv": "vad som än"
     },
     {
      "pi": "yiṭṭhaṃ",
@@ -2663,7 +2819,8 @@
      "vi": "dâng cúng",
      "sw": "matoleo, kilichotolewa",
      "es": "lo ofrecido",
-     "fr": "les offrandes"
+     "fr": "les offrandes",
+     "sv": "offrat"
     },
     {
      "pi": "va",
@@ -2679,7 +2836,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "hutaṃ",
@@ -2696,7 +2854,8 @@
      "vi": "tế lễ",
      "sw": "matoleo yaliyotolewa",
      "es": "el sacrificio, lo sacrificado",
-     "fr": "les offrandes, ce qui est sacrifié"
+     "fr": "les offrandes, ce qui est sacrifié",
+     "sv": "offrat"
     },
     {
      "pi": "va",
@@ -2712,7 +2871,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "loke",
@@ -2728,7 +2888,8 @@
      "vi": "ở đời",
      "sw": "katika dunia",
      "es": "en el mundo",
-     "fr": "dans le monde"
+     "fr": "dans le monde",
+     "sv": "i världen"
     },
     {
      "pi": "saṃvaccharaṃ",
@@ -2744,7 +2905,8 @@
      "vi": "suốt một năm",
      "sw": "kwa mwaka mzima",
      "es": "durante un año",
-     "fr": "pendant une année"
+     "fr": "pendant une année",
+     "sv": "i ett år"
     },
     {
      "pi": "yajetha",
@@ -2761,7 +2923,8 @@
      "vi": "tế lễ",
      "sw": "atoe matoleo",
      "es": "ofrezca en sacrificio",
-     "fr": "offrirait en sacrifice"
+     "fr": "offrirait en sacrifice",
+     "sv": "skulle offra"
     },
     {
      "pi": "puññapekkho",
@@ -2777,7 +2940,8 @@
      "vi": "để cầu phước",
      "sw": "akitafuta wema",
      "es": "para obtener mérito",
-     "fr": "pour acquérir du mérite"
+     "fr": "pour acquérir du mérite",
+     "sv": "för att vinna förtjänst"
     },
     {
      "pi": "sabbaṃ",
@@ -2793,7 +2957,8 @@
      "vi": "tất cả, mọi",
      "sw": "zote, wote, kila",
      "es": "todo, todas",
-     "fr": "tout, toutes"
+     "fr": "tout, toutes",
+     "sv": "alla, allt"
     },
     {
      "pi": "api",
@@ -2809,7 +2974,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "taṃ",
@@ -2825,7 +2991,8 @@
      "vi": "điều ấy",
      "sw": "hilo, huyo",
      "es": "eso, ese",
-     "fr": "cela, ce"
+     "fr": "cela, ce",
+     "sv": "det, den"
     },
     {
      "pi": "na",
@@ -2841,7 +3008,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "catubhāgaṃ",
@@ -2857,7 +3025,8 @@
      "vi": "một phần tư",
      "sw": "robo",
      "es": "la cuarta parte",
-     "fr": "le quart"
+     "fr": "le quart",
+     "sv": "en fjärdedel"
     },
     {
      "pi": "eti",
@@ -2873,7 +3042,8 @@
      "vi": "bằng, đạt đến",
      "sw": "hufikia",
      "es": "llega a, vale",
-     "fr": "atteint, vaut"
+     "fr": "atteint, vaut",
+     "sv": "når"
     },
     {
      "pi": "abhivādanā",
@@ -2889,7 +3059,8 @@
      "vi": "sự kính lễ",
      "sw": "heshima (salamu ya heshima)",
      "es": "el saludo respetuoso, el respeto",
-     "fr": "le salut respectueux, le respect"
+     "fr": "le salut respectueux, le respect",
+     "sv": "aktningsfull hälsning"
     },
     {
      "pi": "ujjugatesu",
@@ -2905,7 +3076,8 @@
      "vi": "đối với người ngay thẳng",
      "sw": "kwa wanyoofu",
      "es": "a los rectos",
-     "fr": "aux êtres droits"
+     "fr": "aux êtres droits",
+     "sv": "mot de rättrådiga"
     },
     {
      "pi": "seyyo",
@@ -2921,7 +3093,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     }
    ],
    "en_literal": "Whatever is offered or sacrificed in the world, if one should sacrifice for a year seeking merit, all of that does not reach a quarter; respectful greeting to the upright is better.",
@@ -2938,7 +3111,8 @@
     "si": "පින් පතා වසරක් පුරා මේ ලෝකයේ දෙන හෝ පුදන යම් දානයක් වේ ද, ඒ සියල්ල අවංක අයට කරන වන්දනාවෙන් හතරෙන් පංගුවකටවත් සමාන නොවේ.",
     "vi": "Dù suốt một năm dâng cúng hay tế lễ bất cứ thứ gì để cầu phước, tất cả cũng không bằng một phần tư sự kính lễ người ngay thẳng.",
     "sw": "Matoleo yoyote kwa miungu, ya vitu au ya moto, ambayo mtu anaweza kutoa kwa mwaka mzima ili kupata wema, yote hayo hayana thamani ya robo ya heshima inayoonyeshwa kwa wanyoofu.",
-    "fr": "Quelles que soient les offrandes et les oblations qu’on fasse pendant toute une année pour acquérir du mérite, tout cela ne vaut pas le quart du respect témoigné aux êtres droits."
+    "fr": "Quelles que soient les offrandes et les oblations qu’on fasse pendant toute une année pour acquérir du mérite, tout cela ne vaut pas le quart du respect témoigné aux êtres droits.",
+    "sv": "Vilka gåvor och offer någon än ger i världen under ett helt år för att vinna förtjänst, är allt detta inte värt en fjärdedel av den aktning som visas de rättrådiga."
    },
    "tr_status": {
     "en": "draft",
@@ -2951,7 +3125,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2970,7 +3145,8 @@
     "si": "dhammapada/si_dhp_108.mp3",
     "vi": "dhammapada/vi_dhp_108.mp3",
     "sw": "dhammapada/sw_dhp_108.mp3",
-    "fr": "dhammapada/fr_dhp_108.mp3"
+    "fr": "dhammapada/fr_dhp_108.mp3",
+    "sv": "dhammapada/sv_dhp_108.mp3"
    },
    "verified": false
   },
@@ -3012,7 +3188,8 @@
      "vi": "với người thường kính lễ",
      "sw": "kwa mwenye tabia ya kuonyesha heshima",
      "es": "para quien habitualmente muestra respeto",
-     "fr": "pour celui qui a l’habitude de montrer du respect"
+     "fr": "pour celui qui a l’habitude de montrer du respect",
+     "sv": "för den som har för vana att visa aktning"
     },
     {
      "pi": "niccaṃ",
@@ -3028,7 +3205,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "vuḍḍhāpacāyino",
@@ -3044,7 +3222,8 @@
      "vi": "tôn trọng bậc trưởng thượng",
      "sw": "anayewaheshimu wazee",
      "es": "que honra a los mayores",
-     "fr": "qui honore les anciens"
+     "fr": "qui honore les anciens",
+     "sv": "som hedrar de äldre"
     },
     {
      "pi": "cattāro",
@@ -3060,7 +3239,8 @@
      "vi": "bốn",
      "sw": "nne",
      "es": "cuatro",
-     "fr": "quatre"
+     "fr": "quatre",
+     "sv": "fyra"
     },
     {
      "pi": "dhammā",
@@ -3077,7 +3257,8 @@
      "vi": "điều, pháp",
      "sw": "mambo",
      "es": "cosas",
-     "fr": "choses"
+     "fr": "choses",
+     "sv": "ting"
     },
     {
      "pi": "vaḍḍhanti",
@@ -3093,7 +3274,8 @@
      "vi": "tăng trưởng",
      "sw": "hukua",
      "es": "crecen",
-     "fr": "s’accroissent"
+     "fr": "s’accroissent",
+     "sv": "växer"
     },
     {
      "pi": "āyu",
@@ -3109,7 +3291,8 @@
      "vi": "tuổi thọ, sự sống",
      "sw": "maisha",
      "es": "la vida",
-     "fr": "la vie, la longévité"
+     "fr": "la vie, la longévité",
+     "sv": "liv, livslängd"
     },
     {
      "pi": "vaṇṇo",
@@ -3125,7 +3308,8 @@
      "vi": "dung sắc",
      "sw": "uzuri",
      "es": "la belleza",
-     "fr": "la beauté"
+     "fr": "la beauté",
+     "sv": "skönhet"
     },
     {
      "pi": "sukhaṃ",
@@ -3142,7 +3326,8 @@
      "vi": "an lạc",
      "sw": "furaha",
      "es": "la felicidad",
-     "fr": "le bonheur"
+     "fr": "le bonheur",
+     "sv": "lycka"
     },
     {
      "pi": "balaṃ",
@@ -3158,7 +3343,8 @@
      "vi": "sức mạnh",
      "sw": "nguvu",
      "es": "la fuerza",
-     "fr": "la force"
+     "fr": "la force",
+     "sv": "styrka"
     }
    ],
    "en_literal": "For one in the habit of greeting respectfully, always honouring elders, four things increase: life, beauty, happiness, strength.",
@@ -3175,7 +3361,8 @@
     "si": "නිතර වැඳුම් පිදුම් කරන, වැඩිහිටියන්ට සැමදා ගරු කරන තැනැත්තාට ආයුෂ, වර්ණය, සැපය, බලය යන කරුණු හතර වැඩේ.",
     "vi": "Với người thường kính lễ và luôn tôn trọng bậc trưởng thượng, bốn điều sẽ tăng trưởng: tuổi thọ, dung sắc, an lạc và sức mạnh.",
     "sw": "Kwa yule mwenye tabia ya kuonyesha heshima na daima huwaheshimu wazee, mambo manne hukua: maisha marefu, uzuri, furaha na nguvu.",
-    "fr": "Pour celui qui a l’habitude de montrer du respect et honore toujours les anciens, quatre choses s’accroissent : la longévité, la beauté, le bonheur et la force."
+    "fr": "Pour celui qui a l’habitude de montrer du respect et honore toujours les anciens, quatre choses s’accroissent : la longévité, la beauté, le bonheur et la force.",
+    "sv": "För den som har för vana att visa aktning och alltid hedrar de äldre växer fyra ting: livslängd, skönhet, lycka och styrka."
    },
    "tr_status": {
     "en": "draft",
@@ -3188,7 +3375,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -3236,7 +3424,8 @@
     "si": "dhammapada/si_dhp_109.mp3",
     "vi": "dhammapada/vi_dhp_109.mp3",
     "sw": "dhammapada/sw_dhp_109.mp3",
-    "fr": "dhammapada/fr_dhp_109.mp3"
+    "fr": "dhammapada/fr_dhp_109.mp3",
+    "sv": "dhammapada/sv_dhp_109.mp3"
    },
    "verified": false
   },
@@ -3273,7 +3462,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -3289,7 +3479,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vassasataṃ",
@@ -3305,7 +3496,8 @@
      "vi": "trăm năm",
      "sw": "miaka mia",
      "es": "cien años",
-     "fr": "cent ans"
+     "fr": "cent ans",
+     "sv": "hundra år"
     },
     {
      "pi": "jīve",
@@ -3321,7 +3513,8 @@
      "vi": "sống",
      "sw": "angeishi, aishi",
      "es": "viva",
-     "fr": "vivrait"
+     "fr": "vivrait",
+     "sv": "skulle leva"
     },
     {
      "pi": "dussīlo",
@@ -3338,7 +3531,8 @@
      "vi": "không giới hạnh",
      "sw": "bila maadili",
      "es": "sin virtud",
-     "fr": "sans vertu"
+     "fr": "sans vertu",
+     "sv": "utan dygd"
     },
     {
      "pi": "asamāhito",
@@ -3354,7 +3548,8 @@
      "vi": "không định tâm",
      "sw": "bila umoja wa moyo",
      "es": "sin concentración",
-     "fr": "sans concentration"
+     "fr": "sans concentration",
+     "sv": "utan koncentration"
     },
     {
      "pi": "ekāhaṃ",
@@ -3370,7 +3565,8 @@
      "vi": "một ngày",
      "sw": "siku moja",
      "es": "un solo día",
-     "fr": "un seul jour"
+     "fr": "un seul jour",
+     "sv": "en dag"
     },
     {
      "pi": "jīvitaṃ",
@@ -3386,7 +3582,8 @@
      "vi": "tuổi thọ, sự sống",
      "sw": "maisha",
      "es": "la vida",
-     "fr": "la vie, la longévité"
+     "fr": "la vie, la longévité",
+     "sv": "liv, livslängd"
     },
     {
      "pi": "seyyo",
@@ -3402,7 +3599,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "sīlavantassa",
@@ -3419,7 +3617,8 @@
      "vi": "của người có giới hạnh",
      "sw": "wa mwenye maadili",
      "es": "de quien es virtuoso",
-     "fr": "de celui qui est vertueux"
+     "fr": "de celui qui est vertueux",
+     "sv": "av den som är dygdig"
     },
     {
      "pi": "jhāyino",
@@ -3436,7 +3635,8 @@
      "vi": "thiền định",
      "sw": "wakitafakari, anayetafakari",
      "es": "meditando",
-     "fr": "méditant"
+     "fr": "méditant",
+     "sv": "mediterande"
     }
    ],
    "en_literal": "One who should live a hundred years without virtue, unconcentrated: better is one day's life of one who is virtuous and meditating.",
@@ -3453,7 +3653,8 @@
     "si": "සිල් නැතිව, සමාධියක් නැතිව සියවසක් ජීවත් වීමට වඩා, සිල්වත්ව භාවනා කරන කෙනෙකුගේ එක් දිනක ජීවිතය උතුම් ය.",
     "vi": "Hơn sống trăm năm mà không giới hạnh, không định tâm là sống một ngày có giới hạnh và thiền định.",
     "sw": "Kuishi siku moja kama mtu mwenye maadili anayetafakari ni bora kuliko kuishi miaka mia bila maadili na bila umoja wa moyo.",
-    "fr": "Mieux que cent ans vécus sans vertu et sans concentration vaut un seul jour vécu par celui qui est vertueux et médite."
+    "fr": "Mieux que cent ans vécus sans vertu et sans concentration vaut un seul jour vécu par celui qui est vertueux et médite.",
+    "sv": "Bättre än att leva hundra år utan dygd och utan koncentration är att leva en enda dag i dygd och meditation."
    },
    "tr_status": {
     "en": "draft",
@@ -3466,7 +3667,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -3489,6 +3691,13 @@
      "text": "“Umoja wa moyo” ni tafsiri ya samādhi: moyo uliotulia na kukaa juu ya jambo moja.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Koncentration” återger samādhi: sinnet som är stilla och samlat kring en enda sak.",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -3507,7 +3716,8 @@
     "si": "dhammapada/si_dhp_110.mp3",
     "vi": "dhammapada/vi_dhp_110.mp3",
     "sw": "dhammapada/sw_dhp_110.mp3",
-    "fr": "dhammapada/fr_dhp_110.mp3"
+    "fr": "dhammapada/fr_dhp_110.mp3",
+    "sv": "dhammapada/sv_dhp_110.mp3"
    },
    "verified": false
   },
@@ -3544,7 +3754,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -3560,7 +3771,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vassasataṃ",
@@ -3576,7 +3788,8 @@
      "vi": "trăm năm",
      "sw": "miaka mia",
      "es": "cien años",
-     "fr": "cent ans"
+     "fr": "cent ans",
+     "sv": "hundra år"
     },
     {
      "pi": "jīve",
@@ -3592,7 +3805,8 @@
      "vi": "sống",
      "sw": "angeishi, aishi",
      "es": "viva",
-     "fr": "vivrait"
+     "fr": "vivrait",
+     "sv": "skulle leva"
     },
     {
      "pi": "duppañño",
@@ -3609,7 +3823,8 @@
      "vi": "không trí tuệ",
      "sw": "bila hekima",
      "es": "sin sabiduría",
-     "fr": "sans sagesse"
+     "fr": "sans sagesse",
+     "sv": "utan vishet"
     },
     {
      "pi": "asamāhito",
@@ -3625,7 +3840,8 @@
      "vi": "không định tâm",
      "sw": "bila umoja wa moyo",
      "es": "sin concentración",
-     "fr": "sans concentration"
+     "fr": "sans concentration",
+     "sv": "utan koncentration"
     },
     {
      "pi": "ekāhaṃ",
@@ -3641,7 +3857,8 @@
      "vi": "một ngày",
      "sw": "siku moja",
      "es": "un solo día",
-     "fr": "un seul jour"
+     "fr": "un seul jour",
+     "sv": "en dag"
     },
     {
      "pi": "jīvitaṃ",
@@ -3657,7 +3874,8 @@
      "vi": "tuổi thọ, sự sống",
      "sw": "maisha",
      "es": "la vida",
-     "fr": "la vie, la longévité"
+     "fr": "la vie, la longévité",
+     "sv": "liv, livslängd"
     },
     {
      "pi": "seyyo",
@@ -3673,7 +3891,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "paññavantassa",
@@ -3690,7 +3909,8 @@
      "vi": "của người có trí tuệ",
      "sw": "wa mwenye hekima",
      "es": "de quien es sabio",
-     "fr": "de celui qui est sage"
+     "fr": "de celui qui est sage",
+     "sv": "av den som är vis"
     },
     {
      "pi": "jhāyino",
@@ -3707,7 +3927,8 @@
      "vi": "thiền định",
      "sw": "wakitafakari, anayetafakari",
      "es": "meditando",
-     "fr": "méditant"
+     "fr": "méditant",
+     "sv": "mediterande"
     }
    ],
    "en_literal": "One who should live a hundred years without wisdom, unconcentrated: better is one day's life of one who is wise and meditating.",
@@ -3724,7 +3945,8 @@
     "si": "ප්‍රඥාවක් නැතිව, සමාධියක් නැතිව සියවසක් ජීවත් වීමට වඩා, ප්‍රඥාවන්තව භාවනා කරන කෙනෙකුගේ එක් දිනක ජීවිතය උතුම් ය.",
     "vi": "Hơn sống trăm năm mà không trí tuệ, không định tâm là sống một ngày có trí tuệ và thiền định.",
     "sw": "Kuishi siku moja kama mtu mwenye hekima anayetafakari ni bora kuliko kuishi miaka mia bila hekima na bila umoja wa moyo.",
-    "fr": "Mieux que cent ans vécus sans sagesse et sans concentration vaut un seul jour vécu par celui qui est sage et médite."
+    "fr": "Mieux que cent ans vécus sans sagesse et sans concentration vaut un seul jour vécu par celui qui est sage et médite.",
+    "sv": "Bättre än att leva hundra år utan vishet och utan koncentration är att leva en enda dag i vishet och meditation."
    },
    "tr_status": {
     "en": "draft",
@@ -3737,7 +3959,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3756,7 +3979,8 @@
     "si": "dhammapada/si_dhp_111.mp3",
     "vi": "dhammapada/vi_dhp_111.mp3",
     "sw": "dhammapada/sw_dhp_111.mp3",
-    "fr": "dhammapada/fr_dhp_111.mp3"
+    "fr": "dhammapada/fr_dhp_111.mp3",
+    "sv": "dhammapada/sv_dhp_111.mp3"
    },
    "verified": false
   },
@@ -3793,7 +4017,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -3809,7 +4034,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vassasataṃ",
@@ -3825,7 +4051,8 @@
      "vi": "trăm năm",
      "sw": "miaka mia",
      "es": "cien años",
-     "fr": "cent ans"
+     "fr": "cent ans",
+     "sv": "hundra år"
     },
     {
      "pi": "jīve",
@@ -3841,7 +4068,8 @@
      "vi": "sống",
      "sw": "angeishi, aishi",
      "es": "viva",
-     "fr": "vivrait"
+     "fr": "vivrait",
+     "sv": "skulle leva"
     },
     {
      "pi": "kusīto",
@@ -3857,7 +4085,8 @@
      "vi": "biếng nhác",
      "sw": "mvivu",
      "es": "perezoso",
-     "fr": "paresseux"
+     "fr": "paresseux",
+     "sv": "lat"
     },
     {
      "pi": "hīnavīriyo",
@@ -3874,7 +4103,8 @@
      "vi": "thiếu tinh tấn",
      "sw": "asiye na juhudi",
      "es": "sin energía, de energía débil",
-     "fr": "sans énergie, d’énergie faible"
+     "fr": "sans énergie, d’énergie faible",
+     "sv": "med svag energi"
     },
     {
      "pi": "ekāhaṃ",
@@ -3890,7 +4120,8 @@
      "vi": "một ngày",
      "sw": "siku moja",
      "es": "un solo día",
-     "fr": "un seul jour"
+     "fr": "un seul jour",
+     "sv": "en dag"
     },
     {
      "pi": "jīvitaṃ",
@@ -3906,7 +4137,8 @@
      "vi": "tuổi thọ, sự sống",
      "sw": "maisha",
      "es": "la vida",
-     "fr": "la vie, la longévité"
+     "fr": "la vie, la longévité",
+     "sv": "liv, livslängd"
     },
     {
      "pi": "seyyo",
@@ -3922,7 +4154,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "vīriyaṃ",
@@ -3939,7 +4172,8 @@
      "vi": "tinh tấn",
      "sw": "juhudi",
      "es": "la energía, el esfuerzo",
-     "fr": "l’énergie, l’effort"
+     "fr": "l’énergie, l’effort",
+     "sv": "energi"
     },
     {
      "pi": "ārabhato",
@@ -3955,7 +4189,8 @@
      "vi": "của người kiên trì",
      "sw": "wa anayeamsha",
      "es": "de quien despierta (se esfuerza)",
-     "fr": "de celui qui fait (un effort ferme)"
+     "fr": "de celui qui fait (un effort ferme)",
+     "sv": "av den som väcker"
     },
     {
      "pi": "daḷhaṃ",
@@ -3971,7 +4206,8 @@
      "vi": "kiên quyết",
      "sw": "kwa uthabiti",
      "es": "firmemente",
-     "fr": "fermement"
+     "fr": "fermement",
+     "sv": "beslutsamt, fast"
     }
    ],
    "en_literal": "One who should live a hundred years lazy, of weak energy: better is one day's life of one who firmly arouses energy.",
@@ -3988,7 +4224,8 @@
     "si": "කම්මැලිව, වීර්‍යය අඩුව සියවසක් ජීවත් වීමට වඩා, දැඩි වීර්‍යයෙන් යුත් කෙනෙකුගේ එක් දිනක ජීවිතය උතුම් ය.",
     "vi": "Hơn sống trăm năm biếng nhác, thiếu tinh tấn là sống một ngày kiên trì tinh tấn.",
     "sw": "Kuishi siku moja kama mtu anayejitahidi kwa juhudi thabiti ni bora kuliko kuishi miaka mia katika uvivu na juhudi hafifu.",
-    "fr": "Mieux que cent ans vécus dans la paresse et un effort mou vaut un seul jour vécu par celui qui fait un effort ferme."
+    "fr": "Mieux que cent ans vécus dans la paresse et un effort mou vaut un seul jour vécu par celui qui fait un effort ferme.",
+    "sv": "Bättre än att leva hundra år i lättja och med svag energi är att leva en enda dag i fast och energisk strävan."
    },
    "tr_status": {
     "en": "draft",
@@ -4001,7 +4238,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -4020,7 +4258,8 @@
     "si": "dhammapada/si_dhp_112.mp3",
     "vi": "dhammapada/vi_dhp_112.mp3",
     "sw": "dhammapada/sw_dhp_112.mp3",
-    "fr": "dhammapada/fr_dhp_112.mp3"
+    "fr": "dhammapada/fr_dhp_112.mp3",
+    "sv": "dhammapada/sv_dhp_112.mp3"
    },
    "verified": false
   },
@@ -4057,7 +4296,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -4073,7 +4313,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vassasataṃ",
@@ -4089,7 +4330,8 @@
      "vi": "trăm năm",
      "sw": "miaka mia",
      "es": "cien años",
-     "fr": "cent ans"
+     "fr": "cent ans",
+     "sv": "hundra år"
     },
     {
      "pi": "jīve",
@@ -4105,7 +4347,8 @@
      "vi": "sống",
      "sw": "angeishi, aishi",
      "es": "viva",
-     "fr": "vivrait"
+     "fr": "vivrait",
+     "sv": "skulle leva"
     },
     {
      "pi": "apassaṃ",
@@ -4121,7 +4364,8 @@
      "vi": "không thấy",
      "sw": "bila kuona",
      "es": "sin ver",
-     "fr": "sans voir"
+     "fr": "sans voir",
+     "sv": "utan att se"
     },
     {
      "pi": "udayabbayaṃ",
@@ -4138,7 +4382,8 @@
      "vi": "sự sinh diệt",
      "sw": "kuzuka na kutoweka",
      "es": "el surgir y el desaparecer",
-     "fr": "l’apparition et la disparition"
+     "fr": "l’apparition et la disparition",
+     "sv": "uppkomst och försvinnande"
     },
     {
      "pi": "ekāhaṃ",
@@ -4154,7 +4399,8 @@
      "vi": "một ngày",
      "sw": "siku moja",
      "es": "un solo día",
-     "fr": "un seul jour"
+     "fr": "un seul jour",
+     "sv": "en dag"
     },
     {
      "pi": "jīvitaṃ",
@@ -4170,7 +4416,8 @@
      "vi": "tuổi thọ, sự sống",
      "sw": "maisha",
      "es": "la vida",
-     "fr": "la vie, la longévité"
+     "fr": "la vie, la longévité",
+     "sv": "liv, livslängd"
     },
     {
      "pi": "seyyo",
@@ -4186,7 +4433,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "passato",
@@ -4202,7 +4450,8 @@
      "vi": "của người thấy được",
      "sw": "wa anayeona",
      "es": "de quien ve",
-     "fr": "de celui qui voit"
+     "fr": "de celui qui voit",
+     "sv": "av den som ser"
     },
     {
      "pi": "udayabbayaṃ",
@@ -4219,7 +4468,8 @@
      "vi": "sự sinh diệt",
      "sw": "kuzuka na kutoweka",
      "es": "el surgir y el desaparecer",
-     "fr": "l’apparition et la disparition"
+     "fr": "l’apparition et la disparition",
+     "sv": "uppkomst och försvinnande"
     }
    ],
    "en_literal": "One who should live a hundred years not seeing arising and passing away: better is one day's life of one who sees arising and passing away.",
@@ -4236,7 +4486,8 @@
     "si": "දේවල් හටගැනීම හා නැතිවීම නොදැක සියවසක් ජීවත් වීමට වඩා, එය දකින කෙනෙකුගේ එක් දිනක ජීවිතය උතුම් ය.",
     "vi": "Hơn sống trăm năm mà không thấy sự sinh diệt của vạn pháp là sống một ngày thấy được sự sinh diệt ấy.",
     "sw": "Kuishi siku moja kama mtu anayeona jinsi mambo yanavyozuka na kutoweka ni bora kuliko kuishi miaka mia bila kuona jinsi mambo yanavyozuka na kutoweka.",
-    "fr": "Mieux que cent ans vécus sans voir comment les choses apparaissent et disparaissent vaut un seul jour vécu par celui qui le voit."
+    "fr": "Mieux que cent ans vécus sans voir comment les choses apparaissent et disparaissent vaut un seul jour vécu par celui qui le voit.",
+    "sv": "Bättre än att leva hundra år utan att se hur allt uppstår och försvinner är att leva en enda dag och se det."
    },
    "tr_status": {
     "en": "draft",
@@ -4249,7 +4500,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -4283,7 +4535,8 @@
     "si": "dhammapada/si_dhp_113.mp3",
     "vi": "dhammapada/vi_dhp_113.mp3",
     "sw": "dhammapada/sw_dhp_113.mp3",
-    "fr": "dhammapada/fr_dhp_113.mp3"
+    "fr": "dhammapada/fr_dhp_113.mp3",
+    "sv": "dhammapada/sv_dhp_113.mp3"
    },
    "verified": false
   },
@@ -4320,7 +4573,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -4336,7 +4590,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vassasataṃ",
@@ -4352,7 +4607,8 @@
      "vi": "trăm năm",
      "sw": "miaka mia",
      "es": "cien años",
-     "fr": "cent ans"
+     "fr": "cent ans",
+     "sv": "hundra år"
     },
     {
      "pi": "jīve",
@@ -4368,7 +4624,8 @@
      "vi": "sống",
      "sw": "angeishi, aishi",
      "es": "viva",
-     "fr": "vivrait"
+     "fr": "vivrait",
+     "sv": "skulle leva"
     },
     {
      "pi": "apassaṃ",
@@ -4384,7 +4641,8 @@
      "vi": "không thấy",
      "sw": "bila kuona",
      "es": "sin ver",
-     "fr": "sans voir"
+     "fr": "sans voir",
+     "sv": "utan att se"
     },
     {
      "pi": "amataṃ",
@@ -4401,7 +4659,8 @@
      "vi": "bất tử",
      "sw": "kutokufa",
      "es": "inmortal",
-     "fr": "immortel"
+     "fr": "immortel",
+     "sv": "det dödlösa"
     },
     {
      "pi": "padaṃ",
@@ -4417,7 +4676,8 @@
      "vi": "cảnh giới",
      "sw": "hali, njia",
      "es": "el estado, el camino",
-     "fr": "l’état, le chemin"
+     "fr": "l’état, le chemin",
+     "sv": "tillstånd, väg"
     },
     {
      "pi": "ekāhaṃ",
@@ -4433,7 +4693,8 @@
      "vi": "một ngày",
      "sw": "siku moja",
      "es": "un solo día",
-     "fr": "un seul jour"
+     "fr": "un seul jour",
+     "sv": "en dag"
     },
     {
      "pi": "jīvitaṃ",
@@ -4449,7 +4710,8 @@
      "vi": "tuổi thọ, sự sống",
      "sw": "maisha",
      "es": "la vida",
-     "fr": "la vie, la longévité"
+     "fr": "la vie, la longévité",
+     "sv": "liv, livslängd"
     },
     {
      "pi": "seyyo",
@@ -4465,7 +4727,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "passato",
@@ -4481,7 +4744,8 @@
      "vi": "của người thấy được",
      "sw": "wa anayeona",
      "es": "de quien ve",
-     "fr": "de celui qui voit"
+     "fr": "de celui qui voit",
+     "sv": "av den som ser"
     },
     {
      "pi": "amataṃ",
@@ -4498,7 +4762,8 @@
      "vi": "bất tử",
      "sw": "kutokufa",
      "es": "inmortal",
-     "fr": "immortel"
+     "fr": "immortel",
+     "sv": "det dödlösa"
     },
     {
      "pi": "padaṃ",
@@ -4514,7 +4779,8 @@
      "vi": "cảnh giới",
      "sw": "hali, njia",
      "es": "el estado, el camino",
-     "fr": "l’état, le chemin"
+     "fr": "l’état, le chemin",
+     "sv": "tillstånd, väg"
     }
    ],
    "en_literal": "One who should live a hundred years not seeing the deathless state: better is one day's life of one who sees the deathless state.",
@@ -4531,7 +4797,8 @@
     "si": "අමෘත පදය (නිවන) නොදැක සියවසක් ජීවත් වීමට වඩා, එය දකින කෙනෙකුගේ එක් දිනක ජීවිතය උතුම් ය.",
     "vi": "Hơn sống trăm năm mà không thấy cảnh giới bất tử là sống một ngày thấy được cảnh giới bất tử.",
     "sw": "Kuishi siku moja kama mtu anayeiona hali ya kutokufa ni bora kuliko kuishi miaka mia bila kuona hali ya kutokufa.",
-    "fr": "Mieux que cent ans vécus sans voir l’Immortel vaut un seul jour vécu par celui qui le voit."
+    "fr": "Mieux que cent ans vécus sans voir l’Immortel vaut un seul jour vécu par celui qui le voit.",
+    "sv": "Bättre än att leva hundra år utan att se det dödlösa är att leva en enda dag och se det."
    },
    "tr_status": {
     "en": "draft",
@@ -4544,7 +4811,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -4571,7 +4839,8 @@
     "si": "dhammapada/si_dhp_114.mp3",
     "vi": "dhammapada/vi_dhp_114.mp3",
     "sw": "dhammapada/sw_dhp_114.mp3",
-    "fr": "dhammapada/fr_dhp_114.mp3"
+    "fr": "dhammapada/fr_dhp_114.mp3",
+    "sv": "dhammapada/sv_dhp_114.mp3"
    },
    "verified": false
   },
@@ -4608,7 +4877,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "ca",
@@ -4624,7 +4894,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vassasataṃ",
@@ -4640,7 +4911,8 @@
      "vi": "trăm năm",
      "sw": "miaka mia",
      "es": "cien años",
-     "fr": "cent ans"
+     "fr": "cent ans",
+     "sv": "hundra år"
     },
     {
      "pi": "jīve",
@@ -4656,7 +4928,8 @@
      "vi": "sống",
      "sw": "angeishi, aishi",
      "es": "viva",
-     "fr": "vivrait"
+     "fr": "vivrait",
+     "sv": "skulle leva"
     },
     {
      "pi": "apassaṃ",
@@ -4672,7 +4945,8 @@
      "vi": "không thấy",
      "sw": "bila kuona",
      "es": "sin ver",
-     "fr": "sans voir"
+     "fr": "sans voir",
+     "sv": "utan att se"
     },
     {
      "pi": "dhammaṃ",
@@ -4689,7 +4963,8 @@
      "vi": "Pháp",
      "sw": "Dhamma",
      "es": "el Dhamma",
-     "fr": "le Dhamma"
+     "fr": "le Dhamma",
+     "sv": "Dhamma"
     },
     {
      "pi": "uttamaṃ",
@@ -4705,7 +4980,8 @@
      "vi": "cao quý nhất, tối thượng",
      "sw": "bora kuliko zote, ya juu kabisa",
      "es": "la más alta, supremo",
-     "fr": "le plus haut, suprême"
+     "fr": "le plus haut, suprême",
+     "sv": "högst, främst"
     },
     {
      "pi": "ekāhaṃ",
@@ -4721,7 +4997,8 @@
      "vi": "một ngày",
      "sw": "siku moja",
      "es": "un solo día",
-     "fr": "un seul jour"
+     "fr": "un seul jour",
+     "sv": "en dag"
     },
     {
      "pi": "jīvitaṃ",
@@ -4737,7 +5014,8 @@
      "vi": "tuổi thọ, sự sống",
      "sw": "maisha",
      "es": "la vida",
-     "fr": "la vie, la longévité"
+     "fr": "la vie, la longévité",
+     "sv": "liv, livslängd"
     },
     {
      "pi": "seyyo",
@@ -4753,7 +5031,8 @@
      "vi": "tốt hơn",
      "sw": "bora zaidi",
      "es": "mejor (más bien)",
-     "fr": "mieux (plus de bien)"
+     "fr": "mieux (plus de bien)",
+     "sv": "bättre"
     },
     {
      "pi": "passato",
@@ -4769,7 +5048,8 @@
      "vi": "của người thấy được",
      "sw": "wa anayeona",
      "es": "de quien ve",
-     "fr": "de celui qui voit"
+     "fr": "de celui qui voit",
+     "sv": "av den som ser"
     },
     {
      "pi": "dhammaṃ",
@@ -4786,7 +5066,8 @@
      "vi": "Pháp",
      "sw": "Dhamma",
      "es": "el Dhamma",
-     "fr": "le Dhamma"
+     "fr": "le Dhamma",
+     "sv": "Dhamma"
     },
     {
      "pi": "uttamaṃ",
@@ -4802,7 +5083,8 @@
      "vi": "cao quý nhất, tối thượng",
      "sw": "bora kuliko zote, ya juu kabisa",
      "es": "la más alta, supremo",
-     "fr": "le plus haut, suprême"
+     "fr": "le plus haut, suprême",
+     "sv": "högst, främst"
     }
    ],
    "en_literal": "One who should live a hundred years not seeing the highest Dhamma: better is one day's life of one who sees the highest Dhamma.",
@@ -4819,7 +5101,8 @@
     "si": "උතුම් ධර්මය නොදැක සියවසක් ජීවත් වීමට වඩා, එය දකින කෙනෙකුගේ එක් දිනක ජීවිතය උතුම් ය.",
     "vi": "Hơn sống trăm năm mà không thấy Pháp tối thượng là sống một ngày thấy được Pháp tối thượng.",
     "sw": "Kuishi siku moja kama mtu anayeiona Dhamma iliyo kuu ni bora kuliko kuishi miaka mia bila kuona Dhamma iliyo kuu.",
-    "fr": "Mieux que cent ans vécus sans voir le Dhamma suprême vaut un seul jour vécu par celui qui le voit."
+    "fr": "Mieux que cent ans vécus sans voir le Dhamma suprême vaut un seul jour vécu par celui qui le voit.",
+    "sv": "Bättre än att leva hundra år utan att se den högsta Dhamma är att leva en enda dag och se den."
    },
    "tr_status": {
     "en": "draft",
@@ -4832,7 +5115,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -4851,7 +5135,8 @@
     "si": "dhammapada/si_dhp_115.mp3",
     "vi": "dhammapada/vi_dhp_115.mp3",
     "sw": "dhammapada/sw_dhp_115.mp3",
-    "fr": "dhammapada/fr_dhp_115.mp3"
+    "fr": "dhammapada/fr_dhp_115.mp3",
+    "sv": "dhammapada/sv_dhp_115.mp3"
    },
    "verified": false
   }

@@ -17,8 +17,9 @@
 Some costs (internet connection, computer) are shared with the maintainer's personal use; they are counted only in part.
 
 #### Where
-- GitHub Sponsors (monthly or one-time)
+- GitHub Sponsors (monthly or one-time): https://github.com/sponsors/ti1979
+- WhyDonate: https://whydonate.com/fundraising/help-sustain-anupada-s-free-early-buddhism-platform
 - Ko-fi (planned)
 
 #### Reporting
-Once a year: how much was received and what it was used for. Supporters' names are not published.
+Once a year: how much was received and what it was used for. Supporters' names are not published on this site or in this repository. The donation services have their own display settings.

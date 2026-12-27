@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 7,
  "range": "90-99",
@@ -51,7 +51,8 @@
      "vi": "của người đã đi hết đoạn đường",
      "sw": "kwa aliyemaliza safari",
      "es": "para quien ha terminado el viaje",
-     "fr": "pour celui qui a achevé le voyage"
+     "fr": "pour celui qui a achevé le voyage",
+     "sv": "av den som har avslutat resan"
     },
     {
      "pi": "visokassa",
@@ -67,7 +68,8 @@
      "vi": "không còn sầu muộn",
      "sw": "bila huzuni",
      "es": "libre de pesar",
-     "fr": "libre de chagrin"
+     "fr": "libre de chagrin",
+     "sv": "fri från sorg"
     },
     {
      "pi": "vippamuttassa",
@@ -84,7 +86,8 @@
      "vi": "giải thoát hoàn toàn",
      "sw": "aliyeachiliwa huru kabisa",
      "es": "liberado",
-     "fr": "délivré"
+     "fr": "délivré",
+     "sv": "helt befriad"
     },
     {
      "pi": "sabbadhi",
@@ -100,7 +103,8 @@
      "vi": "về mọi mặt",
      "sw": "kwa kila namna",
      "es": "en todo sentido",
-     "fr": "de toutes parts"
+     "fr": "de toutes parts",
+     "sv": "i alla avseenden"
     },
     {
      "pi": "sabbaganthappahīnassa",
@@ -116,7 +120,8 @@
      "vi": "đã cởi bỏ mọi trói buộc",
      "sw": "aliyeacha vifungo vyote",
      "es": "con todos los lazos deshechos",
-     "fr": "dont tous les liens sont défaits"
+     "fr": "dont tous les liens sont défaits",
+     "sv": "som har löst alla knutar"
     },
     {
      "pi": "pariḷāho",
@@ -132,7 +137,8 @@
      "vi": "cơn sốt phiền não",
      "sw": "homa, kuungua",
      "es": "la fiebre, el ardor",
-     "fr": "la fièvre, la brûlure"
+     "fr": "la fièvre, la brûlure",
+     "sv": "feber, hetta"
     },
     {
      "pi": "na",
@@ -148,7 +154,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "vijjati",
@@ -164,7 +171,8 @@
      "vi": "có, được thấy",
      "sw": "hupatikana, kuna",
      "es": "hay, se encuentra",
-     "fr": "il y a, se trouve"
+     "fr": "il y a, se trouve",
+     "sv": "finns"
     }
    ],
    "en_literal": "For one who has completed the journey, free from sorrow, fully released in every respect, who has abandoned all ties, no fever is found.",
@@ -181,7 +189,8 @@
     "si": "ගමන නිම කළ, ශෝකයෙන් තොර, සෑම අතින්ම නිදහස් වූ, සියලු බැඳීම් බිඳ දැමූ තැනැත්තාට කිසිදු දැවිල්ලක් නැත.",
     "vi": "Với người đã đi hết đoạn đường, không còn sầu muộn, giải thoát hoàn toàn, đã cởi bỏ mọi trói buộc, không còn cơn sốt phiền não nào nữa.",
     "sw": "Kwa yule aliyemaliza safari, asiye na huzuni, aliyeachiliwa huru kwa kila namna, ambaye kila kifungo chake kimefunguliwa, hakuna tena homa.",
-    "fr": "Pour celui qui a achevé le voyage, libre de chagrin, délivré de toutes parts, dont tous les liens sont défaits, il n’y a plus de fièvre."
+    "fr": "Pour celui qui a achevé le voyage, libre de chagrin, délivré de toutes parts, dont tous les liens sont défaits, il n’y a plus de fièvre.",
+    "sv": "Den som har avslutat resan, som är fri från sorg, befriad i alla avseenden och har löst alla knutar – för den finns ingen feber längre."
    },
    "tr_status": {
     "en": "draft",
@@ -194,7 +203,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -224,6 +234,13 @@
      "text": "Kwa mujibu wa maelezo ya kale, “homa” ni joto la tamaa na mateso ya moyo. Mstari huu unamhusu arahant, aliyeamka kikamilifu.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "Enligt kommentaren är ”febern” begärets och lidandets hetta. Kapitlet beskriver arahanten, den fullt uppvaknade.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -242,7 +259,8 @@
     "si": "dhammapada/si_dhp_090.mp3",
     "vi": "dhammapada/vi_dhp_090.mp3",
     "sw": "dhammapada/sw_dhp_090.mp3",
-    "fr": "dhammapada/fr_dhp_090.mp3"
+    "fr": "dhammapada/fr_dhp_090.mp3",
+    "sv": "dhammapada/sv_dhp_090.mp3"
    },
    "verified": false
   },
@@ -279,7 +297,8 @@
      "vi": "nỗ lực, lên đường",
      "sw": "hujitahidi, huondoka",
      "es": "se esfuerzan, se ponen en marcha",
-     "fr": "persévèrent, se mettent en route"
+     "fr": "persévèrent, se mettent en route",
+     "sv": "strävar, ger sig av"
     },
     {
      "pi": "satīmanto",
@@ -296,7 +315,8 @@
      "vi": "người có chánh niệm",
      "sw": "wenye umakini",
      "es": "los atentos",
-     "fr": "les êtres attentifs"
+     "fr": "les êtres attentifs",
+     "sv": "de uppmärksamma"
     },
     {
      "pi": "na",
@@ -312,7 +332,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "nikete",
@@ -328,7 +349,8 @@
      "vi": "nơi chỗ ở",
      "sw": "katika makazi (ya kudumu)",
      "es": "en un hogar fijo",
-     "fr": "dans une demeure fixe"
+     "fr": "dans une demeure fixe",
+     "sv": "i en bostad"
     },
     {
      "pi": "ramanti",
@@ -344,7 +366,8 @@
      "vi": "niềm vui",
      "sw": "furaha, hufurahia",
      "es": "el deleite",
-     "fr": "la joie, le plaisir"
+     "fr": "la joie, le plaisir",
+     "sv": "glädje"
     },
     {
      "pi": "te",
@@ -360,7 +383,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     },
     {
      "pi": "haṃsā",
@@ -376,7 +400,8 @@
      "vi": "thiên nga",
      "sw": "bata-maji weupe",
      "es": "los cisnes",
-     "fr": "les cygnes"
+     "fr": "les cygnes",
+     "sv": "svanar, gäss"
     },
     {
      "pi": "iva",
@@ -392,7 +417,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "pallalaṃ",
@@ -408,7 +434,8 @@
      "vi": "ao hồ",
      "sw": "bwawa",
      "es": "un estanque",
-     "fr": "l’étang"
+     "fr": "l’étang",
+     "sv": "en damm"
     },
     {
      "pi": "hitvā",
@@ -424,7 +451,8 @@
      "vi": "rời bỏ",
      "sw": "wakiacha, baada ya kuacha",
      "es": "dejando",
-     "fr": "quittant"
+     "fr": "quittant",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "okaṃ",
@@ -440,7 +468,8 @@
      "vi": "nơi ở",
      "sw": "nyumba, makazi",
      "es": "el hogar",
-     "fr": "la maison"
+     "fr": "la maison",
+     "sv": "hem"
     },
     {
      "pi": "okaṃ",
@@ -456,7 +485,8 @@
      "vi": "(hết) nơi ở (này đến nơi ở khác)",
      "sw": "(baada ya) nyumba",
      "es": "(y) hogar",
-     "fr": "(et) maison"
+     "fr": "(et) maison",
+     "sv": "(och) hem"
     },
     {
      "pi": "jahanti",
@@ -472,7 +502,8 @@
      "vi": "rời bỏ",
      "sw": "huacha",
      "es": "dejan atrás",
-     "fr": "laissent derrière eux"
+     "fr": "laissent derrière eux",
+     "sv": "lämnar"
     },
     {
      "pi": "te",
@@ -488,7 +519,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     }
    ],
    "en_literal": "The mindful make effort; they do not delight in a dwelling. Like swans leaving a pond, they leave home after home.",
@@ -505,7 +537,8 @@
     "si": "සිහියෙන් යුත් අය උත්සාහ කරති; ඔවුහු එක් තැනක ස්ථිර නිවසකට නොඇලෙති. විලක් හැර යන හංසයන් මෙන්, ඔවුහු නිවසින් නිවසට අත්හැර යති.",
     "vi": "Người có chánh niệm luôn nỗ lực; họ không ưa thích chỗ ở cố định. Như thiên nga rời bỏ ao hồ, họ rời bỏ hết nơi ở này đến nơi ở khác.",
     "sw": "Wenye umakini huendelea kujitahidi; hawafurahii makazi ya kudumu. Kama bata-maji weupe wanaoacha bwawa, wao huacha nyumba baada ya nyumba nyuma yao.",
-    "fr": "Les êtres attentifs persévèrent ; ils ne se plaisent pas dans une demeure fixe. Comme les cygnes quittent l’étang, ils laissent derrière eux maison après maison."
+    "fr": "Les êtres attentifs persévèrent ; ils ne se plaisent pas dans une demeure fixe. Comme les cygnes quittent l’étang, ils laissent derrière eux maison après maison.",
+    "sv": "De uppmärksamma strävar vidare; de trivs inte i en fast bostad. Som svanar lämnar en damm, lämnar de hem efter hem bakom sig."
    },
    "tr_status": {
     "en": "draft",
@@ -518,7 +551,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -559,7 +593,8 @@
     "si": "dhammapada/si_dhp_091.mp3",
     "vi": "dhammapada/vi_dhp_091.mp3",
     "sw": "dhammapada/sw_dhp_091.mp3",
-    "fr": "dhammapada/fr_dhp_091.mp3"
+    "fr": "dhammapada/fr_dhp_091.mp3",
+    "sv": "dhammapada/sv_dhp_091.mp3"
    },
    "verified": false
   },
@@ -602,7 +637,8 @@
      "vi": "những ai mà",
      "sw": "ambao ... wao",
      "es": "de quienes",
-     "fr": "de qui, dont"
+     "fr": "de qui, dont",
+     "sv": "vars"
     },
     {
      "pi": "sannicayo",
@@ -618,7 +654,8 @@
      "vi": "sự tích trữ",
      "sw": "kujilimbikizia",
      "es": "la acumulación",
-     "fr": "l’accumulation"
+     "fr": "l’accumulation",
+     "sv": "samlande, förråd"
     },
     {
      "pi": "natthi",
@@ -634,7 +671,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "ye",
@@ -650,7 +688,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "pariññātabhojanā",
@@ -666,7 +705,8 @@
      "vi": "hiểu rõ về thức ăn",
      "sw": "wanaoelewa chakula ipasavyo",
      "es": "que comprenden bien el alimento",
-     "fr": "qui comprennent justement la nourriture"
+     "fr": "qui comprennent justement la nourriture",
+     "sv": "som förstår födan rätt"
     },
     {
      "pi": "suññato",
@@ -683,7 +723,8 @@
      "vi": "không (tánh không)",
      "sw": "utupu",
      "es": "vacía (vacuidad)",
-     "fr": "vide (la vacuité)"
+     "fr": "vide (la vacuité)",
+     "sv": "tom (tomhet)"
     },
     {
      "pi": "animitto",
@@ -700,7 +741,8 @@
      "vi": "vô tướng",
      "sw": "usio na alama",
      "es": "sin señales",
-     "fr": "sans signe"
+     "fr": "sans signe",
+     "sv": "teckenlös"
     },
     {
      "pi": "ca",
@@ -716,7 +758,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vimokkho",
@@ -733,7 +776,8 @@
      "vi": "giải thoát",
      "sw": "uhuru, kuachiliwa huru",
      "es": "la liberación",
-     "fr": "la délivrance"
+     "fr": "la délivrance",
+     "sv": "befrielse"
     },
     {
      "pi": "yesaṃ",
@@ -749,7 +793,8 @@
      "vi": "những ai mà",
      "sw": "ambao ... wao, ambaye ... wake",
      "es": "cuyo, cuya",
-     "fr": "dont"
+     "fr": "dont",
+     "sv": "vars"
     },
     {
      "pi": "gocaro",
@@ -765,7 +810,8 @@
      "vi": "cảnh giới",
      "sw": "eneo, lengo",
      "es": "el ámbito",
-     "fr": "le domaine"
+     "fr": "le domaine",
+     "sv": "område, fält"
     },
     {
      "pi": "ākāse",
@@ -781,7 +827,8 @@
      "vi": "trên trời, trên không trung",
      "sw": "angani",
      "es": "en el cielo",
-     "fr": "dans le ciel"
+     "fr": "dans le ciel",
+     "sv": "i skyn"
     },
     {
      "pi": "iva",
@@ -797,7 +844,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "sakuntānaṃ",
@@ -813,7 +861,8 @@
      "vi": "của chim",
      "sw": "ya ndege",
      "es": "de las aves",
-     "fr": "des oiseaux"
+     "fr": "des oiseaux",
+     "sv": "fåglars"
     },
     {
      "pi": "gati",
@@ -829,7 +878,8 @@
      "vi": "đường bay, dấu vết",
      "sw": "njia, mwendo",
      "es": "el camino, el vuelo",
-     "fr": "le chemin, le vol"
+     "fr": "le chemin, le vol",
+     "sv": "väg, färd"
     },
     {
      "pi": "tesaṃ",
@@ -845,7 +895,8 @@
      "vi": "của họ",
      "sw": "yao",
      "es": "su, de ellos",
-     "fr": "leur"
+     "fr": "leur",
+     "sv": "deras"
     },
     {
      "pi": "durannayā",
@@ -861,7 +912,8 @@
      "vi": "khó tìm",
      "sw": "vigumu kuifuatilia",
      "es": "difícil de rastrear",
-     "fr": "difficile à suivre"
+     "fr": "difficile à suivre",
+     "sv": "svår att följa"
     }
    ],
    "en_literal": "Those who have no hoarding, who fully understand food, whose range is liberation that is empty and signless: their track is hard to trace, like that of birds in the sky.",
@@ -878,7 +930,8 @@
     "si": "යමෙක් කිසිවක් රැස් නොකරයි ද, ආහාරය මනාව දනී ද, සුඤ්ඤත සහ අනිමිත්ත යන විමුක්තිය අරමුණු කොට ගනී ද, අහසේ පියාඹන කුරුල්ලන්ගේ මඟ මෙන් ඔවුන්ගේ මඟ සොයා ගැනීම දුෂ්කර ය.",
     "vi": "Những ai không tích trữ, hiểu rõ về thức ăn, lấy giải thoát — không và vô tướng — làm cảnh giới, dấu vết của họ khó tìm như đường bay của chim trên trời.",
     "sw": "Wale wasiojilimbikizia chochote, wanaoelewa chakula ipasavyo, ambao lengo lao ni uhuru — utupu na usio na alama: njia yao ni vigumu kuifuatilia kama njia ya ndege angani.",
-    "fr": "Ceux qui n’amassent rien, qui comprennent justement la nourriture, dont le domaine est la délivrance, vide et sans signe : leur chemin est aussi difficile à suivre que le vol des oiseaux dans le ciel."
+    "fr": "Ceux qui n’amassent rien, qui comprennent justement la nourriture, dont le domaine est la délivrance, vide et sans signe : leur chemin est aussi difficile à suivre que le vol des oiseaux dans le ciel.",
+    "sv": "De som inte samlar på sig något och som förstår födan rätt, vars område är befrielsen, tom och teckenlös – deras väg är lika svår att följa som fåglarnas i skyn."
    },
    "tr_status": {
     "en": "draft",
@@ -891,7 +944,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -949,6 +1003,13 @@
      "text": "“Utupu” (suññata) na “usio na alama” (animitta) ni majina ya uhuru wa Nibbāna: hauna kitu cha kushikilia wala alama ya tamaa, chuki au ujinga.",
      "basis": "msamiati wa mradi (glossary)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Tom” (suññata) och ”teckenlös” (animitta) är namn på befrielsen, Nibbāna: där finns inget att fästa sig vid och inget tecken av begär, hat eller villfarelse.",
+     "basis": "projektets ordlista",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -967,7 +1028,8 @@
     "si": "dhammapada/si_dhp_092.mp3",
     "vi": "dhammapada/vi_dhp_092.mp3",
     "sw": "dhammapada/sw_dhp_092.mp3",
-    "fr": "dhammapada/fr_dhp_092.mp3"
+    "fr": "dhammapada/fr_dhp_092.mp3",
+    "sv": "dhammapada/sv_dhp_092.mp3"
    },
    "verified": false
   },
@@ -1005,7 +1067,8 @@
      "vi": "những ai mà",
      "sw": "ambao ... wao, ambaye ... wake",
      "es": "cuyo, cuya",
-     "fr": "dont"
+     "fr": "dont",
+     "sv": "vars"
     },
     {
      "pi": "āsavā",
@@ -1022,7 +1085,8 @@
      "vi": "lậu hoặc",
      "sw": "machafu ya moyo",
      "es": "las impurezas",
-     "fr": "les influx"
+     "fr": "les influx",
+     "sv": "flöden"
     },
     {
      "pi": "parikkhīṇā",
@@ -1038,7 +1102,8 @@
      "vi": "đã đoạn tận",
      "sw": "yameangamizwa kabisa",
      "es": "agotadas",
-     "fr": "détruits"
+     "fr": "détruits",
+     "sv": "helt förstörda, sinade"
     },
     {
      "pi": "āhāre",
@@ -1054,7 +1119,8 @@
      "vi": "vào thức ăn",
      "sw": "juu ya chakula",
      "es": "del alimento",
-     "fr": "de la nourriture"
+     "fr": "de la nourriture",
+     "sv": "av föda"
     },
     {
      "pi": "ca",
@@ -1070,7 +1136,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "anissito",
@@ -1086,7 +1153,8 @@
      "vi": "không lệ thuộc",
      "sw": "asiyetegemea",
      "es": "no depende",
-     "fr": "qui ne dépend pas"
+     "fr": "qui ne dépend pas",
+     "sv": "inte beroende"
     },
     {
      "pi": "suññato",
@@ -1103,7 +1171,8 @@
      "vi": "không (tánh không)",
      "sw": "utupu",
      "es": "vacía (vacuidad)",
-     "fr": "vide (la vacuité)"
+     "fr": "vide (la vacuité)",
+     "sv": "tom (tomhet)"
     },
     {
      "pi": "animitto",
@@ -1120,7 +1189,8 @@
      "vi": "vô tướng",
      "sw": "usio na alama",
      "es": "sin señales",
-     "fr": "sans signe"
+     "fr": "sans signe",
+     "sv": "teckenlös"
     },
     {
      "pi": "ca",
@@ -1136,7 +1206,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vimokkho",
@@ -1153,7 +1224,8 @@
      "vi": "giải thoát",
      "sw": "uhuru, kuachiliwa huru",
      "es": "la liberación",
-     "fr": "la délivrance"
+     "fr": "la délivrance",
+     "sv": "befrielse"
     },
     {
      "pi": "yassa",
@@ -1169,7 +1241,8 @@
      "vi": "những ai mà",
      "sw": "ambao ... wao, ambaye ... wake",
      "es": "cuyo, cuya",
-     "fr": "dont"
+     "fr": "dont",
+     "sv": "vars"
     },
     {
      "pi": "gocaro",
@@ -1185,7 +1258,8 @@
      "vi": "cảnh giới",
      "sw": "eneo, lengo",
      "es": "el ámbito",
-     "fr": "le domaine"
+     "fr": "le domaine",
+     "sv": "område, fält"
     },
     {
      "pi": "ākāse",
@@ -1201,7 +1275,8 @@
      "vi": "trên trời, trên không trung",
      "sw": "angani",
      "es": "en el cielo",
-     "fr": "dans le ciel"
+     "fr": "dans le ciel",
+     "sv": "i skyn"
     },
     {
      "pi": "iva",
@@ -1217,7 +1292,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "sakuntānaṃ",
@@ -1233,7 +1309,8 @@
      "vi": "của chim",
      "sw": "ya ndege",
      "es": "de las aves",
-     "fr": "des oiseaux"
+     "fr": "des oiseaux",
+     "sv": "fåglars"
     },
     {
      "pi": "padaṃ",
@@ -1249,7 +1326,8 @@
      "vi": "dấu vết",
      "sw": "njia, nyayo",
      "es": "la huella, el camino",
-     "fr": "la trace, le chemin"
+     "fr": "la trace, le chemin",
+     "sv": "fotspår, spår"
     },
     {
      "pi": "tassa",
@@ -1265,7 +1343,8 @@
      "vi": "của người ấy",
      "sw": "yake",
      "es": "su, de él",
-     "fr": "son, de lui"
+     "fr": "son, de lui",
+     "sv": "hans"
     },
     {
      "pi": "durannayaṃ",
@@ -1281,7 +1360,8 @@
      "vi": "khó tìm",
      "sw": "vigumu kuifuatilia",
      "es": "difícil de rastrear",
-     "fr": "difficile à suivre"
+     "fr": "difficile à suivre",
+     "sv": "svår att följa"
     }
    ],
    "en_literal": "One whose taints are destroyed, who is not dependent on food, whose range is liberation that is empty and signless: his track is hard to trace, like that of birds in the sky.",
@@ -1298,7 +1378,8 @@
     "si": "ආස්‍රව ක්ෂය කළ, ආහාරයට නොඇලුණු, සුඤ්ඤත සහ අනිමිත්ත යන විමුක්තිය අරමුණු කොට ගත් තැනැත්තාගේ මඟ, අහසේ කුරුල්ලන්ගේ මඟ මෙන් සොයා ගැනීම දුෂ්කර ය.",
     "vi": "Người đã đoạn tận lậu hoặc, không lệ thuộc vào thức ăn, lấy giải thoát — không và vô tướng — làm cảnh giới, dấu vết của người ấy khó tìm như đường bay của chim trên trời.",
     "sw": "Yule ambaye machafu yake ya moyo yameangamizwa, asiyetegemea chakula, ambaye lengo lake ni uhuru — utupu na usio na alama: njia yake ni vigumu kuifuatilia kama njia ya ndege angani.",
-    "fr": "Celui dont les influx sont détruits, qui ne dépend pas de la nourriture, dont le domaine est la délivrance, vide et sans signe : son chemin est aussi difficile à suivre que le vol des oiseaux dans le ciel."
+    "fr": "Celui dont les influx sont détruits, qui ne dépend pas de la nourriture, dont le domaine est la délivrance, vide et sans signe : son chemin est aussi difficile à suivre que le vol des oiseaux dans le ciel.",
+    "sv": "Den vars flöden har sinat och som inte är beroende av föda, vars område är befrielsen, tom och teckenlös – den människans väg är lika svår att följa som fåglarnas i skyn."
    },
    "tr_status": {
     "en": "draft",
@@ -1311,7 +1392,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1338,7 +1420,8 @@
     "si": "dhammapada/si_dhp_093.mp3",
     "vi": "dhammapada/vi_dhp_093.mp3",
     "sw": "dhammapada/sw_dhp_093.mp3",
-    "fr": "dhammapada/fr_dhp_093.mp3"
+    "fr": "dhammapada/fr_dhp_093.mp3",
+    "sv": "dhammapada/sv_dhp_093.mp3"
    },
    "verified": false
   },
@@ -1380,7 +1463,8 @@
      "vi": "những ai mà",
      "sw": "ambao ... wao, ambaye ... wake",
      "es": "cuyo, cuya",
-     "fr": "dont"
+     "fr": "dont",
+     "sv": "vars"
     },
     {
      "pi": "indriyāni",
@@ -1397,7 +1481,8 @@
      "vi": "các căn",
      "sw": "hisia (milango ya hisia)",
      "es": "los sentidos",
-     "fr": "les sens"
+     "fr": "les sens",
+     "sv": "sinnena"
     },
     {
      "pi": "samathaṅgatāni",
@@ -1413,7 +1498,8 @@
      "vi": "an tịnh",
      "sw": "zimetulia",
      "es": "en calma",
-     "fr": "apaisés"
+     "fr": "apaisés",
+     "sv": "har stillnat"
     },
     {
      "pi": "assā",
@@ -1429,7 +1515,8 @@
      "vi": "những con ngựa",
      "sw": "farasi",
      "es": "los caballos",
-     "fr": "les chevaux"
+     "fr": "les chevaux",
+     "sv": "hästar"
     },
     {
      "pi": "yathā",
@@ -1445,7 +1532,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "sārathinā",
@@ -1461,7 +1549,8 @@
      "vi": "bởi người đánh xe",
      "sw": "na mwendesha gari",
      "es": "por el auriga",
-     "fr": "par un cocher"
+     "fr": "par un cocher",
+     "sv": "av kusken"
     },
     {
      "pi": "sudantā",
@@ -1477,7 +1566,8 @@
      "vi": "khéo huấn luyện, khéo điều phục",
      "sw": "waliofunzwa vizuri",
      "es": "bien adiestrados, bien domado",
-     "fr": "bien dressés, bien dompté"
+     "fr": "bien dressés, bien dompté",
+     "sv": "väl tämjda"
     },
     {
      "pi": "pahīnamānassa",
@@ -1494,7 +1584,8 @@
      "vi": "đã từ bỏ kiêu mạn",
      "sw": "aliyeacha kiburi",
      "es": "que ha renunciado a la vanidad",
-     "fr": "qui a renoncé à l’orgueil"
+     "fr": "qui a renoncé à l’orgueil",
+     "sv": "som har släppt högmodet"
     },
     {
      "pi": "anāsavassa",
@@ -1511,7 +1602,8 @@
      "vi": "không còn lậu hoặc",
      "sw": "asiye na machafu ya moyo",
      "es": "libre de impurezas",
-     "fr": "libre d’influx"
+     "fr": "libre d’influx",
+     "sv": "fri från flödena"
     },
     {
      "pi": "devā",
@@ -1527,7 +1619,8 @@
      "vi": "chư thiên",
      "sw": "miungu",
      "es": "los dioses",
-     "fr": "les dieux"
+     "fr": "les dieux",
+     "sv": "gudarna"
     },
     {
      "pi": "api",
@@ -1543,7 +1636,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "tassa",
@@ -1559,7 +1653,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "pihayanti",
@@ -1575,7 +1670,8 @@
      "vi": "ngưỡng mộ",
      "sw": "humstaajabia, hutamani kuwa kama",
      "es": "admiran, envidian",
-     "fr": "admirent, envient"
+     "fr": "admirent, envient",
+     "sv": "ser upp till, längtar efter"
     },
     {
      "pi": "tādino",
@@ -1592,7 +1688,8 @@
      "vi": "người như vậy",
      "sw": "wa mtu kama huyo (thabiti)",
      "es": "de alguien así (firme)",
-     "fr": "d’un tel être (ferme)"
+     "fr": "d’un tel être (ferme)",
+     "sv": "en sådan människas"
     }
    ],
    "en_literal": "One whose sense faculties have gone to calm, like horses well tamed by the charioteer, who has abandoned conceit, free of taints: even the gods envy such a one.",
@@ -1609,7 +1706,8 @@
     "si": "රියැදුරෙකු මනාව දමනය කළ අශ්වයන් මෙන් ඉඳුරන් සංසුන් වූ, මානය අත්හළ, ආස්‍රවයන්ගෙන් තොර එබඳු කෙනෙකුට දෙවියෝ පවා ප්‍රිය කරති.",
     "vi": "Người có các căn an tịnh như những con ngựa được người đánh xe khéo huấn luyện, đã từ bỏ kiêu mạn, không còn lậu hoặc — ngay cả chư thiên cũng ngưỡng mộ người như vậy.",
     "sw": "Yule ambaye hisia zake zimetulia, kama farasi waliofunzwa vizuri na mwendesha gari, aliyeacha kiburi na asiye na machafu ya moyo — hata miungu humstaajabia mtu kama huyo.",
-    "fr": "Celui dont les sens sont apaisés, comme des chevaux bien dressés par un cocher, qui a renoncé à l’orgueil et est libre d’influx, même les dieux l’admirent."
+    "fr": "Celui dont les sens sont apaisés, comme des chevaux bien dressés par un cocher, qui a renoncé à l’orgueil et est libre d’influx, même les dieux l’admirent.",
+    "sv": "Den vars sinnen har stillnat, som hästar väl tämjda av kusken, som har släppt högmodet och är fri från flödena – till och med gudarna ser upp till en sådan människa."
    },
    "tr_status": {
     "en": "draft",
@@ -1622,7 +1720,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1656,7 +1755,8 @@
     "si": "dhammapada/si_dhp_094.mp3",
     "vi": "dhammapada/vi_dhp_094.mp3",
     "sw": "dhammapada/sw_dhp_094.mp3",
-    "fr": "dhammapada/fr_dhp_094.mp3"
+    "fr": "dhammapada/fr_dhp_094.mp3",
+    "sv": "dhammapada/sv_dhp_094.mp3"
    },
    "verified": false
   },
@@ -1698,7 +1798,8 @@
      "vi": "như mặt đất",
      "sw": "kama ardhi",
      "es": "como la tierra",
-     "fr": "comme la terre"
+     "fr": "comme la terre",
+     "sv": "som jorden"
     },
     {
      "pi": "no",
@@ -1714,7 +1815,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "virujjhati",
@@ -1730,7 +1832,8 @@
      "vi": "oán hận",
      "sw": "hana kinyongo, huchukia",
      "es": "guarda rencor",
-     "fr": "garde rancune"
+     "fr": "garde rancune",
+     "sv": "blir förbittrad"
     },
     {
      "pi": "indakhilupamo",
@@ -1746,7 +1849,8 @@
      "vi": "như cột trụ ở cổng thành",
      "sw": "kama nguzo ya mji",
      "es": "como el pilar de una ciudad",
-     "fr": "comme le pilier d’une cité"
+     "fr": "comme le pilier d’une cité",
+     "sv": "som pelaren vid stadsporten"
     },
     {
      "pi": "tādi",
@@ -1763,7 +1867,8 @@
      "vi": "người như vậy",
      "sw": "mtu kama huyo (thabiti)",
      "es": "alguien así (firme)",
-     "fr": "un tel être (ferme)"
+     "fr": "un tel être (ferme)",
+     "sv": "en sådan människa"
     },
     {
      "pi": "subbato",
@@ -1779,7 +1884,8 @@
      "vi": "đức hạnh trong sạch",
      "sw": "mwenye mwenendo mwema",
      "es": "de buena conducta",
-     "fr": "de bonne conduite"
+     "fr": "de bonne conduite",
+     "sv": "av god vandel"
     },
     {
      "pi": "rahado",
@@ -1795,7 +1901,8 @@
      "vi": "hồ nước",
      "sw": "ziwa",
      "es": "un lago",
-     "fr": "un lac"
+     "fr": "un lac",
+     "sv": "en sjö"
     },
     {
      "pi": "iva",
@@ -1811,7 +1918,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "apetakaddamo",
@@ -1827,7 +1935,8 @@
      "vi": "không bùn",
      "sw": "lisilo na matope",
      "es": "sin lodo",
-     "fr": "sans boue"
+     "fr": "sans boue",
+     "sv": "utan dy"
     },
     {
      "pi": "saṃsārā",
@@ -1843,7 +1952,8 @@
      "vi": "luân hồi",
      "sw": "kutangatanga katika kuzaliwa upya",
      "es": "el ciclo de renacimientos",
-     "fr": "l’errance dans les renaissances"
+     "fr": "l’errance dans les renaissances",
+     "sv": "kretslopp av återfödelser"
     },
     {
      "pi": "na",
@@ -1859,7 +1969,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "bhavanti",
@@ -1875,7 +1986,8 @@
      "vi": "có, là",
      "sw": "ni, huwa, kuna",
      "es": "hay, son",
-     "fr": "il y a, sont"
+     "fr": "il y a, sont",
+     "sv": "är, finns"
     },
     {
      "pi": "tādino",
@@ -1892,7 +2004,8 @@
      "vi": "với người như vậy",
      "sw": "kwa mtu kama huyo",
      "es": "para alguien así",
-     "fr": "pour un tel être"
+     "fr": "pour un tel être",
+     "sv": "för en sådan människa"
     }
    ],
    "en_literal": "Like the earth, he is not resentful; like a city pillar, such a one is of good conduct; like a lake free of mud. For such a one there are no more rounds of rebirth.",
@@ -1909,7 +2022,8 @@
     "si": "පොළොව මෙන් ඔහු කිසිවෙකු කෙරෙහි කෝප නොවෙයි; නගර දොරටුවේ ටැඹක් මෙන් ස්ථිර ය, යහපත් පැවැත්මෙන් යුක්ත ය; මඩ නැති විලක් මෙන් පැහැදිලි ය. එබඳු කෙනෙකුට තවදුරටත් සසර ගමනක් නැත.",
     "vi": "Như mặt đất, người ấy không oán hận; vững vàng như cột trụ ở cổng thành, đức hạnh trong sạch; trong lặng như hồ nước không bùn. Với người như vậy, không còn luân hồi nữa.",
     "sw": "Kama ardhi, hana kinyongo; imara kama nguzo ya mji, mwenye mwenendo mwema; safi kama ziwa lisilo na matope. Kwa mtu kama huyo hakuna tena kutangatanga katika kuzaliwa upya.",
-    "fr": "Comme la terre, il ne garde pas de rancune ; ferme comme le pilier d’une cité, de bonne conduite ; clair comme un lac sans boue. Pour un tel être, il n’y a plus d’errance dans les renaissances."
+    "fr": "Comme la terre, il ne garde pas de rancune ; ferme comme le pilier d’une cité, de bonne conduite ; clair comme un lac sans boue. Pour un tel être, il n’y a plus d’errance dans les renaissances.",
+    "sv": "Som jorden, utan förbittring, fast som pelaren vid stadsporten, av god vandel, klar som en sjö utan dy – för en sådan människa finns inget mer kretslopp av återfödelser."
    },
    "tr_status": {
     "en": "draft",
@@ -1922,7 +2036,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -1966,6 +2081,13 @@
      "text": "“Nguzo ya mji” (indakhīla) ni nguzo imara iliyosimikwa kwenye lango la mji wa kale; watu walipita juu yake bila kuitikisa.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Pelaren vid stadsporten” (indakhīla) var en stolpe som stod djupt nedslagen vid porten till de gamla städerna. Den stod orubbad vad som än passerade.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -1984,7 +2106,8 @@
     "si": "dhammapada/si_dhp_095.mp3",
     "vi": "dhammapada/vi_dhp_095.mp3",
     "sw": "dhammapada/sw_dhp_095.mp3",
-    "fr": "dhammapada/fr_dhp_095.mp3"
+    "fr": "dhammapada/fr_dhp_095.mp3",
+    "sv": "dhammapada/sv_dhp_095.mp3"
    },
    "verified": false
   },
@@ -2021,7 +2144,8 @@
      "vi": "an tịnh",
      "sw": "tulivu, umetulia",
      "es": "calma, en calma",
-     "fr": "calme"
+     "fr": "calme",
+     "sv": "stilla"
     },
     {
      "pi": "tassa",
@@ -2037,7 +2161,8 @@
      "vi": "của người ấy",
      "sw": "yake",
      "es": "su, de él",
-     "fr": "son, de lui"
+     "fr": "son, de lui",
+     "sv": "hans"
     },
     {
      "pi": "manaṃ",
@@ -2053,7 +2178,8 @@
      "vi": "tâm",
      "sw": "moyo",
      "es": "la mente",
-     "fr": "l’esprit"
+     "fr": "l’esprit",
+     "sv": "sinne"
     },
     {
      "pi": "hoti",
@@ -2069,7 +2195,8 @@
      "vi": "là",
      "sw": "ni, huwa",
      "es": "es, está",
-     "fr": "est"
+     "fr": "est",
+     "sv": "är"
     },
     {
      "pi": "santā",
@@ -2085,7 +2212,8 @@
      "vi": "an tịnh",
      "sw": "tulivu, umetulia",
      "es": "calma, en calma",
-     "fr": "calme"
+     "fr": "calme",
+     "sv": "stilla"
     },
     {
      "pi": "vācā",
@@ -2101,7 +2229,8 @@
      "vi": "lời nói",
      "sw": "maneno",
      "es": "la palabra",
-     "fr": "la parole"
+     "fr": "la parole",
+     "sv": "tal"
     },
     {
      "pi": "ca",
@@ -2117,7 +2246,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "kamma",
@@ -2133,7 +2263,8 @@
      "vi": "việc làm (nghiệp)",
      "sw": "tendo (kamma)",
      "es": "el acto",
-     "fr": "l’acte"
+     "fr": "l’acte",
+     "sv": "gärning"
     },
     {
      "pi": "ca",
@@ -2149,7 +2280,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "sammadaññāvimuttassa",
@@ -2166,7 +2298,8 @@
      "vi": "giải thoát nhờ chánh trí",
      "sw": "walioachiliwa huru kwa ujuzi sahihi",
      "es": "liberados por el conocimiento correcto",
-     "fr": "libérés par la juste connaissance"
+     "fr": "libérés par la juste connaissance",
+     "sv": "befriade genom rätt insikt"
     },
     {
      "pi": "upasantassa",
@@ -2182,7 +2315,8 @@
      "vi": "an tịnh",
      "sw": "mwenye amani",
      "es": "en paz",
-     "fr": "apaisé"
+     "fr": "apaisé",
+     "sv": "av den som är fridfull"
     },
     {
      "pi": "tādino",
@@ -2199,7 +2333,8 @@
      "vi": "người như vậy",
      "sw": "wa mtu kama huyo (thabiti)",
      "es": "de alguien así (firme)",
-     "fr": "d’un tel être (ferme)"
+     "fr": "d’un tel être (ferme)",
+     "sv": "en sådan människas"
     }
    ],
    "en_literal": "Calm is his mind, calm his speech and deed, of one freed by right final knowledge, at peace, such a one.",
@@ -2216,7 +2351,8 @@
     "si": "නිවැරදි අවබෝධයෙන් මිදී, සංසුන් ව, නොසැලී සිටින තැනැත්තාගේ සිත ශාන්ත ය; වචනය ශාන්ත ය; ක්‍රියාව ද ශාන්ත ය.",
     "vi": "Người đã giải thoát nhờ chánh trí, an tịnh và vững vàng thì tâm an tịnh, lời nói an tịnh, hành động an tịnh.",
     "sw": "Moyo wake umetulia, maneno yake yametulia na matendo yake yametulia, yule aliyeachiliwa huru kwa ujuzi sahihi, mwenye amani na thabiti.",
-    "fr": "Calme est l’esprit, calme la parole et calmes les actes de celui qui est libéré par la juste connaissance, apaisé, stable."
+    "fr": "Calme est l’esprit, calme la parole et calmes les actes de celui qui est libéré par la juste connaissance, apaisé, stable.",
+    "sv": "Stilla är sinnet, stilla är talet och stilla är handlingen hos den som är befriad genom rätt insikt, fridfull och orubblig."
    },
    "tr_status": {
     "en": "draft",
@@ -2229,7 +2365,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2248,7 +2385,8 @@
     "si": "dhammapada/si_dhp_096.mp3",
     "vi": "dhammapada/vi_dhp_096.mp3",
     "sw": "dhammapada/sw_dhp_096.mp3",
-    "fr": "dhammapada/fr_dhp_096.mp3"
+    "fr": "dhammapada/fr_dhp_096.mp3",
+    "sv": "dhammapada/sv_dhp_096.mp3"
    },
    "verified": false
   },
@@ -2285,7 +2423,8 @@
      "vi": "không có niềm tin (không cần tin theo ai)",
      "sw": "asiye na imani (aliyevuka imani ya kusikia tu)",
      "es": "sin fe (que ha ido más allá de la mera creencia)",
-     "fr": "sans foi (qui est allé au-delà de la croyance)"
+     "fr": "sans foi (qui est allé au-delà de la croyance)",
+     "sv": "utan tro (den som inte behöver tro)"
     },
     {
      "pi": "akataññū",
@@ -2301,7 +2440,8 @@
      "vi": "vô ơn (biết được pháp vô vi)",
      "sw": "asiye na shukrani (anayejua kisichotengenezwa)",
      "es": "ingrato (que conoce lo no creado)",
-     "fr": "ingrat (qui connaît le non-fait)"
+     "fr": "ingrat (qui connaît le non-fait)",
+     "sv": "otacksam (den som känner det oskapade)"
     },
     {
      "pi": "ca",
@@ -2317,7 +2457,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "sandhicchedo",
@@ -2333,7 +2474,8 @@
      "vi": "kẻ đào tường trộm (người cắt đứt mối nối tái sinh)",
      "sw": "mvunja nyumba (aliyekata viungo vya kuzaliwa upya)",
      "es": "un ladrón de casas (que ha cortado los lazos del renacer)",
-     "fr": "un cambrioleur (qui a rompu les liens de la renaissance)"
+     "fr": "un cambrioleur (qui a rompu les liens de la renaissance)",
+     "sv": "en inbrottstjuv (den som har huggit av länkarna)"
     },
     {
      "pi": "ca",
@@ -2349,7 +2491,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "yo",
@@ -2365,7 +2508,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "naro",
@@ -2381,7 +2525,8 @@
      "vi": "người",
      "sw": "mtu",
      "es": "la persona, el hombre",
-     "fr": "la personne, l’homme"
+     "fr": "la personne, l’homme",
+     "sv": "människa"
     },
     {
      "pi": "hatāvakāso",
@@ -2397,7 +2542,8 @@
      "vi": "kẻ phá hỏng mọi cơ hội (chấm dứt cơ hội tái sinh)",
      "sw": "aliyeharibu nafasi (aliyekomesha nafasi ya kuzaliwa upya)",
      "es": "que ha destruido toda ocasión (para renacer)",
-     "fr": "qui a détruit toute occasion (d’y revenir)"
+     "fr": "qui a détruit toute occasion (d’y revenir)",
+     "sv": "som har förstört sina möjligheter (till återfödelse)"
     },
     {
      "pi": "vantāso",
@@ -2413,7 +2559,8 @@
      "vi": "kẻ đã nôn bỏ hy vọng (từ bỏ mọi mong cầu)",
      "sw": "aliyetapika matumaini (aliyeacha tamaa zote)",
      "es": "que ha vomitado la esperanza (que ha renunciado a todo deseo)",
-     "fr": "qui a vomi l’espoir (qui a abandonné tout désir)"
+     "fr": "qui a vomi l’espoir (qui a abandonné tout désir)",
+     "sv": "som har kräkts upp hoppet (gett upp begäret)"
     },
     {
      "pi": "sa",
@@ -2429,7 +2576,8 @@
      "vi": "người ấy",
      "sw": "yeye",
      "es": "él, ese",
-     "fr": "il, celui-là"
+     "fr": "il, celui-là",
+     "sv": "han, den"
     },
     {
      "pi": "ve",
@@ -2445,7 +2593,8 @@
      "vi": "quả thật",
      "sw": "hakika, kweli",
      "es": "en verdad",
-     "fr": "vraiment"
+     "fr": "vraiment",
+     "sv": "sannerligen"
     },
     {
      "pi": "uttamaporiso",
@@ -2461,7 +2610,8 @@
      "vi": "bậc tối thượng giữa loài người",
      "sw": "bora kuliko watu wote",
      "es": "la persona más elevada",
-     "fr": "le plus haut des êtres"
+     "fr": "le plus haut des êtres",
+     "sv": "den högsta bland människor"
     }
    ],
    "en_literal": "The person who is faithless, ungrateful, a housebreaker, who has destroyed opportunities and vomited hope: he truly is the highest of persons. (Second meaning: one who needs no belief, knows the unmade, has cut the links of rebirth, has ended its occasions and given up desire.)",
@@ -2478,7 +2628,8 @@
     "si": "අනුන්ගේ වචනයෙන් පමණක් නොඅදහන, අකෘතය (නිවන) දන්නා, සසර බැඳීම් සිඳ දැමූ, නැවත උපදින්නට අවකාශයක් නැති කළ, සියලු ආශාවන් අත්හළ තැනැත්තා මිනිසුන් අතර උතුම් ය.",
     "vi": "Người không cần tin theo ai, biết được pháp vô vi, đã cắt đứt mối nối tái sinh, chấm dứt mọi cơ hội tái sinh và từ bỏ mọi mong cầu — người ấy thật là bậc tối thượng giữa loài người.",
     "sw": "Yule aliyevuka imani ya kusikia tu, anayejua kisichotengenezwa, aliyekata viungo vya kuzaliwa upya, aliyekomesha kila nafasi yake na kuacha tamaa zote — huyo kweli ndiye bora kuliko watu wote.",
-    "fr": "Celui qui est allé au-delà de la croyance, qui connaît le non-fait, qui a rompu les liens de la renaissance, détruit toute occasion d’y revenir et abandonné tout désir : celui-là est vraiment le plus haut des êtres."
+    "fr": "Celui qui est allé au-delà de la croyance, qui connaît le non-fait, qui a rompu les liens de la renaissance, détruit toute occasion d’y revenir et abandonné tout désir : celui-là est vraiment le plus haut des êtres.",
+    "sv": "Den som har gått bortom tro, som känner det oskapade, har huggit av återfödelsens länkar, gjort slut på varje tillfälle till den och gett upp allt begär – den är i sanning den högsta bland människor."
    },
    "tr_status": {
     "en": "draft",
@@ -2491,7 +2642,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2556,6 +2708,13 @@
      "text": "Katika Kipali, kila neno la mstari huu lina maana mbili: kwa juu juu linaonekana baya (asiye na imani, asiye na shukrani, mvunja nyumba, mpoteza nafasi, mtapika chakula), lakini kwa ndani linamsifu arahant.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "wordplay",
+     "text": "På pali har varje ord i versen dubbel betydelse. På ytan låter det som klander (utan tro, otacksam, inbrottstjuv, en som har förstört sina möjligheter, en som har kräkts), men i grunden prisar versen arahanten.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -2574,7 +2733,8 @@
     "si": "dhammapada/si_dhp_097.mp3",
     "vi": "dhammapada/vi_dhp_097.mp3",
     "sw": "dhammapada/sw_dhp_097.mp3",
-    "fr": "dhammapada/fr_dhp_097.mp3"
+    "fr": "dhammapada/fr_dhp_097.mp3",
+    "sv": "dhammapada/sv_dhp_097.mp3"
    },
    "verified": false
   },
@@ -2611,7 +2771,8 @@
      "vi": "ở làng mạc",
      "sw": "kijijini",
      "es": "en una aldea",
-     "fr": "au village"
+     "fr": "au village",
+     "sv": "i en by"
     },
     {
      "pi": "vā",
@@ -2627,7 +2788,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "yadi",
@@ -2643,7 +2805,8 @@
      "vi": "hay là",
      "sw": "au, kama",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller om"
     },
     {
      "pi": "vā",
@@ -2659,7 +2822,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "araññe",
@@ -2675,7 +2839,8 @@
      "vi": "ở rừng",
      "sw": "msituni",
      "es": "en un bosque",
-     "fr": "dans la forêt"
+     "fr": "dans la forêt",
+     "sv": "i en skog"
     },
     {
      "pi": "ninne",
@@ -2691,7 +2856,8 @@
      "vi": "ở thung lũng",
      "sw": "bondeni",
      "es": "en un valle",
-     "fr": "dans la vallée"
+     "fr": "dans la vallée",
+     "sv": "i en dal, på låg mark"
     },
     {
      "pi": "vā",
@@ -2707,7 +2873,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "yadi",
@@ -2723,7 +2890,8 @@
      "vi": "hay là",
      "sw": "au, kama",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller om"
     },
     {
      "pi": "vā",
@@ -2739,7 +2907,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "thale",
@@ -2755,7 +2924,8 @@
      "vi": "trên đồi cao",
      "sw": "mlimani, mahali pa juu",
      "es": "en una colina",
-     "fr": "sur la colline"
+     "fr": "sur la colline",
+     "sv": "på en höjd"
     },
     {
      "pi": "yattha",
@@ -2771,7 +2941,8 @@
      "vi": "nơi mà",
      "sw": "ambapo",
      "es": "donde",
-     "fr": "là où"
+     "fr": "là où",
+     "sv": "där"
     },
     {
      "pi": "arahanto",
@@ -2788,7 +2959,8 @@
      "vi": "các bậc A-la-hán",
      "sw": "arahant",
      "es": "los arahants",
-     "fr": "les arahants"
+     "fr": "les arahants",
+     "sv": "arahanter"
     },
     {
      "pi": "viharanti",
@@ -2804,7 +2976,8 @@
      "vi": "sống",
      "sw": "huishi",
      "es": "viven",
-     "fr": "vivent"
+     "fr": "vivent",
+     "sv": "lever, bor"
     },
     {
      "pi": "taṃ",
@@ -2820,7 +2993,8 @@
      "vi": "điều ấy",
      "sw": "hilo, huyo",
      "es": "eso, ese",
-     "fr": "cela, ce"
+     "fr": "cela, ce",
+     "sv": "det, den"
     },
     {
      "pi": "bhūmirāmaṇeyyakaṃ",
@@ -2836,7 +3010,8 @@
      "vi": "nơi đáng ưa thích",
      "sw": "mahali pa kupendeza",
      "es": "un lugar encantador",
-     "fr": "un lieu plaisant"
+     "fr": "un lieu plaisant",
+     "sv": "ljuvlig plats"
     }
    ],
    "en_literal": "Whether in a village or in a forest, in a valley or on a hill, wherever arahants dwell, that ground is delightful.",
@@ -2853,7 +3028,8 @@
     "si": "ගමක හෝ වනයක හෝ, මිටියාවතක හෝ කඳුකරයක හෝ, රහතන් වහන්සේලා වසන යම් තැනක් වේ ද, එම භූමිය රමණීය ය.",
     "vi": "Dù ở làng mạc hay ở rừng sâu, ở thung lũng hay trên đồi cao — nơi nào các bậc A-la-hán sống, nơi ấy thật đáng ưa thích.",
     "sw": "Kijijini au msituni, bondeni au mlimani — popote wanapoishi arahant, mahali hapo ni pa kupendeza.",
-    "fr": "Au village ou dans la forêt, dans la vallée ou sur la colline : partout où vivent les arahants, ce lieu est plaisant."
+    "fr": "Au village ou dans la forêt, dans la vallée ou sur la colline : partout où vivent les arahants, ce lieu est plaisant.",
+    "sv": "I en by eller i en skog, i en dal eller på en höjd – där arahanter lever är platsen ljuvlig."
    },
    "tr_status": {
     "en": "draft",
@@ -2866,7 +3042,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2893,7 +3070,8 @@
     "si": "dhammapada/si_dhp_098.mp3",
     "vi": "dhammapada/vi_dhp_098.mp3",
     "sw": "dhammapada/sw_dhp_098.mp3",
-    "fr": "dhammapada/fr_dhp_098.mp3"
+    "fr": "dhammapada/fr_dhp_098.mp3",
+    "sv": "dhammapada/sv_dhp_098.mp3"
    },
    "verified": false
   },
@@ -2930,7 +3108,8 @@
      "vi": "làm vui lòng người",
      "sw": "la kupendeza",
      "es": "encantador",
-     "fr": "ravissant"
+     "fr": "ravissant",
+     "sv": "ljuvlig"
     },
     {
      "pi": "araññāni",
@@ -2946,7 +3125,8 @@
      "vi": "rừng núi",
      "sw": "misitu",
      "es": "los bosques",
-     "fr": "les forêts"
+     "fr": "les forêts",
+     "sv": "skogar"
     },
     {
      "pi": "yattha",
@@ -2962,7 +3142,8 @@
      "vi": "nơi mà",
      "sw": "ambapo",
      "es": "donde",
-     "fr": "là où"
+     "fr": "là où",
+     "sv": "där"
     },
     {
      "pi": "na",
@@ -2978,7 +3159,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "ramatī",
@@ -2994,7 +3176,8 @@
      "vi": "vui sướng",
      "sw": "huchangamka, hufurahia",
      "es": "se deleita",
-     "fr": "est dans la joie, se plaît"
+     "fr": "est dans la joie, se plaît",
+     "sv": "fröjdas, gläds"
     },
     {
      "pi": "jano",
@@ -3010,7 +3193,8 @@
      "vi": "người đời",
      "sw": "watu (wa kawaida)",
      "es": "la gente (común)",
-     "fr": "les gens (ordinaires)"
+     "fr": "les gens (ordinaires)",
+     "sv": "(vanliga) människor"
     },
     {
      "pi": "vītarāgā",
@@ -3027,7 +3211,8 @@
      "vi": "những người đã lìa tham dục",
      "sw": "walio huru kutoka kwa tamaa",
      "es": "los libres de pasión",
-     "fr": "ceux qui sont libres de passion"
+     "fr": "ceux qui sont libres de passion",
+     "sv": "de som är fria från begär"
     },
     {
      "pi": "ramissanti",
@@ -3043,7 +3228,8 @@
      "vi": "sẽ ưa thích",
      "sw": "watafurahi",
      "es": "se deleitarán",
-     "fr": "se plairont"
+     "fr": "se plairont",
+     "sv": "ska trivas, glädjas"
     },
     {
      "pi": "na",
@@ -3059,7 +3245,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "te",
@@ -3075,7 +3262,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     },
     {
      "pi": "kāmagavesino",
@@ -3092,7 +3280,8 @@
      "vi": "kẻ tìm kiếm dục lạc",
      "sw": "wanaotafuta anasa za hisia",
      "es": "que buscan placeres sensuales",
-     "fr": "qui recherchent les plaisirs des sens"
+     "fr": "qui recherchent les plaisirs des sens",
+     "sv": "som söker sinnenas njutningar"
     }
    ],
    "en_literal": "Delightful are the forests where ordinary people do not delight; those free of passion will delight there, for they are not seekers of sense pleasures.",
@@ -3109,7 +3298,8 @@
     "si": "සාමාන්‍ය ජනයා නොඇලෙන වනාන්තර රමණීය ය. රාගය පහ වූ අය එහි ඇලෙති; ඔවුහු කාම සැප සොයන්නෝ නොවෙති.",
     "vi": "Rừng núi thật đáng ưa thích, nơi người đời không thích. Những người đã lìa tham dục lại thích ở đó, vì họ không còn tìm kiếm dục lạc.",
     "sw": "Misitu ni ya kupendeza mahali ambapo watu wa kawaida hawapati furaha. Walio huru kutoka kwa tamaa hufurahi huko, kwa maana hawatafuti anasa za hisia.",
-    "fr": "Plaisantes sont les forêts où les gens ordinaires ne trouvent pas de plaisir. Ceux qui sont libres de passion s’y plaisent, car ils ne recherchent pas les plaisirs des sens."
+    "fr": "Plaisantes sont les forêts où les gens ordinaires ne trouvent pas de plaisir. Ceux qui sont libres de passion s’y plaisent, car ils ne recherchent pas les plaisirs des sens.",
+    "sv": "Ljuvliga är skogarna där vanliga människor inte trivs. De som är fria från begär trivs där, för de söker inte sinnenas njutningar."
    },
    "tr_status": {
     "en": "draft",
@@ -3122,7 +3312,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3141,7 +3332,8 @@
     "si": "dhammapada/si_dhp_099.mp3",
     "vi": "dhammapada/vi_dhp_099.mp3",
     "sw": "dhammapada/sw_dhp_099.mp3",
-    "fr": "dhammapada/fr_dhp_099.mp3"
+    "fr": "dhammapada/fr_dhp_099.mp3",
+    "sv": "dhammapada/sv_dhp_099.mp3"
    },
    "verified": false
   }

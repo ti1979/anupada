@@ -25,7 +25,7 @@ body:
     id: lang
     attributes:
       label: Language
-      options: [Pāli, English, 日本語, Español, ไทย, မြန်မာ, ខ្មែរ, ລາວ, සිංහල, Tiếng Việt, Kiswahili, Français, Not about a language]
+      options: [Pāli, English, 日本語, Español, ไทย, မြန်မာ, ខ្មែរ, ລາວ, සිංහල, Tiếng Việt, Kiswahili, Français, Svenska, Not about a language]
     validations: {required: true}
   - type: dropdown
     id: field

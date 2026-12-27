@@ -5,7 +5,7 @@
   "source": "Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute (tipitaka.org); Devanāgarī master file transliterated with VRI's own rules",
   "source_commit": "d1ff38dcc0284f6470d365068c414d4d45f966f3",
   "license": "Pāli text: VRI, free for non-commercial use with attribution (not covered by this project's licence). Translations, glosses, notes: CC BY-NC-SA 4.0 (Anupada — Amblery and contributors). See LICENSE.",
-  "built": "2026-12-22"
+  "built": "2026-12-27"
  },
  "chapter": 17,
  "range": "221-234",
@@ -51,7 +51,8 @@
      "vi": "giận dữ",
      "sw": "hasira",
      "es": "la ira",
-     "fr": "la colère"
+     "fr": "la colère",
+     "sv": "vrede"
     },
     {
      "pi": "jahe",
@@ -67,7 +68,8 @@
      "vi": "hãy từ bỏ",
      "sw": "aache",
      "es": "suelta",
-     "fr": "abandonne"
+     "fr": "abandonne",
+     "sv": "bör lämna"
     },
     {
      "pi": "vippajaheyya",
@@ -83,7 +85,8 @@
      "vi": "hãy buông bỏ",
      "sw": "aache",
      "es": "abandona",
-     "fr": "renonce à"
+     "fr": "renonce à",
+     "sv": "bör ge upp"
     },
     {
      "pi": "mānaṃ",
@@ -99,7 +102,8 @@
      "vi": "kiêu mạn",
      "sw": "kiburi",
      "es": "la vanidad, el orgullo",
-     "fr": "l’orgueil"
+     "fr": "l’orgueil",
+     "sv": "högmod"
     },
     {
      "pi": "saṃyojanaṃ",
@@ -116,7 +120,8 @@
      "vi": "kiết sử",
      "sw": "kifungo",
      "es": "la atadura",
-     "fr": "l’entrave"
+     "fr": "l’entrave",
+     "sv": "boja"
     },
     {
      "pi": "sabbaṃ",
@@ -132,7 +137,8 @@
      "vi": "mọi",
      "sw": "kila",
      "es": "toda",
-     "fr": "toute"
+     "fr": "toute",
+     "sv": "varje"
     },
     {
      "pi": "atikkameyya",
@@ -148,7 +154,8 @@
      "vi": "hãy vượt qua",
      "sw": "avuke",
      "es": "ve más allá de",
-     "fr": "dépasse"
+     "fr": "dépasse",
+     "sv": "bör gå bortom"
     },
     {
      "pi": "taṃ",
@@ -164,7 +171,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "nāmarūpasmiṃ",
@@ -180,7 +188,8 @@
      "vi": "vào danh sắc (tâm và thân)",
      "sw": "na jina na umbo (moyo na mwili)",
      "es": "a la mente y el cuerpo (nombre y forma)",
-     "fr": "à l’esprit et au corps (nom et forme)"
+     "fr": "à l’esprit et au corps (nom et forme)",
+     "sv": "vid sinne och kropp (namn och form)"
     },
     {
      "pi": "asajjamānaṃ",
@@ -196,7 +205,8 @@
      "vi": "không bám víu",
      "sw": "bila kushikamana",
      "es": "sin aferrarse",
-     "fr": "ne s’attachant pas"
+     "fr": "ne s’attachant pas",
+     "sv": "som inte klamrar sig fast"
     },
     {
      "pi": "akiñcanaṃ",
@@ -212,7 +222,8 @@
      "vi": "không còn gì vướng bận",
      "sw": "asiye na kitu",
      "es": "que nada tiene",
-     "fr": "qui n’a rien"
+     "fr": "qui n’a rien",
+     "sv": "som inget äger"
     },
     {
      "pi": "na",
@@ -228,7 +239,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "anupatanti",
@@ -244,7 +256,8 @@
      "vi": "đến với",
      "sw": "humwangukia",
      "es": "cae sobre",
-     "fr": "s’abat sur"
+     "fr": "s’abat sur",
+     "sv": "faller över"
     },
     {
      "pi": "dukkhā",
@@ -260,7 +273,8 @@
      "vi": "khổ",
      "sw": "mateso",
      "es": "el sufrimiento",
-     "fr": "la souffrance"
+     "fr": "la souffrance",
+     "sv": "lidanden"
     }
    ],
    "en_literal": "One should abandon anger, give up conceit, overcome every fetter. Sufferings do not befall one who does not cling to name-and-form, who has nothing.",
@@ -277,7 +291,8 @@
     "si": "කෝපය අත්හරින්න; මානය දුරු කරන්න; සියලු බැඳීම් ඉක්මවා යන්න. නාමරූපයට නොඇලෙන, කිසිවක් තමාගේ යැයි නැති තැනැත්තා වෙත දුක් නොපැමිණේ.",
     "vi": "Hãy từ bỏ giận dữ, buông bỏ kiêu mạn, vượt qua mọi kiết sử. Khổ đau không đến với người không bám víu vào danh sắc, không còn gì vướng bận.",
     "sw": "Acha hasira, acha kiburi, vuka kila kifungo. Mateso hayamwangukii yule asiye na kitu na asiyeshikamana na moyo na mwili.",
-    "fr": "Abandonne la colère, renonce à l’orgueil, dépasse toute entrave. La souffrance ne s’abat pas sur celui qui n’a rien et ne s’attache ni à l’esprit ni au corps."
+    "fr": "Abandonne la colère, renonce à l’orgueil, dépasse toute entrave. La souffrance ne s’abat pas sur celui qui n’a rien et ne s’attache ni à l’esprit ni au corps.",
+    "sv": "Lämna vreden, släpp högmodet, gå bortom varje boja. Lidandet faller inte över den som inte äger något och inte klamrar sig fast vid sinne och kropp."
    },
    "tr_status": {
     "en": "draft",
@@ -290,7 +305,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -305,6 +321,13 @@
      "type": "term",
      "text": "“Moyo na mwili” ni tafsiri ya nāmarūpa (kwa neno kwa neno “jina na umbo”): sehemu ya kiakili na sehemu ya kimwili ya mtu.",
      "basis": "msamiati wa mradi (glossary)",
+     "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "term",
+     "text": "”Sinne och kropp” återger nāmarūpa (ordagrant ”namn och form”): en varelses mentala och fysiska delar.",
+     "basis": "projektets ordlista",
      "by": "draft"
     }
    ],
@@ -324,7 +347,8 @@
     "si": "dhammapada/si_dhp_221.mp3",
     "vi": "dhammapada/vi_dhp_221.mp3",
     "sw": "dhammapada/sw_dhp_221.mp3",
-    "fr": "dhammapada/fr_dhp_221.mp3"
+    "fr": "dhammapada/fr_dhp_221.mp3",
+    "sv": "dhammapada/sv_dhp_221.mp3"
    },
    "verified": false
   },
@@ -366,7 +390,8 @@
      "vi": "ai",
      "sw": "yeyote",
      "es": "quien",
-     "fr": "celui qui"
+     "fr": "celui qui",
+     "sv": "den som"
     },
     {
      "pi": "ve",
@@ -382,7 +407,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "uppatitaṃ",
@@ -398,7 +424,8 @@
      "vi": "khởi lên",
      "sw": "inapopanda, iliyozuka",
      "es": "surgida, que surge",
-     "fr": "qui monte, née"
+     "fr": "qui monte, née",
+     "sv": "som har stigit upp"
     },
     {
      "pi": "kodhaṃ",
@@ -414,7 +441,8 @@
      "vi": "giận dữ",
      "sw": "hasira",
      "es": "la ira",
-     "fr": "la colère"
+     "fr": "la colère",
+     "sv": "vrede"
     },
     {
      "pi": "rathaṃ",
@@ -430,7 +458,8 @@
      "vi": "cỗ xe",
      "sw": "gari",
      "es": "un carro",
-     "fr": "un char"
+     "fr": "un char",
+     "sv": "en vagn"
     },
     {
      "pi": "bhantaṃ",
@@ -446,7 +475,8 @@
      "vi": "đang chạy lệch",
      "sw": "linalopoteza njia",
      "es": "que se desvía",
-     "fr": "qui s’emballe"
+     "fr": "qui s’emballe",
+     "sv": "som far av vägen"
     },
     {
      "pi": "va",
@@ -462,7 +492,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "vāraye",
@@ -478,7 +509,8 @@
      "vi": "ngăn được",
      "sw": "angezuia",
      "es": "sabe frenar",
-     "fr": "peut retenir"
+     "fr": "peut retenir",
+     "sv": "skulle hejda"
     },
     {
      "pi": "taṃ",
@@ -494,7 +526,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ahaṃ",
@@ -510,7 +543,8 @@
      "vi": "ta",
      "sw": "mimi",
      "es": "yo",
-     "fr": "je"
+     "fr": "je",
+     "sv": "jag"
     },
     {
      "pi": "sārathiṃ",
@@ -526,7 +560,8 @@
      "vi": "người đánh xe",
      "sw": "dereva (mwendesha gari)",
      "es": "conductor",
-     "fr": "un conducteur"
+     "fr": "un conducteur",
+     "sv": "en kusk"
     },
     {
      "pi": "brūmi",
@@ -542,7 +577,8 @@
      "vi": "gọi",
      "sw": "namwita",
      "es": "llamo",
-     "fr": "appelle"
+     "fr": "appelle",
+     "sv": "kallar"
     },
     {
      "pi": "rasmiggāho",
@@ -558,7 +594,8 @@
      "vi": "kẻ cầm dây cương",
      "sw": "anayeshika hatamu",
      "es": "quien sostiene las riendas",
-     "fr": "celui qui tient les rênes"
+     "fr": "celui qui tient les rênes",
+     "sv": "en som håller i tömmarna"
     },
     {
      "pi": "itaro",
@@ -574,7 +611,8 @@
      "vi": "khác",
      "sw": "mwingine, wengine",
      "es": "otro",
-     "fr": "autre"
+     "fr": "autre",
+     "sv": "andra"
     },
     {
      "pi": "jano",
@@ -590,7 +628,8 @@
      "vi": "người đời",
      "sw": "watu",
      "es": "las personas, la gente",
-     "fr": "les gens"
+     "fr": "les gens",
+     "sv": "människor"
     }
    ],
    "en_literal": "Whoever checks arisen anger as (one checks) a swerving chariot, him I call a charioteer; other people are mere rein-holders.",
@@ -607,7 +646,8 @@
     "si": "මඟින් ඉවතට යන රථයක් නවත්වන්නාක් මෙන්, හටගන්නා කෝපය වළක්වාගන්නා තැනැත්තා සැබෑ රියැදුරෙකු යැයි මම කියමි; අනෙක් අය කරන්නේ හුදෙක් තොණ්ඩුව අල්ලා සිටීම පමණි.",
     "vi": "Ai ngăn được cơn giận vừa khởi lên, như ghìm lại cỗ xe đang chạy lệch, ta gọi người ấy là người đánh xe thật sự; những người khác chỉ là kẻ cầm dây cương.",
     "sw": "Yeyote anayeweza kuizuia hasira inapopanda, kama mtu anavyolizuia gari linalopoteza njia, huyo namwita dereva halisi; wengine hushika hatamu tu.",
-    "fr": "Celui qui peut retenir la colère qui monte, comme on retient un char qui s’emballe, je l’appelle un vrai conducteur ; les autres ne font que tenir les rênes."
+    "fr": "Celui qui peut retenir la colère qui monte, comme on retient un char qui s’emballe, je l’appelle un vrai conducteur ; les autres ne font que tenir les rênes.",
+    "sv": "Den som kan hejda vreden när den stiger, som man hejdar en vagn som far av vägen, den kallar jag en riktig kusk; andra håller bara i tömmarna."
    },
    "tr_status": {
     "en": "draft",
@@ -620,7 +660,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -639,7 +680,8 @@
     "si": "dhammapada/si_dhp_222.mp3",
     "vi": "dhammapada/vi_dhp_222.mp3",
     "sw": "dhammapada/sw_dhp_222.mp3",
-    "fr": "dhammapada/fr_dhp_222.mp3"
+    "fr": "dhammapada/fr_dhp_222.mp3",
+    "sv": "dhammapada/sv_dhp_222.mp3"
    },
    "verified": false
   },
@@ -676,7 +718,8 @@
      "vi": "bằng không giận",
      "sw": "kwa utulivu (bila hasira)",
      "es": "con la calma (sin ira)",
-     "fr": "par le calme (l’absence de colère)"
+     "fr": "par le calme (l’absence de colère)",
+     "sv": "med mildhet (frihet från vrede)"
     },
     {
      "pi": "jine",
@@ -692,7 +735,8 @@
      "vi": "chiến thắng",
      "sw": "angeshinda",
      "es": "venza, puede vencer",
-     "fr": "vaincrait, peut vaincre"
+     "fr": "vaincrait, peut vaincre",
+     "sv": "skulle besegra"
     },
     {
      "pi": "kodhaṃ",
@@ -708,7 +752,8 @@
      "vi": "giận dữ",
      "sw": "hasira",
      "es": "la ira",
-     "fr": "la colère"
+     "fr": "la colère",
+     "sv": "vrede"
     },
     {
      "pi": "asādhuṃ",
@@ -724,7 +769,8 @@
      "vi": "điều xấu",
      "sw": "ubaya, mbaya",
      "es": "el mal, la mezquindad",
-     "fr": "le mal, l’avarice"
+     "fr": "le mal, l’avarice",
+     "sv": "det onda, de onda"
     },
     {
      "pi": "sādhunā",
@@ -740,7 +786,8 @@
      "vi": "bằng điều lành",
      "sw": "kwa wema",
      "es": "con el bien",
-     "fr": "par le bien"
+     "fr": "par le bien",
+     "sv": "med det goda"
     },
     {
      "pi": "jine",
@@ -756,7 +803,8 @@
      "vi": "chiến thắng",
      "sw": "angeshinda",
      "es": "venza, puede vencer",
-     "fr": "vaincrait, peut vaincre"
+     "fr": "vaincrait, peut vaincre",
+     "sv": "skulle besegra"
     },
     {
      "pi": "jine",
@@ -772,7 +820,8 @@
      "vi": "chiến thắng",
      "sw": "angeshinda",
      "es": "venza, puede vencer",
-     "fr": "vaincrait, peut vaincre"
+     "fr": "vaincrait, peut vaincre",
+     "sv": "skulle besegra"
     },
     {
      "pi": "kadariyaṃ",
@@ -788,7 +837,8 @@
      "vi": "kẻ keo kiệt",
      "sw": "wachoyo",
      "es": "los avaros",
-     "fr": "les avares"
+     "fr": "les avares",
+     "sv": "de snåla"
     },
     {
      "pi": "dānena",
@@ -804,7 +854,8 @@
      "vi": "bằng bố thí",
      "sw": "kwa kutoa",
      "es": "con la generosidad",
-     "fr": "par le don"
+     "fr": "par le don",
+     "sv": "med givande"
     },
     {
      "pi": "saccena",
@@ -820,7 +871,8 @@
      "vi": "bằng chân thật",
      "sw": "kwa ukweli",
      "es": "con la verdad",
-     "fr": "par la vérité"
+     "fr": "par la vérité",
+     "sv": "med sanning"
     },
     {
      "pi": "alikavādinaṃ",
@@ -836,7 +888,8 @@
      "vi": "kẻ dối trá",
      "sw": "mwongo",
      "es": "al mentiroso",
-     "fr": "le menteur"
+     "fr": "le menteur",
+     "sv": "lögnaren"
     }
    ],
    "en_literal": "One should conquer anger by non-anger, conquer the bad by good, conquer the stingy by giving, and the liar by truth.",
@@ -853,7 +906,8 @@
     "si": "කෝපය නොකිපීමෙන් දිනන්න; අයහපත යහපතින් දිනන්න; මසුරුකම දානයෙන් දිනන්න; බොරුකාරයා සත්‍යයෙන් දිනන්න.",
     "vi": "Hãy lấy không giận thắng giận dữ, lấy điều lành thắng điều xấu, lấy bố thí thắng keo kiệt, lấy chân thật thắng dối trá.",
     "sw": "Ishinde hasira kwa utulivu, ushinde ubaya kwa wema, ushinde uchoyo kwa kutoa, umshinde mwongo kwa ukweli.",
-    "fr": "Vaincs la colère par le calme, vaincs le mal par le bien, vaincs l’avarice par le don, vaincs le menteur par la vérité."
+    "fr": "Vaincs la colère par le calme, vaincs le mal par le bien, vaincs l’avarice par le don, vaincs le menteur par la vérité.",
+    "sv": "Övervinn vrede med mildhet, övervinn ont med gott, övervinn snålhet med givande, övervinn lögnaren med sanning."
    },
    "tr_status": {
     "en": "draft",
@@ -866,7 +920,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -900,7 +955,8 @@
     "si": "dhammapada/si_dhp_223.mp3",
     "vi": "dhammapada/vi_dhp_223.mp3",
     "sw": "dhammapada/sw_dhp_223.mp3",
-    "fr": "dhammapada/fr_dhp_223.mp3"
+    "fr": "dhammapada/fr_dhp_223.mp3",
+    "sv": "dhammapada/sv_dhp_223.mp3"
    },
    "verified": false
   },
@@ -942,7 +998,8 @@
      "vi": "lời chân thật",
      "sw": "kweli",
      "es": "la verdad",
-     "fr": "la vérité"
+     "fr": "la vérité",
+     "sv": "sanning"
     },
     {
      "pi": "bhaṇe",
@@ -958,7 +1015,8 @@
      "vi": "hãy nói",
      "sw": "aseme",
      "es": "di, diga",
-     "fr": "dis"
+     "fr": "dis",
+     "sv": "bör tala"
     },
     {
      "pi": "na",
@@ -974,7 +1032,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "kujjheyya",
@@ -990,7 +1049,8 @@
      "vi": "nên giận dữ",
      "sw": "akasirike",
      "es": "cedas a la ira",
-     "fr": "cède à la colère"
+     "fr": "cède à la colère",
+     "sv": "bör bli vred"
     },
     {
      "pi": "dajjā",
@@ -1006,7 +1066,8 @@
      "vi": "nên cho",
      "sw": "atoe",
      "es": "da",
-     "fr": "donne"
+     "fr": "donne",
+     "sv": "bör ge"
     },
     {
      "pi": "appaṃ",
@@ -1022,7 +1083,8 @@
      "vi": "dù ít",
      "sw": "kidogo",
      "es": "poco",
-     "fr": "un peu"
+     "fr": "un peu",
+     "sv": "lite"
     },
     {
      "pi": "pi",
@@ -1038,7 +1100,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "yācito",
@@ -1054,7 +1117,8 @@
      "vi": "khi có người xin",
      "sw": "anapoombwa",
      "es": "cuando te pidan",
-     "fr": "quand on te demande"
+     "fr": "quand on te demande",
+     "sv": "ombedd"
     },
     {
      "pi": "etehi",
@@ -1070,7 +1134,8 @@
      "vi": "nhờ những",
      "sw": "kwa haya",
      "es": "por estas",
-     "fr": "par ces"
+     "fr": "par ces",
+     "sv": "genom dessa"
     },
     {
      "pi": "tīhi",
@@ -1086,7 +1151,8 @@
      "vi": "ba",
      "sw": "matatu, tatu",
      "es": "tres",
-     "fr": "trois"
+     "fr": "trois",
+     "sv": "tre"
     },
     {
      "pi": "ṭhānehi",
@@ -1102,7 +1168,8 @@
      "vi": "điều",
      "sw": "mambo",
      "es": "cosas",
-     "fr": "choses"
+     "fr": "choses",
+     "sv": "ting, sätt"
     },
     {
      "pi": "gacche",
@@ -1118,7 +1185,8 @@
      "vi": "sẽ đi đến",
      "sw": "angeenda, aende",
      "es": "iría, ve",
-     "fr": "irait, va"
+     "fr": "irait, va",
+     "sv": "skulle gå"
     },
     {
      "pi": "devāna",
@@ -1134,7 +1202,8 @@
      "vi": "của chư thiên",
      "sw": "wa miungu",
      "es": "de los dioses",
-     "fr": "des dieux"
+     "fr": "des dieux",
+     "sv": "gudarnas"
     },
     {
      "pi": "santike",
@@ -1150,7 +1219,8 @@
      "vi": "đến gần",
      "sw": "mbele ya",
      "es": "a la presencia",
-     "fr": "en présence"
+     "fr": "en présence",
+     "sv": "till, i närheten av"
     }
    ],
    "en_literal": "One should speak the truth, not be angry, give even a little when asked. By these three ways one would go into the presence of the gods.",
@@ -1167,7 +1237,8 @@
     "si": "සත්‍යය කියන්න; කෝපයට ඉඩ නොදෙන්න; ඉල්ලූ විට ස්වල්පයක් හෝ දෙන්න. මේ කරුණු තුනෙන් ඔබ දෙවියන් වෙත පැමිණෙනු ඇත.",
     "vi": "Hãy nói lời chân thật, chớ giận dữ, khi có người xin, dù ít cũng nên cho. Nhờ ba điều ấy, sẽ được đến gần chư thiên.",
     "sw": "Sema kweli, usikubali hasira, na utoe, hata kama ni kidogo tu, unapoombwa. Kwa mambo haya matatu utafika mbele ya miungu.",
-    "fr": "Dis la vérité, ne cède pas à la colère, et donne, même un peu, quand on te demande. Par ces trois choses, tu iras en présence des dieux."
+    "fr": "Dis la vérité, ne cède pas à la colère, et donne, même un peu, quand on te demande. Par ces trois choses, tu iras en présence des dieux.",
+    "sv": "Tala sanning, ge inte efter för vrede, och ge när någon ber dig, om så bara lite. Genom dessa tre ting kommer du till gudarna."
    },
    "tr_status": {
     "en": "draft",
@@ -1180,7 +1251,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1199,7 +1271,8 @@
     "si": "dhammapada/si_dhp_224.mp3",
     "vi": "dhammapada/vi_dhp_224.mp3",
     "sw": "dhammapada/sw_dhp_224.mp3",
-    "fr": "dhammapada/fr_dhp_224.mp3"
+    "fr": "dhammapada/fr_dhp_224.mp3",
+    "sv": "dhammapada/sv_dhp_224.mp3"
    },
    "verified": false
   },
@@ -1241,7 +1314,8 @@
      "vi": "không làm hại ai",
      "sw": "wasiomdhuru mtu",
      "es": "que no dañan a nadie",
-     "fr": "qui ne nuisent à personne"
+     "fr": "qui ne nuisent à personne",
+     "sv": "som inte skadar"
     },
     {
      "pi": "ye",
@@ -1257,7 +1331,8 @@
      "vi": "những ai",
      "sw": "wale ambao",
      "es": "quienes, los que",
-     "fr": "ceux qui"
+     "fr": "ceux qui",
+     "sv": "de som"
     },
     {
      "pi": "munayo",
@@ -1273,7 +1348,8 @@
      "vi": "các bậc hiền giả (mâu-ni)",
      "sw": "wajuzi",
      "es": "los sabios (muni)",
-     "fr": "les sages (muni)"
+     "fr": "les sages (muni)",
+     "sv": "de visa"
     },
     {
      "pi": "niccaṃ",
@@ -1289,7 +1365,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "kāyena",
@@ -1305,7 +1382,8 @@
      "vi": "về thân",
      "sw": "katika mwili",
      "es": "en el cuerpo",
-     "fr": "de leur corps"
+     "fr": "de leur corps",
+     "sv": "med kroppen"
     },
     {
      "pi": "saṃvutā",
@@ -1321,7 +1399,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "te",
@@ -1337,7 +1416,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     },
     {
      "pi": "yanti",
@@ -1353,7 +1433,8 @@
      "vi": "đi, sinh",
      "sw": "huenda",
      "es": "van",
-     "fr": "vont"
+     "fr": "vont",
+     "sv": "går"
     },
     {
      "pi": "accutaṃ",
@@ -1369,7 +1450,8 @@
      "vi": "bất động",
      "sw": "isiyotikisika",
      "es": "inquebrantable",
-     "fr": "inébranlable"
+     "fr": "inébranlable",
+     "sv": "orubblig"
     },
     {
      "pi": "ṭhānaṃ",
@@ -1385,7 +1467,8 @@
      "vi": "cảnh giới, trạng thái",
      "sw": "hali",
      "es": "estado",
-     "fr": "état"
+     "fr": "état",
+     "sv": "tillstånd"
     },
     {
      "pi": "yattha",
@@ -1401,7 +1484,8 @@
      "vi": "nơi mà",
      "sw": "ambapo",
      "es": "donde",
-     "fr": "là où"
+     "fr": "là où",
+     "sv": "där"
     },
     {
      "pi": "gantvā",
@@ -1417,7 +1501,8 @@
      "vi": "đã đến",
      "sw": "wakishafika",
      "es": "una vez llegados",
-     "fr": "une fois parvenus"
+     "fr": "une fois parvenus",
+     "sv": "dit de har gått"
     },
     {
      "pi": "na",
@@ -1433,7 +1518,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "socare",
@@ -1449,7 +1535,8 @@
      "vi": "sầu muộn",
      "sw": "huhuzunika",
      "es": "se lamentan",
-     "fr": "s’affligent"
+     "fr": "s’affligent",
+     "sv": "de sörjer"
     }
    ],
    "en_literal": "Those sages who are harmless, always restrained in body, go to the unshakable state, having gone where they do not grieve.",
@@ -1466,7 +1553,8 @@
     "si": "කිසිවෙකුට හානි නොකරන, සැම විටම කයින් සංවර වූ මුනිවරු, නොසැලෙන තැනට (නිවනට) යති; එහි ගිය පසු ඔවුහු තවත් ශෝක නොකරති.",
     "vi": "Những bậc hiền giả không làm hại ai, luôn chế ngự thân, sẽ đến cảnh giới bất động, nơi đã đến rồi thì không còn sầu muộn.",
     "sw": "Wajuzi wasiomdhuru mtu yeyote na daima wanaojizuia katika mwili huenda kwenye hali isiyotikisika, ambapo, wakishafika, hawahuzuniki tena.",
-    "fr": "Les sages qui ne nuisent à personne et sont toujours maîtres de leur corps vont vers l’état inébranlable, où, une fois parvenus, ils ne s’affligent plus."
+    "fr": "Les sages qui ne nuisent à personne et sont toujours maîtres de leur corps vont vers l’état inébranlable, où, une fois parvenus, ils ne s’affligent plus.",
+    "sv": "De visa som inte skadar någon och alltid har kroppen under kontroll når det orubbliga, där de inte längre sörjer."
    },
    "tr_status": {
     "en": "draft",
@@ -1479,7 +1567,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1498,7 +1587,8 @@
     "si": "dhammapada/si_dhp_225.mp3",
     "vi": "dhammapada/vi_dhp_225.mp3",
     "sw": "dhammapada/sw_dhp_225.mp3",
-    "fr": "dhammapada/fr_dhp_225.mp3"
+    "fr": "dhammapada/fr_dhp_225.mp3",
+    "sv": "dhammapada/sv_dhp_225.mp3"
    },
    "verified": false
   },
@@ -1535,7 +1625,8 @@
      "vi": "luôn luôn",
      "sw": "daima",
      "es": "siempre",
-     "fr": "toujours"
+     "fr": "toujours",
+     "sv": "alltid"
     },
     {
      "pi": "jāgaramānānaṃ",
@@ -1551,7 +1642,8 @@
      "vi": "của những người luôn tỉnh thức",
      "sw": "wa walio macho",
      "es": "de quienes están siempre despiertos",
-     "fr": "de ceux qui sont toujours éveillés"
+     "fr": "de ceux qui sont toujours éveillés",
+     "sv": "hos dem som är vakna"
     },
     {
      "pi": "ahorattānusikkhinaṃ",
@@ -1567,7 +1659,8 @@
      "vi": "ngày đêm tu học",
      "sw": "wakijizoeza mchana na usiku",
      "es": "adiestrándose día y noche",
-     "fr": "s’exerçant jour et nuit"
+     "fr": "s’exerçant jour et nuit",
+     "sv": "som övar sig dag och natt"
     },
     {
      "pi": "nibbānaṃ",
@@ -1584,7 +1677,8 @@
      "vi": "về Niết-bàn",
      "sw": "kwenye Nibbāna",
      "es": "en el Nibbāna",
-     "fr": "vers le Nibbāna"
+     "fr": "vers le Nibbāna",
+     "sv": "mot Nibbāna"
     },
     {
      "pi": "adhimuttānaṃ",
@@ -1600,7 +1694,8 @@
      "vi": "một lòng hướng",
      "sw": "wanaoelekeza moyo",
      "es": "con la mente puesta",
-     "fr": "tendus"
+     "fr": "tendus",
+     "sv": "som strävar"
     },
     {
      "pi": "atthaṃ",
@@ -1616,7 +1711,8 @@
      "vi": "đến chỗ chấm dứt",
      "sw": "mwisho (humalizika)",
      "es": "a su fin",
-     "fr": "à leur fin"
+     "fr": "à leur fin",
+     "sv": "till sitt slut"
     },
     {
      "pi": "gacchanti",
@@ -1632,7 +1728,8 @@
      "vi": "đi, sinh",
      "sw": "huenda",
      "es": "van",
-     "fr": "vont"
+     "fr": "vont",
+     "sv": "går"
     },
     {
      "pi": "āsavā",
@@ -1649,7 +1746,8 @@
      "vi": "các lậu hoặc",
      "sw": "machafu ya moyo",
      "es": "las impurezas",
-     "fr": "les influx"
+     "fr": "les influx",
+     "sv": "flödena"
     }
    ],
    "en_literal": "For those always keeping awake, training day and night, intent on nibbāna, the taints come to an end.",
@@ -1666,7 +1764,8 @@
     "si": "සැම විටම අවදියෙන් සිටින, දිවා රෑ හික්මෙන, නිවන අරමුණු කරගත් අයගේ ආස්‍රව නැති වී යයි.",
     "vi": "Với những người luôn tỉnh thức, ngày đêm tu học, một lòng hướng về Niết-bàn, các lậu hoặc sẽ đi đến chỗ chấm dứt.",
     "sw": "Wale walio macho daima, wakijizoeza mchana na usiku, wakielekeza moyo kwenye Nibbāna: machafu yao ya moyo humalizika.",
-    "fr": "Ceux qui sont toujours éveillés, s’exerçant jour et nuit, tendus vers le Nibbāna : leurs influx prennent fin."
+    "fr": "Ceux qui sont toujours éveillés, s’exerçant jour et nuit, tendus vers le Nibbāna : leurs influx prennent fin.",
+    "sv": "De som alltid är vakna, som övar sig dag och natt och strävar mot Nibbāna – deras flöden sinar."
    },
    "tr_status": {
     "en": "draft",
@@ -1679,7 +1778,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -1698,7 +1798,8 @@
     "si": "dhammapada/si_dhp_226.mp3",
     "vi": "dhammapada/vi_dhp_226.mp3",
     "sw": "dhammapada/sw_dhp_226.mp3",
-    "fr": "dhammapada/fr_dhp_226.mp3"
+    "fr": "dhammapada/fr_dhp_226.mp3",
+    "sv": "dhammapada/sv_dhp_226.mp3"
    },
    "verified": false
   },
@@ -1736,7 +1837,8 @@
      "vi": "chuyện xưa",
      "sw": "wa zamani",
      "es": "antiguo",
-     "fr": "vieux"
+     "fr": "vieux",
+     "sv": "gammalt"
     },
     {
      "pi": "etaṃ",
@@ -1752,7 +1854,8 @@
      "vi": "này, điều này",
      "sw": "hii, hili, huyu",
      "es": "esto, este",
-     "fr": "ceci, ce"
+     "fr": "ceci, ce",
+     "sv": "detta"
     },
     {
      "pi": "atula",
@@ -1768,7 +1871,8 @@
      "vi": "này Atula",
      "sw": "Atula",
      "es": "Atula",
-     "fr": "Atula"
+     "fr": "Atula",
+     "sv": "Atula"
     },
     {
      "pi": "na",
@@ -1784,7 +1888,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "etaṃ",
@@ -1800,7 +1905,8 @@
      "vi": "này, điều này",
      "sw": "hii, hili, huyu",
      "es": "esto, este",
-     "fr": "ceci, ce"
+     "fr": "ceci, ce",
+     "sv": "detta"
     },
     {
      "pi": "ajjatanaṃ",
@@ -1816,7 +1922,8 @@
      "vi": "của hôm nay",
      "sw": "wa leo",
      "es": "de hoy",
-     "fr": "d’aujourd’hui"
+     "fr": "d’aujourd’hui",
+     "sv": "från i dag"
     },
     {
      "pi": "iva",
@@ -1832,7 +1939,8 @@
      "vi": "như là",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "liksom"
     },
     {
      "pi": "nindanti",
@@ -1848,7 +1956,8 @@
      "vi": "người ta chê",
      "sw": "huwalaumu",
      "es": "culpan",
-     "fr": "on blâme"
+     "fr": "on blâme",
+     "sv": "de klandrar"
     },
     {
      "pi": "tuṇhiṃ",
@@ -1864,7 +1973,8 @@
      "vi": "im lặng",
      "sw": "kimya",
      "es": "callado",
-     "fr": "silencieux"
+     "fr": "silencieux",
+     "sv": "tyst"
     },
     {
      "pi": "āsīnaṃ",
@@ -1880,7 +1990,8 @@
      "vi": "người ngồi",
      "sw": "anayekaa",
      "es": "a quien se queda",
-     "fr": "celui qui reste"
+     "fr": "celui qui reste",
+     "sv": "den som sitter"
     },
     {
      "pi": "nindanti",
@@ -1896,7 +2007,8 @@
      "vi": "người ta chê",
      "sw": "huwalaumu",
      "es": "culpan",
-     "fr": "on blâme"
+     "fr": "on blâme",
+     "sv": "de klandrar"
     },
     {
      "pi": "bahubhāṇinaṃ",
@@ -1912,7 +2024,8 @@
      "vi": "người nói nhiều",
      "sw": "anayesema sana",
      "es": "a quien habla mucho",
-     "fr": "celui qui parle beaucoup"
+     "fr": "celui qui parle beaucoup",
+     "sv": "den som talar mycket"
     },
     {
      "pi": "mitabhāṇiṃ",
@@ -1928,7 +2041,8 @@
      "vi": "người nói vừa phải",
      "sw": "anayesema kwa kiasi",
      "es": "a quien habla con mesura",
-     "fr": "celui qui parle avec mesure"
+     "fr": "celui qui parle avec mesure",
+     "sv": "den som talar lagom"
     },
     {
      "pi": "pi",
@@ -1944,7 +2058,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "nindanti",
@@ -1960,7 +2075,8 @@
      "vi": "người ta chê",
      "sw": "huwalaumu",
      "es": "culpan",
-     "fr": "on blâme"
+     "fr": "on blâme",
+     "sv": "de klandrar"
     },
     {
      "pi": "natthi",
@@ -1976,7 +2092,8 @@
      "vi": "không có",
      "sw": "hakuna",
      "es": "no hay",
-     "fr": "il n’y a pas"
+     "fr": "il n’y a pas",
+     "sv": "det finns inte"
     },
     {
      "pi": "loke",
@@ -1992,7 +2109,8 @@
      "vi": "ở đời",
      "sw": "katika dunia",
      "es": "en el mundo",
-     "fr": "dans le monde"
+     "fr": "dans le monde",
+     "sv": "i världen"
     },
     {
      "pi": "anindito",
@@ -2008,7 +2126,8 @@
      "vi": "người không bị chê",
      "sw": "asiyelaumiwa",
      "es": "nadie libre de crítica",
-     "fr": "personne qui échappe au blâme"
+     "fr": "personne qui échappe au blâme",
+     "sv": "någon som inte klandras"
     }
    ],
    "en_literal": "This is an old (saying), Atula; it is not as if of today: they blame one who sits silent, they blame one who speaks much, they blame even one who speaks in moderation. There is no one in the world who is not blamed.",
@@ -2025,7 +2144,8 @@
     "si": "අතුල, මෙය අද ඊයේ කතාවක් නොව පැරණි කියමනකි: නිහඬව සිටින්නාට ද දොස් කියති; බොහෝ කතා කරන්නාට ද දොස් කියති; පමණට කතා කරන්නාට පවා දොස් කියති. ලෝකයේ දොස් නොලබන කෙනෙක් නැත.",
     "vi": "Này Atula, đây là chuyện xưa, không phải chỉ có hôm nay: người ta chê người ngồi im lặng, chê người nói nhiều, chê cả người nói vừa phải. Ở đời không ai không bị chê.",
     "sw": "Huu ni msemo wa zamani, Atula, si wa leo tu: watu huwalaumu wanaokaa kimya, huwalaumu wanaosema sana, huwalaumu hata wanaosema kwa kiasi. Hakuna duniani asiyelaumiwa.",
-    "fr": "C’est un vieux dicton, Atula, et non d’aujourd’hui seulement : on blâme ceux qui restent silencieux, on blâme ceux qui parlent beaucoup, on blâme même ceux qui parlent avec mesure. Nul au monde n’échappe au blâme."
+    "fr": "C’est un vieux dicton, Atula, et non d’aujourd’hui seulement : on blâme ceux qui restent silencieux, on blâme ceux qui parlent beaucoup, on blâme même ceux qui parlent avec mesure. Nul au monde n’échappe au blâme.",
+    "sv": "Detta är ett gammalt ord, Atula, inte bara från i dag: man klandrar den som sitter tyst, man klandrar den som talar mycket, man klandrar till och med den som talar lagom. Ingen i världen undgår klander."
    },
    "tr_status": {
     "en": "draft",
@@ -2038,7 +2158,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2082,6 +2203,13 @@
      "text": "Kwa mujibu wa maelezo ya kale, Atula alikuwa mfuasi wa kawaida (asiye mtawa) aliyekasirika kwa sababu mtawa mmoja hakusema chochote, mwingine alisema mengi, na mwingine alisema kidogo tu.",
      "basis": "Aṭṭhakathā (maelezo ya kale ya Dhammapada)",
      "by": "draft"
+    },
+    {
+     "lang": "sv",
+     "type": "context",
+     "text": "Enligt kommentaren var Atula en lekman som var missnöjd: en munk hade inte sagt något till honom, en annan hade talat för mycket och en tredje bara sagt lite.",
+     "basis": "Dhammapadas kommentar (Aṭṭhakathā)",
+     "by": "draft"
     }
    ],
    "qa": [],
@@ -2100,7 +2228,8 @@
     "si": "dhammapada/si_dhp_227.mp3",
     "vi": "dhammapada/vi_dhp_227.mp3",
     "sw": "dhammapada/sw_dhp_227.mp3",
-    "fr": "dhammapada/fr_dhp_227.mp3"
+    "fr": "dhammapada/fr_dhp_227.mp3",
+    "sv": "dhammapada/sv_dhp_227.mp3"
    },
    "verified": false
   },
@@ -2137,7 +2266,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "ca",
@@ -2153,7 +2283,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "ahu",
@@ -2169,7 +2300,8 @@
      "vi": "đã có",
      "sw": "kulikuwa",
      "es": "hubo",
-     "fr": "il y eut"
+     "fr": "il y eut",
+     "sv": "fanns"
     },
     {
      "pi": "na",
@@ -2185,7 +2317,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "ca",
@@ -2201,7 +2334,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "bhavissati",
@@ -2217,7 +2351,8 @@
      "vi": "sẽ có",
      "sw": "kutakuwa",
      "es": "habrá",
-     "fr": "il y aura"
+     "fr": "il y aura",
+     "sv": "ska finnas"
     },
     {
      "pi": "na",
@@ -2233,7 +2368,8 @@
      "vi": "không",
      "sw": "si, -si- (kukanusha)",
      "es": "no",
-     "fr": "ne… pas"
+     "fr": "ne… pas",
+     "sv": "inte"
     },
     {
      "pi": "ca",
@@ -2249,7 +2385,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "etarahi",
@@ -2265,7 +2402,8 @@
      "vi": "nay",
      "sw": "sasa",
      "es": "ahora",
-     "fr": "maintenant, aujourd’hui"
+     "fr": "maintenant, aujourd’hui",
+     "sv": "nu"
     },
     {
      "pi": "vijjati",
@@ -2281,7 +2419,8 @@
      "vi": "có, được thấy",
      "sw": "hupatikana, kuna",
      "es": "hay, se encuentra",
-     "fr": "il y a, se trouve"
+     "fr": "il y a, se trouve",
+     "sv": "finns"
     },
     {
      "pi": "ekantaṃ",
@@ -2297,7 +2436,8 @@
      "vi": "hoàn toàn",
      "sw": "tu, kabisa",
      "es": "solo, del todo",
-     "fr": "seulement, entièrement"
+     "fr": "seulement, entièrement",
+     "sv": "helt och hållet"
     },
     {
      "pi": "nindito",
@@ -2313,7 +2453,8 @@
      "vi": "bị chê trách",
      "sw": "hulaumiwa",
      "es": "reprobada, censurada",
-     "fr": "blâmée"
+     "fr": "blâmée",
+     "sv": "klandrad"
     },
     {
      "pi": "poso",
@@ -2329,7 +2470,8 @@
      "vi": "người",
      "sw": "mtu",
      "es": "la persona, el hombre",
-     "fr": "la personne, l’homme"
+     "fr": "la personne, l’homme",
+     "sv": "människa"
     },
     {
      "pi": "ekantaṃ",
@@ -2345,7 +2487,8 @@
      "vi": "hoàn toàn",
      "sw": "tu, kabisa",
      "es": "solo, del todo",
-     "fr": "seulement, entièrement"
+     "fr": "seulement, entièrement",
+     "sv": "helt och hållet"
     },
     {
      "pi": "vā",
@@ -2361,7 +2504,8 @@
      "vi": "hay, hoặc",
      "sw": "au",
      "es": "o",
-     "fr": "ou"
+     "fr": "ou",
+     "sv": "eller"
     },
     {
      "pi": "pasaṃsito",
@@ -2377,7 +2521,8 @@
      "vi": "được khen",
      "sw": "anayesifiwa",
      "es": "alabado",
-     "fr": "loué"
+     "fr": "loué",
+     "sv": "prisad"
     }
    ],
    "en_literal": "There never was, there will not be, nor is there now found a person who is wholly blamed or wholly praised.",
@@ -2394,7 +2539,8 @@
     "si": "හුදෙක් දොස් පමණක් ලබන හෝ ප්‍රශංසා පමණක් ලබන කෙනෙක් කිසි දිනෙක නොසිටියේ ය; නොසිටිනු ඇත; දැන් ද නැත.",
     "vi": "Xưa đã không có, sau sẽ không có, nay cũng không có người chỉ bị chê hoàn toàn hay chỉ được khen hoàn toàn.",
     "sw": "Hakujawahi kuwa, hakutakuwa, na hakuna sasa mtu anayelaumiwa tu au anayesifiwa tu.",
-    "fr": "Il n’y eut jamais, il n’y aura jamais, et il n’y a pas aujourd’hui quelqu’un qui soit seulement blâmé ou seulement loué."
+    "fr": "Il n’y eut jamais, il n’y aura jamais, et il n’y a pas aujourd’hui quelqu’un qui soit seulement blâmé ou seulement loué.",
+    "sv": "Det har aldrig funnits, kommer aldrig att finnas och finns inte nu någon som bara klandras eller bara prisas."
    },
    "tr_status": {
     "en": "draft",
@@ -2407,7 +2553,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2426,7 +2573,8 @@
     "si": "dhammapada/si_dhp_228.mp3",
     "vi": "dhammapada/vi_dhp_228.mp3",
     "sw": "dhammapada/sw_dhp_228.mp3",
-    "fr": "dhammapada/fr_dhp_228.mp3"
+    "fr": "dhammapada/fr_dhp_228.mp3",
+    "sv": "dhammapada/sv_dhp_228.mp3"
    },
    "verified": false
   },
@@ -2468,7 +2616,8 @@
      "vi": "người mà",
      "sw": "ambaye, nani",
      "es": "a quien",
-     "fr": "que, qui"
+     "fr": "que, qui",
+     "sv": "vem, vilken"
     },
     {
      "pi": "ce",
@@ -2484,7 +2633,8 @@
      "vi": "nếu",
      "sw": "ikiwa, kama",
      "es": "si",
-     "fr": "si"
+     "fr": "si",
+     "sv": "om"
     },
     {
      "pi": "viññū",
@@ -2500,7 +2650,8 @@
      "vi": "bậc trí",
      "sw": "wenye hekima",
      "es": "los sabios",
-     "fr": "les sages"
+     "fr": "les sages",
+     "sv": "de visa"
     },
     {
      "pi": "pasaṃsanti",
@@ -2516,7 +2667,8 @@
      "vi": "tán thán",
      "sw": "husifu",
      "es": "alaban",
-     "fr": "louent"
+     "fr": "louent",
+     "sv": "prisar"
     },
     {
      "pi": "anuvicca",
@@ -2532,7 +2684,8 @@
      "vi": "sau khi xem xét",
      "sw": "baada ya kumchunguza",
      "es": "tras observarlo",
-     "fr": "après l’avoir examiné"
+     "fr": "après l’avoir examiné",
+     "sv": "efter att ha prövat"
     },
     {
      "pi": "suve",
@@ -2548,7 +2701,8 @@
      "vi": "ngày",
      "sw": "siku",
      "es": "día",
-     "fr": "jour"
+     "fr": "jour",
+     "sv": "dag"
     },
     {
      "pi": "suve",
@@ -2564,7 +2718,8 @@
      "vi": "qua ngày",
      "sw": "baada ya siku",
      "es": "tras día",
-     "fr": "après jour"
+     "fr": "après jour",
+     "sv": "efter dag"
     },
     {
      "pi": "acchiddavuttiṃ",
@@ -2580,7 +2735,8 @@
      "vi": "sống không tì vết",
      "sw": "asiye na dosari katika mwenendo",
      "es": "de conducta intachable",
-     "fr": "irréprochable dans sa conduite"
+     "fr": "irréprochable dans sa conduite",
+     "sv": "utan brist i sitt sätt att leva"
     },
     {
      "pi": "medhāviṃ",
@@ -2596,7 +2752,8 @@
      "vi": "sáng suốt",
      "sw": "mwenye akili",
      "es": "inteligente",
-     "fr": "intelligent"
+     "fr": "intelligent",
+     "sv": "klok"
     },
     {
      "pi": "paññāsīlasamāhitaṃ",
@@ -2612,7 +2769,8 @@
      "vi": "đầy đủ trí tuệ và giới hạnh",
      "sw": "mwenye hekima na maadili",
      "es": "dotado de sabiduría y virtud",
-     "fr": "doté de sagesse et de vertu"
+     "fr": "doté de sagesse et de vertu",
+     "sv": "begåvad med vishet och dygd"
     }
    ],
    "en_literal": "If the wise, having examined day after day, praise one of flawless conduct, intelligent, endowed with wisdom and virtue,",
@@ -2629,7 +2787,8 @@
     "si": "එහෙත් නුවණැත්තෝ දිනෙන් දින විමසා බලා ප්‍රශංසා කරන, නිර්දෝෂී හැසිරීමක් ඇති, බුද්ධිමත්, ප්‍රඥාවෙන් හා සීලයෙන් යුත් තැනැත්තා –",
     "vi": "Nhưng người mà bậc trí sau khi xem xét ngày qua ngày đều tán thán, là người sống không tì vết, sáng suốt, đầy đủ trí tuệ và giới hạnh,",
     "sw": "Lakini yule ambaye wenye hekima humsifu baada ya kumchunguza siku baada ya siku, asiye na dosari katika mwenendo, mwenye akili, mwenye hekima na maadili:",
-    "fr": "Mais celui que les sages louent après l’avoir examiné jour après jour, irréprochable dans sa conduite, intelligent, doté de sagesse et de vertu :"
+    "fr": "Mais celui que les sages louent après l’avoir examiné jour après jour, irréprochable dans sa conduite, intelligent, doté de sagesse et de vertu :",
+    "sv": "Men den som de kloka prisar, efter att ha prövat den dag efter dag, utan brist i sitt sätt att leva, klok, begåvad med vishet och dygd,"
    },
    "tr_status": {
     "en": "draft",
@@ -2642,7 +2801,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -2661,7 +2821,8 @@
     "si": "dhammapada/si_dhp_229.mp3",
     "vi": "dhammapada/vi_dhp_229.mp3",
     "sw": "dhammapada/sw_dhp_229.mp3",
-    "fr": "dhammapada/fr_dhp_229.mp3"
+    "fr": "dhammapada/fr_dhp_229.mp3",
+    "sv": "dhammapada/sv_dhp_229.mp3"
    },
    "verified": false,
    "muller_note": "Müller translates verses 229, 230 together."
@@ -2704,7 +2865,8 @@
      "vi": "đồng tiền",
      "sw": "sarafu",
      "es": "una moneda",
-     "fr": "une pièce"
+     "fr": "une pièce",
+     "sv": "ett mynt"
     },
     {
      "pi": "jambonadassa",
@@ -2720,7 +2882,8 @@
      "vi": "bằng vàng ròng (vàng sông Jambu)",
      "sw": "ya dhahabu safi kabisa (ya mto Jambu)",
      "es": "del oro más fino (del río Jambu)",
-     "fr": "de l’or le plus pur (du fleuve Jambu)"
+     "fr": "de l’or le plus pur (du fleuve Jambu)",
+     "sv": "av det finaste guld (från Jambufloden)"
     },
     {
      "pi": "iva",
@@ -2736,7 +2899,8 @@
      "vi": "như",
      "sw": "kama",
      "es": "como",
-     "fr": "comme"
+     "fr": "comme",
+     "sv": "som"
     },
     {
      "pi": "ko",
@@ -2752,7 +2916,8 @@
      "vi": "ai",
      "sw": "nani, ambaye",
      "es": "quién, quien",
-     "fr": "qui"
+     "fr": "qui",
+     "sv": "vem, den som"
     },
     {
      "pi": "taṃ",
@@ -2768,7 +2933,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "ninditum",
@@ -2784,7 +2950,8 @@
      "vi": "chê trách",
      "sw": "kumlaumu",
      "es": "censurar",
-     "fr": "blâmer"
+     "fr": "blâmer",
+     "sv": "att klandra"
     },
     {
      "pi": "arahati",
@@ -2800,7 +2967,8 @@
      "vi": "có thể",
      "sw": "anastahili, angeweza",
      "es": "podría, merece",
-     "fr": "pourrait, est digne"
+     "fr": "pourrait, est digne",
+     "sv": "har rätt, är värdig"
     },
     {
      "pi": "devā",
@@ -2816,7 +2984,8 @@
      "vi": "chư thiên",
      "sw": "miungu",
      "es": "los dioses",
-     "fr": "les dieux"
+     "fr": "les dieux",
+     "sv": "gudarna"
     },
     {
      "pi": "pi",
@@ -2832,7 +3001,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "naṃ",
@@ -2848,7 +3018,8 @@
      "vi": "người ấy",
      "sw": "yeye (-m-)",
      "es": "a él, lo",
-     "fr": "le, lui"
+     "fr": "le, lui",
+     "sv": "honom, den"
     },
     {
      "pi": "pasaṃsanti",
@@ -2864,7 +3035,8 @@
      "vi": "tán thán",
      "sw": "husifu",
      "es": "alaban",
-     "fr": "louent"
+     "fr": "louent",
+     "sv": "prisar"
     },
     {
      "pi": "brahmunā",
@@ -2880,7 +3052,8 @@
      "vi": "bởi Phạm thiên",
      "sw": "na Brahmā",
      "es": "por Brahmā",
-     "fr": "par Brahmā"
+     "fr": "par Brahmā",
+     "sv": "av Brahmā"
     },
     {
      "pi": "pi",
@@ -2896,7 +3069,8 @@
      "vi": "dù, cũng",
      "sw": "hata",
      "es": "aunque, incluso",
-     "fr": "même"
+     "fr": "même",
+     "sv": "även"
     },
     {
      "pi": "pasaṃsito",
@@ -2912,7 +3086,8 @@
      "vi": "được khen",
      "sw": "anayesifiwa",
      "es": "alabado",
-     "fr": "loué"
+     "fr": "loué",
+     "sv": "prisad"
     }
    ],
    "en_literal": "who is fit to blame him, (who is) like a coin of Jambu-river gold? Even the gods praise him; he is praised even by Brahmā.",
@@ -2929,7 +3104,8 @@
     "si": "උතුම් රනින් කළ කාසියක් වැනි එබඳු කෙනෙකුට කවරෙක් දොස් කියන්න ද? දෙවියෝ ද ඔහුට ප්‍රශංසා කරති; බ්‍රහ්මයා ද ඔහුට ප්‍රශංසා කරයි.",
     "vi": "thì ai có thể chê trách người ấy, người như đồng tiền bằng vàng ròng tốt nhất? Ngay cả chư thiên cũng khen ngợi, ngay cả Phạm thiên cũng tán thán.",
     "sw": "nani angeweza kumlaumu mtu kama huyo, aliye kama sarafu ya dhahabu safi kabisa? Hata miungu humsifu; hata Brahmā humsifu.",
-    "fr": "qui pourrait blâmer un tel être, semblable à une pièce de l’or le plus pur ? Même les dieux le louent ; même Brahmā le loue."
+    "fr": "qui pourrait blâmer un tel être, semblable à une pièce de l’or le plus pur ? Même les dieux le louent ; même Brahmā le loue.",
+    "sv": "vem skulle kunna klandra en sådan människa, som är som ett mynt av det finaste guld? Även gudarna prisar den, och även Brahmā prisar den."
    },
    "tr_status": {
     "en": "draft",
@@ -2942,7 +3118,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [
     {
@@ -2976,7 +3153,8 @@
     "si": "dhammapada/si_dhp_230.mp3",
     "vi": "dhammapada/vi_dhp_230.mp3",
     "sw": "dhammapada/sw_dhp_230.mp3",
-    "fr": "dhammapada/fr_dhp_230.mp3"
+    "fr": "dhammapada/fr_dhp_230.mp3",
+    "sv": "dhammapada/sv_dhp_230.mp3"
    },
    "verified": false,
    "muller_note": "Müller translates verses 229, 230 together."
@@ -3014,7 +3192,8 @@
      "vi": "sự xao động của thân",
      "sw": "msukosuko wa mwili",
      "es": "la agitación del cuerpo",
-     "fr": "l’agitation du corps"
+     "fr": "l’agitation du corps",
+     "sv": "kroppens oro"
     },
     {
      "pi": "rakkheyya",
@@ -3030,7 +3209,8 @@
      "vi": "hãy giữ khỏi",
      "sw": "ajilinde dhidi ya",
      "es": "guárdate de",
-     "fr": "garde-toi de"
+     "fr": "garde-toi de",
+     "sv": "bör vara på sin vakt mot"
     },
     {
      "pi": "kāyena",
@@ -3046,7 +3226,8 @@
      "vi": "về thân",
      "sw": "katika mwili",
      "es": "en el cuerpo",
-     "fr": "de leur corps"
+     "fr": "de leur corps",
+     "sv": "med kroppen"
     },
     {
      "pi": "saṃvuto",
@@ -3062,7 +3243,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "siyā",
@@ -3078,7 +3260,8 @@
      "vi": "hãy là",
      "sw": "awe, iwe",
      "es": "debe ser, sea",
-     "fr": "doit être, soit"
+     "fr": "doit être, soit",
+     "sv": "bör vara"
     },
     {
      "pi": "kāyaduccaritaṃ",
@@ -3094,7 +3277,8 @@
      "vi": "ác hạnh nơi thân",
      "sw": "matendo mabaya ya mwili",
      "es": "las malas acciones del cuerpo",
-     "fr": "les mauvaises actions du corps"
+     "fr": "les mauvaises actions du corps",
+     "sv": "kroppens onda gärningar"
     },
     {
      "pi": "hitvā",
@@ -3110,7 +3294,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "kāyena",
@@ -3126,7 +3311,8 @@
      "vi": "bằng thân",
      "sw": "kwa mwili",
      "es": "con el cuerpo",
-     "fr": "avec le corps"
+     "fr": "avec le corps",
+     "sv": "med kroppen"
     },
     {
      "pi": "sucaritaṃ",
@@ -3142,7 +3328,8 @@
      "vi": "thiện hạnh",
      "sw": "mwenendo mwema, mema",
      "es": "el bien, la buena conducta",
-     "fr": "le bien, la bonne conduite"
+     "fr": "le bien, la bonne conduite",
+     "sv": "god vandel, gott"
     },
     {
      "pi": "care",
@@ -3158,7 +3345,8 @@
      "vi": "hãy sống theo",
      "sw": "aishi, afuate",
      "es": "vive",
-     "fr": "vis"
+     "fr": "vis",
+     "sv": "bör leva, öva"
     }
    ],
    "en_literal": "One should guard against agitation of body; one should be restrained in body. Having abandoned misconduct of body, one should practise good conduct in body.",
@@ -3175,7 +3363,8 @@
     "si": "කයේ නොසන්සුන්කමින් වැළකෙන්න; කයින් සංවර වන්න. කයින් කරන වැරදි අත්හැර, කයින් යහපත කරන්න.",
     "vi": "Hãy giữ thân khỏi sự xao động; hãy chế ngự thân. Từ bỏ ác hạnh nơi thân, hãy thực hành thiện hạnh bằng thân.",
     "sw": "Jilinde dhidi ya msukosuko wa mwili; jizuie katika mwili. Acha matendo mabaya ya mwili na utende mema kwa mwili wako.",
-    "fr": "Garde-toi de l’agitation du corps ; sois maître de ton corps. Abandonne les mauvaises actions et fais le bien avec ton corps."
+    "fr": "Garde-toi de l’agitation du corps ; sois maître de ton corps. Abandonne les mauvaises actions et fais le bien avec ton corps.",
+    "sv": "Var på din vakt mot kroppens oro, ha kroppen under kontroll. Lämna kroppens onda gärningar och gör gott med din kropp."
    },
    "tr_status": {
     "en": "draft",
@@ -3188,7 +3377,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3207,7 +3397,8 @@
     "si": "dhammapada/si_dhp_231.mp3",
     "vi": "dhammapada/vi_dhp_231.mp3",
     "sw": "dhammapada/sw_dhp_231.mp3",
-    "fr": "dhammapada/fr_dhp_231.mp3"
+    "fr": "dhammapada/fr_dhp_231.mp3",
+    "sv": "dhammapada/sv_dhp_231.mp3"
    },
    "verified": false
   },
@@ -3244,7 +3435,8 @@
      "vi": "sự xao động của lời",
      "sw": "msukosuko wa usemi",
      "es": "la agitación de la palabra",
-     "fr": "l’agitation de la parole"
+     "fr": "l’agitation de la parole",
+     "sv": "talets oro"
     },
     {
      "pi": "rakkheyya",
@@ -3260,7 +3452,8 @@
      "vi": "hãy giữ khỏi",
      "sw": "ajilinde dhidi ya",
      "es": "guárdate de",
-     "fr": "garde-toi de"
+     "fr": "garde-toi de",
+     "sv": "bör vara på sin vakt mot"
     },
     {
      "pi": "vācāya",
@@ -3276,7 +3469,8 @@
      "vi": "về lời nói",
      "sw": "katika usemi",
      "es": "en la palabra",
-     "fr": "dans la parole"
+     "fr": "dans la parole",
+     "sv": "i talet"
     },
     {
      "pi": "saṃvuto",
@@ -3292,7 +3486,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "siyā",
@@ -3308,7 +3503,8 @@
      "vi": "hãy là",
      "sw": "awe, iwe",
      "es": "debe ser, sea",
-     "fr": "doit être, soit"
+     "fr": "doit être, soit",
+     "sv": "bör vara"
     },
     {
      "pi": "vacīduccaritaṃ",
@@ -3324,7 +3520,8 @@
      "vi": "ác hạnh nơi lời",
      "sw": "maneno mabaya",
      "es": "el mal hablar",
-     "fr": "les mauvaises paroles"
+     "fr": "les mauvaises paroles",
+     "sv": "ont tal"
     },
     {
      "pi": "hitvā",
@@ -3340,7 +3537,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "vācāya",
@@ -3356,7 +3554,8 @@
      "vi": "bằng lời nói",
      "sw": "kwa usemi",
      "es": "con la palabra",
-     "fr": "par la parole"
+     "fr": "par la parole",
+     "sv": "med talet"
     },
     {
      "pi": "sucaritaṃ",
@@ -3372,7 +3571,8 @@
      "vi": "thiện hạnh",
      "sw": "mwenendo mwema, mema",
      "es": "el bien, la buena conducta",
-     "fr": "le bien, la bonne conduite"
+     "fr": "le bien, la bonne conduite",
+     "sv": "god vandel, gott"
     },
     {
      "pi": "care",
@@ -3388,7 +3588,8 @@
      "vi": "hãy sống theo",
      "sw": "aishi, afuate",
      "es": "vive",
-     "fr": "vis"
+     "fr": "vis",
+     "sv": "bör leva, öva"
     }
    ],
    "en_literal": "One should guard against agitation of speech; one should be restrained in speech. Having abandoned misconduct of speech, one should practise good conduct in speech.",
@@ -3405,7 +3606,8 @@
     "si": "වචනයේ නොසන්සුන්කමින් වැළකෙන්න; වචනයෙන් සංවර වන්න. වැරදි වචන අත්හැර, වචනය යහපත සඳහා යොදන්න.",
     "vi": "Hãy giữ lời khỏi sự xao động; hãy chế ngự lời nói. Từ bỏ ác hạnh nơi lời, hãy thực hành thiện hạnh bằng lời nói.",
     "sw": "Jilinde dhidi ya msukosuko wa usemi; jizuie katika usemi. Acha maneno mabaya na utumie maneno yako kwa mema.",
-    "fr": "Garde-toi de l’agitation de la parole ; sois maître de ta parole. Abandonne les mauvaises paroles et emploie tes mots pour le bien."
+    "fr": "Garde-toi de l’agitation de la parole ; sois maître de ta parole. Abandonne les mauvaises paroles et emploie tes mots pour le bien.",
+    "sv": "Var på din vakt mot talets oro, ha talet under kontroll. Lämna det onda talet och gör gott med ditt tal."
    },
    "tr_status": {
     "en": "draft",
@@ -3418,7 +3620,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3437,7 +3640,8 @@
     "si": "dhammapada/si_dhp_232.mp3",
     "vi": "dhammapada/vi_dhp_232.mp3",
     "sw": "dhammapada/sw_dhp_232.mp3",
-    "fr": "dhammapada/fr_dhp_232.mp3"
+    "fr": "dhammapada/fr_dhp_232.mp3",
+    "sv": "dhammapada/sv_dhp_232.mp3"
    },
    "verified": false
   },
@@ -3474,7 +3678,8 @@
      "vi": "sự xao động của ý",
      "sw": "msukosuko wa moyo",
      "es": "la agitación de la mente",
-     "fr": "l’agitation de l’esprit"
+     "fr": "l’agitation de l’esprit",
+     "sv": "sinnets oro"
     },
     {
      "pi": "rakkheyya",
@@ -3490,7 +3695,8 @@
      "vi": "hãy giữ khỏi",
      "sw": "ajilinde dhidi ya",
      "es": "guárdate de",
-     "fr": "garde-toi de"
+     "fr": "garde-toi de",
+     "sv": "bör vara på sin vakt mot"
     },
     {
      "pi": "manasā",
@@ -3507,7 +3713,8 @@
      "vi": "về ý",
      "sw": "katika moyo",
      "es": "en la mente",
-     "fr": "dans l’esprit"
+     "fr": "dans l’esprit",
+     "sv": "i sinnet"
     },
     {
      "pi": "saṃvuto",
@@ -3523,7 +3730,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "siyā",
@@ -3539,7 +3747,8 @@
      "vi": "hãy là",
      "sw": "awe, iwe",
      "es": "debe ser, sea",
-     "fr": "doit être, soit"
+     "fr": "doit être, soit",
+     "sv": "bör vara"
     },
     {
      "pi": "manoduccaritaṃ",
@@ -3555,7 +3764,8 @@
      "vi": "ác hạnh nơi ý",
      "sw": "mawazo mabaya",
      "es": "los malos pensamientos",
-     "fr": "les mauvaises pensées"
+     "fr": "les mauvaises pensées",
+     "sv": "onda tankar"
     },
     {
      "pi": "hitvā",
@@ -3571,7 +3781,8 @@
      "vi": "đã đoạn trừ",
      "sw": "akiwa ameacha",
      "es": "habiendo dejado",
-     "fr": "ayant abandonné"
+     "fr": "ayant abandonné",
+     "sv": "efter att ha lämnat"
     },
     {
      "pi": "manasā",
@@ -3588,7 +3799,8 @@
      "vi": "bằng tâm",
      "sw": "kwa moyo",
      "es": "con la mente",
-     "fr": "par l’esprit"
+     "fr": "par l’esprit",
+     "sv": "av sinnet"
     },
     {
      "pi": "sucaritaṃ",
@@ -3604,7 +3816,8 @@
      "vi": "thiện hạnh",
      "sw": "mwenendo mwema, mema",
      "es": "el bien, la buena conducta",
-     "fr": "le bien, la bonne conduite"
+     "fr": "le bien, la bonne conduite",
+     "sv": "god vandel, gott"
     },
     {
      "pi": "care",
@@ -3620,7 +3833,8 @@
      "vi": "hãy sống theo",
      "sw": "aishi, afuate",
      "es": "vive",
-     "fr": "vis"
+     "fr": "vis",
+     "sv": "bör leva, öva"
     }
    ],
    "en_literal": "One should guard against agitation of mind; one should be restrained in mind. Having abandoned misconduct of mind, one should practise good conduct in mind.",
@@ -3637,7 +3851,8 @@
     "si": "සිතේ නොසන්සුන්කමින් වැළකෙන්න; සිතින් සංවර වන්න. වැරදි සිතුවිලි අත්හැර, සිත යහපත සඳහා යොදන්න.",
     "vi": "Hãy giữ ý khỏi sự xao động; hãy chế ngự ý. Từ bỏ ác hạnh nơi ý, hãy thực hành thiện hạnh bằng ý.",
     "sw": "Jilinde dhidi ya msukosuko wa moyo; jizuie katika moyo. Acha mawazo mabaya na utumie moyo wako kwa mema.",
-    "fr": "Garde-toi de l’agitation de l’esprit ; sois maître de ton esprit. Abandonne les mauvaises pensées et emploie ton esprit pour le bien."
+    "fr": "Garde-toi de l’agitation de l’esprit ; sois maître de ton esprit. Abandonne les mauvaises pensées et emploie ton esprit pour le bien.",
+    "sv": "Var på din vakt mot sinnets oro, ha sinnet under kontroll. Lämna de onda tankarna och gör gott med ditt sinne."
    },
    "tr_status": {
     "en": "draft",
@@ -3650,7 +3865,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3669,7 +3885,8 @@
     "si": "dhammapada/si_dhp_233.mp3",
     "vi": "dhammapada/vi_dhp_233.mp3",
     "sw": "dhammapada/sw_dhp_233.mp3",
-    "fr": "dhammapada/fr_dhp_233.mp3"
+    "fr": "dhammapada/fr_dhp_233.mp3",
+    "sv": "dhammapada/sv_dhp_233.mp3"
    },
    "verified": false
   },
@@ -3706,7 +3923,8 @@
      "vi": "về thân",
      "sw": "katika mwili",
      "es": "en el cuerpo",
-     "fr": "de leur corps"
+     "fr": "de leur corps",
+     "sv": "med kroppen"
     },
     {
      "pi": "saṃvutā",
@@ -3722,7 +3940,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "dhīrā",
@@ -3738,7 +3957,8 @@
      "vi": "bậc trí",
      "sw": "wenye hekima",
      "es": "los sabios",
-     "fr": "les sages"
+     "fr": "les sages",
+     "sv": "de visa"
     },
     {
      "pi": "atho",
@@ -3754,7 +3974,8 @@
      "vi": "và",
      "sw": "na",
      "es": "y",
-     "fr": "et"
+     "fr": "et",
+     "sv": "och"
     },
     {
      "pi": "vācāya",
@@ -3770,7 +3991,8 @@
      "vi": "về lời nói",
      "sw": "katika usemi",
      "es": "en la palabra",
-     "fr": "dans la parole"
+     "fr": "dans la parole",
+     "sv": "i talet"
     },
     {
      "pi": "saṃvutā",
@@ -3786,7 +4008,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "manasā",
@@ -3803,7 +4026,8 @@
      "vi": "về ý",
      "sw": "katika moyo",
      "es": "en la mente",
-     "fr": "dans l’esprit"
+     "fr": "dans l’esprit",
+     "sv": "i sinnet"
     },
     {
      "pi": "saṃvutā",
@@ -3819,7 +4043,8 @@
      "vi": "chế ngự",
      "sw": "wanaojizuia",
      "es": "contenido",
-     "fr": "maître de soi, retenu"
+     "fr": "maître de soi, retenu",
+     "sv": "behärskad"
     },
     {
      "pi": "dhīrā",
@@ -3835,7 +4060,8 @@
      "vi": "bậc trí",
      "sw": "wenye hekima",
      "es": "los sabios",
-     "fr": "les sages"
+     "fr": "les sages",
+     "sv": "de visa"
     },
     {
      "pi": "te",
@@ -3851,7 +4077,8 @@
      "vi": "họ",
      "sw": "wao",
      "es": "ellos",
-     "fr": "ils"
+     "fr": "ils",
+     "sv": "de"
     },
     {
      "pi": "ve",
@@ -3867,7 +4094,8 @@
      "vi": "thật vậy",
      "sw": "hakika, kweli",
      "es": "en verdad, ciertamente",
-     "fr": "en vérité, certes"
+     "fr": "en vérité, certes",
+     "sv": "sannerligen"
     },
     {
      "pi": "suparisaṃvutā",
@@ -3883,7 +4111,8 @@
      "vi": "khéo chế ngự",
      "sw": "aliyejizuia vizuri",
      "es": "bien guardado, bien contenido",
-     "fr": "bien gardé, bien maîtrisé"
+     "fr": "bien gardé, bien maîtrisé",
+     "sv": "väl behärskad"
     }
    ],
    "en_literal": "The wise are restrained in body, and restrained in speech; the wise are restrained in mind: they indeed are well restrained.",
@@ -3900,7 +4129,8 @@
     "si": "නුවණැත්තෝ කයින් සංවර ය; වචනයෙන් සංවර ය; සිතින් සංවර ය. ඔවුහු සැබවින්ම මනාව සංවර වූවෝ ය.",
     "vi": "Bậc trí chế ngự thân, chế ngự lời nói, chế ngự ý. Các vị ấy thật sự đã khéo chế ngự.",
     "sw": "Wenye hekima hujizuia katika mwili, hujizuia katika usemi, hujizuia katika moyo. Kwa kweli wamejizuia vizuri.",
-    "fr": "Les sages sont maîtres de leur corps, maîtres de leur parole, maîtres de leur esprit. Ils sont vraiment bien maîtrisés."
+    "fr": "Les sages sont maîtres de leur corps, maîtres de leur parole, maîtres de leur esprit. Ils sont vraiment bien maîtrisés.",
+    "sv": "De visa har kroppen under kontroll, talet under kontroll, sinnet under kontroll. De är verkligen väl behärskade."
    },
    "tr_status": {
     "en": "draft",
@@ -3913,7 +4143,8 @@
     "si": "draft",
     "vi": "draft",
     "sw": "draft",
-    "fr": "draft"
+    "fr": "draft",
+    "sv": "draft"
    },
    "notes": [],
    "qa": [],
@@ -3932,7 +4163,8 @@
     "si": "dhammapada/si_dhp_234.mp3",
     "vi": "dhammapada/vi_dhp_234.mp3",
     "sw": "dhammapada/sw_dhp_234.mp3",
-    "fr": "dhammapada/fr_dhp_234.mp3"
+    "fr": "dhammapada/fr_dhp_234.mp3",
+    "sv": "dhammapada/sv_dhp_234.mp3"
    },
    "verified": false
   }
