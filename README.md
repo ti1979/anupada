@@ -81,8 +81,4 @@ Whole lines are found reliably; single words are harder in some languages. Resul
 
 The texts, translations and audio may be used for non-commercial purposes only. Credit Anupada for the translations and VRI for the Pāli text. If you make a new translation, please work from the Pāli rather than from the translations here. Details: [LICENSE](LICENSE) and [docs/sources.md](docs/sources.md).
 
-#### Support
-
-Anupada stays free whatever happens. How support would be used: [docs/FUNDING.md](docs/FUNDING.md).
-
 Made by Amblery, a private individual not connected with any temple or organization.

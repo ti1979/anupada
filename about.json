@@ -293,59 +293,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "support",
-   "title": {
-    "en": "Supporting this site",
-    "ja": "支援について"
-   },
-   "blocks": [
-    {
-     "p": {
-      "en": "Everything here is free, and it stays free whether or not anyone gives. If you would like to help, you can do so in one of these places:",
-      "ja": "ここにあるものはすべて無料で、支援があってもなくても、これからも無料です。もし手伝いたいと思ってくださったら、次の所から支援できます。"
-     }
-    },
-    {
-     "links": [
-      {
-       "url": "https://github.com/sponsors/ti1979",
-       "en": "GitHub Sponsors (monthly or one time)",
-       "ja": "GitHub Sponsors（毎月、または1回だけ）"
-      },
-      {
-       "url": "https://whydonate.com/fundraising/help-sustain-anupada-s-free-early-buddhism-platform",
-       "en": "WhyDonate (a six-month fundraiser)",
-       "ja": "WhyDonate（6か月間の募金）"
-      }
-     ]
-    },
-    {
-     "p": {
-      "en": "A gift is a gift: it does not buy anything. There are no goods, services or extra content in return, and supporters and other readers see exactly the same site.",
-      "ja": "支援は、何かを買うものではなく、寄付です。お返しの品やサービス、支援した人だけの内容はありません。支援した人もしていない人も、まったく同じサイトを使えます。"
-     }
-    },
-    {
-     "p": {
-      "en": "It helps the maker keep this work going. Supporters' names are not published on this site.",
-      "ja": "この活動を続けるための助けとして使わせていただきます。支援してくださった方の名前は、このサイトには載せません。"
-     }
-    },
-    {
-     "p": {
-      "en": "Anupada is run by a private individual, not by a temple, religious body or registered charity, so a gift is not tax-deductible as a charitable donation in Japan, and probably not in other countries. Payments are handled by GitHub or WhyDonate under their own terms; this site never sees your card details. To stop a monthly gift, use your settings there.",
-      "ja": "Anupada は個人が運営しており、お寺や宗教団体、公益法人ではありません。そのため、日本の寄附金控除の対象にはなりません（ほかの国でも、おそらく対象になりません）。支払いは GitHub や WhyDonate が、それぞれの規約に沿って扱います。このサイトがカードの情報を見ることはありません。毎月の支援をやめるときは、それぞれのサービスの設定から手続きしてください。"
-     }
-    },
-    {
-     "p": {
-      "en": "Please give only if it is easy for you. Reading, listening and pointing out mistakes are just as welcome.",
-      "ja": "無理のない範囲でお願いします。読むこと、聞くこと、誤りを知らせてくださることも、同じようにありがたい助けです。"
-     }
-    }
-   ]
   }
  ]
 }
