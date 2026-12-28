@@ -21,5 +21,5 @@ Some costs (internet connection, computer) are shared with the maintainer's pers
 - WhyDonate: https://whydonate.com/fundraising/help-sustain-anupada-s-free-early-buddhism-platform
 - Ko-fi (planned)
 
-#### Reporting
-Once a year: how much was received and what it was used for. Supporters' names are not published on this site or in this repository. The donation services have their own display settings.
+#### Privacy of supporters
+Supporters' names are not published on this site or in this repository. The donation services have their own display settings.
