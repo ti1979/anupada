@@ -76,6 +76,13 @@
   },
   {
    "status": "live",
+   "en": "Data and code (GitHub)",
+   "ja": "データとプログラム（GitHub）",
+   "key": "github",
+   "page": "about.html#github"
+  },
+  {
+   "status": "live",
    "en": "Supporting this site",
    "ja": "支援について",
    "key": "support",
