@@ -5,139 +5,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi/dhp_pi_ch01.mp3",
-     "bytes": 1860181,
-     "seconds": 232.4
+     "bytes": 2059476,
+     "seconds": 257.3
     },
     "2": {
      "file": "dl/audio/pi/dhp_pi_ch02.mp3",
-     "bytes": 981401,
-     "seconds": 122.5
+     "bytes": 1104088,
+     "seconds": 137.9
     },
     "3": {
      "file": "dl/audio/pi/dhp_pi_ch03.mp3",
-     "bytes": 867347,
-     "seconds": 108.3
+     "bytes": 997522,
+     "seconds": 124.6
     },
     "4": {
      "file": "dl/audio/pi/dhp_pi_ch04.mp3",
-     "bytes": 1333909,
-     "seconds": 166.6
+     "bytes": 1487316,
+     "seconds": 185.8
     },
     "5": {
      "file": "dl/audio/pi/dhp_pi_ch05.mp3",
-     "bytes": 1385937,
-     "seconds": 173.1
+     "bytes": 1531664,
+     "seconds": 191.3
     },
     "6": {
      "file": "dl/audio/pi/dhp_pi_ch06.mp3",
-     "bytes": 1233111,
-     "seconds": 154.0
+     "bytes": 1372118,
+     "seconds": 171.4
     },
     "7": {
      "file": "dl/audio/pi/dhp_pi_ch07.mp3",
-     "bytes": 890777,
-     "seconds": 111.2
+     "bytes": 995608,
+     "seconds": 124.3
     },
     "8": {
      "file": "dl/audio/pi/dhp_pi_ch08.mp3",
-     "bytes": 1364439,
-     "seconds": 170.4
+     "bytes": 1529558,
+     "seconds": 191.1
     },
     "9": {
      "file": "dl/audio/pi/dhp_pi_ch09.mp3",
-     "bytes": 1173777,
-     "seconds": 146.6
+     "bytes": 1304720,
+     "seconds": 163.0
     },
     "10": {
      "file": "dl/audio/pi/dhp_pi_ch10.mp3",
-     "bytes": 1496726,
-     "seconds": 187.0
+     "bytes": 1637269,
+     "seconds": 204.5
     },
     "11": {
      "file": "dl/audio/pi/dhp_pi_ch11.mp3",
-     "bytes": 915924,
-     "seconds": 114.4
+     "bytes": 1038227,
+     "seconds": 129.6
     },
     "12": {
      "file": "dl/audio/pi/dhp_pi_ch12.mp3",
-     "bytes": 835476,
-     "seconds": 104.3
+     "bytes": 962963,
+     "seconds": 120.2
     },
     "13": {
      "file": "dl/audio/pi/dhp_pi_ch13.mp3",
-     "bytes": 995220,
-     "seconds": 124.3
+     "bytes": 1104275,
+     "seconds": 137.9
     },
     "14": {
      "file": "dl/audio/pi/dhp_pi_ch14.mp3",
-     "bytes": 1529560,
-     "seconds": 191.1
+     "bytes": 1696407,
+     "seconds": 211.9
     },
     "15": {
      "file": "dl/audio/pi/dhp_pi_ch15.mp3",
-     "bytes": 1004054,
-     "seconds": 125.4
+     "bytes": 1138261,
+     "seconds": 142.2
     },
     "16": {
      "file": "dl/audio/pi/dhp_pi_ch16.mp3",
-     "bytes": 950484,
-     "seconds": 118.7
+     "bytes": 1077395,
+     "seconds": 134.5
     },
     "17": {
      "file": "dl/audio/pi/dhp_pi_ch17.mp3",
-     "bytes": 1186262,
-     "seconds": 148.2
+     "bytes": 1315477,
+     "seconds": 164.3
     },
     "18": {
      "file": "dl/audio/pi/dhp_pi_ch18.mp3",
-     "bytes": 1788372,
-     "seconds": 223.4
+     "bytes": 1989203,
+     "seconds": 248.5
     },
     "19": {
      "file": "dl/audio/pi/dhp_pi_ch19.mp3",
-     "bytes": 1436832,
-     "seconds": 179.5
+     "bytes": 1551839,
+     "seconds": 193.8
     },
     "20": {
      "file": "dl/audio/pi/dhp_pi_ch20.mp3",
-     "bytes": 1447958,
-     "seconds": 180.9
+     "bytes": 1611157,
+     "seconds": 201.3
     },
     "21": {
      "file": "dl/audio/pi/dhp_pi_ch21.mp3",
-     "bytes": 1392670,
-     "seconds": 174.0
+     "bytes": 1538205,
+     "seconds": 192.1
     },
     "22": {
      "file": "dl/audio/pi/dhp_pi_ch22.mp3",
-     "bytes": 1210072,
-     "seconds": 151.1
+     "bytes": 1348503,
+     "seconds": 168.4
     },
     "23": {
      "file": "dl/audio/pi/dhp_pi_ch23.mp3",
-     "bytes": 1233300,
-     "seconds": 154.0
+     "bytes": 1366355,
+     "seconds": 170.7
     },
     "24": {
      "file": "dl/audio/pi/dhp_pi_ch24.mp3",
-     "bytes": 2422358,
-     "seconds": 302.7
+     "bytes": 2676181,
+     "seconds": 334.4
     },
     "25": {
      "file": "dl/audio/pi/dhp_pi_ch25.mp3",
-     "bytes": 2024154,
-     "seconds": 252.9
+     "bytes": 2200793,
+     "seconds": 275.0
     },
     "26": {
      "file": "dl/audio/pi/dhp_pi_ch26.mp3",
-     "bytes": 3514844,
-     "seconds": 439.2
+     "bytes": 3908635,
+     "seconds": 488.4
     }
    },
    "all": {
     "file": "dl/audio/pi/dhp_pi_all.mp3",
-    "bytes": 36448979,
-    "seconds": 4556.0
+    "bytes": 40517074,
+    "seconds": 5064.5
    }
   },
   "pi-en": {
@@ -145,139 +145,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch01.mp3",
-     "bytes": 3730493,
-     "seconds": 466.2
+     "bytes": 3929788,
+     "seconds": 491.1
     },
     "2": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch02.mp3",
-     "bytes": 1934721,
-     "seconds": 241.7
+     "bytes": 2057408,
+     "seconds": 257.0
     },
     "3": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch03.mp3",
-     "bytes": 1697979,
-     "seconds": 212.1
+     "bytes": 1828154,
+     "seconds": 228.4
     },
     "4": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch04.mp3",
-     "bytes": 2595965,
-     "seconds": 324.4
+     "bytes": 2749372,
+     "seconds": 343.5
     },
     "5": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch05.mp3",
-     "bytes": 2608633,
-     "seconds": 325.9
+     "bytes": 2754360,
+     "seconds": 344.2
     },
     "6": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch06.mp3",
-     "bytes": 2337151,
-     "seconds": 292.0
+     "bytes": 2476158,
+     "seconds": 309.4
     },
     "7": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch07.mp3",
-     "bytes": 1738881,
-     "seconds": 217.2
+     "bytes": 1843712,
+     "seconds": 230.3
     },
     "8": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch08.mp3",
-     "bytes": 2451007,
-     "seconds": 306.2
+     "bytes": 2616126,
+     "seconds": 326.9
     },
     "9": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch09.mp3",
-     "bytes": 2264761,
-     "seconds": 283.0
+     "bytes": 2395704,
+     "seconds": 299.3
     },
     "10": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch10.mp3",
-     "bytes": 2868606,
-     "seconds": 358.4
+     "bytes": 3009149,
+     "seconds": 376.0
     },
     "11": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch11.mp3",
-     "bytes": 1744444,
-     "seconds": 217.9
+     "bytes": 1866747,
+     "seconds": 233.2
     },
     "12": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch12.mp3",
-     "bytes": 1629628,
-     "seconds": 203.6
+     "bytes": 1757115,
+     "seconds": 219.5
     },
     "13": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch13.mp3",
-     "bytes": 1862332,
-     "seconds": 232.7
+     "bytes": 1971387,
+     "seconds": 246.3
     },
     "14": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch14.mp3",
-     "bytes": 2987648,
-     "seconds": 373.3
+     "bytes": 3154495,
+     "seconds": 394.2
     },
     "15": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch15.mp3",
-     "bytes": 1932798,
-     "seconds": 241.5
+     "bytes": 2067005,
+     "seconds": 258.2
     },
     "16": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch16.mp3",
-     "bytes": 1896316,
-     "seconds": 236.9
+     "bytes": 2023227,
+     "seconds": 252.8
     },
     "17": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch17.mp3",
-     "bytes": 2254590,
-     "seconds": 281.7
+     "bytes": 2383805,
+     "seconds": 297.8
     },
     "18": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch18.mp3",
-     "bytes": 3405244,
-     "seconds": 425.5
+     "bytes": 3606075,
+     "seconds": 450.6
     },
     "19": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch19.mp3",
-     "bytes": 2754568,
-     "seconds": 344.2
+     "bytes": 2869575,
+     "seconds": 358.6
     },
     "20": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch20.mp3",
-     "bytes": 2761278,
-     "seconds": 345.0
+     "bytes": 2924477,
+     "seconds": 365.4
     },
     "21": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch21.mp3",
-     "bytes": 2566214,
-     "seconds": 320.6
+     "bytes": 2711749,
+     "seconds": 338.8
     },
     "22": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch22.mp3",
-     "bytes": 2300672,
-     "seconds": 287.4
+     "bytes": 2439103,
+     "seconds": 304.8
     },
     "23": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch23.mp3",
-     "bytes": 2421436,
-     "seconds": 302.5
+     "bytes": 2554491,
+     "seconds": 319.2
     },
     "24": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch24.mp3",
-     "bytes": 4734270,
-     "seconds": 591.6
+     "bytes": 4988093,
+     "seconds": 623.4
     },
     "25": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch25.mp3",
-     "bytes": 3856450,
-     "seconds": 481.9
+     "bytes": 4033089,
+     "seconds": 504.0
     },
     "26": {
      "file": "dl/audio/pi-en/dhp_pi-en_ch26.mp3",
-     "bytes": 7025220,
-     "seconds": 878.0
+     "bytes": 7419011,
+     "seconds": 927.2
     }
    },
    "all": {
     "file": "dl/audio/pi-en/dhp_pi-en_all.mp3",
-    "bytes": 70334139,
-    "seconds": 8791.6
+    "bytes": 74402234,
+    "seconds": 9300.1
    }
   },
   "pi-words": {
@@ -285,139 +285,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch01.mp3",
-     "bytes": 7339144,
-     "seconds": 917.3
+     "bytes": 9871048,
+     "seconds": 1233.7
     },
     "2": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch02.mp3",
-     "bytes": 3657164,
-     "seconds": 457.0
+     "bytes": 4839884,
+     "seconds": 604.8
     },
     "3": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch03.mp3",
-     "bytes": 3240902,
-     "seconds": 405.0
+     "bytes": 4365062,
+     "seconds": 545.5
     },
     "4": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch04.mp3",
-     "bytes": 5042440,
-     "seconds": 630.2
+     "bytes": 6641416,
+     "seconds": 830.0
     },
     "5": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch05.mp3",
-     "bytes": 5434500,
-     "seconds": 679.2
+     "bytes": 7291140,
+     "seconds": 911.3
     },
     "6": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch06.mp3",
-     "bytes": 4766154,
-     "seconds": 595.6
+     "bytes": 6359178,
+     "seconds": 794.8
     },
     "7": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch07.mp3",
-     "bytes": 3443468,
-     "seconds": 430.3
+     "bytes": 4601804,
+     "seconds": 575.1
     },
     "8": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch08.mp3",
-     "bytes": 5332746,
-     "seconds": 666.5
+     "bytes": 7206474,
+     "seconds": 900.7
     },
     "9": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch09.mp3",
-     "bytes": 4666692,
-     "seconds": 583.2
+     "bytes": 6314244,
+     "seconds": 789.1
     },
     "10": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch10.mp3",
-     "bytes": 5857481,
-     "seconds": 732.0
+     "bytes": 7787081,
+     "seconds": 973.2
     },
     "11": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch11.mp3",
-     "bytes": 3531591,
-     "seconds": 441.3
+     "bytes": 4752903,
+     "seconds": 594.0
     },
     "12": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch12.mp3",
-     "bytes": 3296007,
-     "seconds": 411.9
+     "bytes": 4539975,
+     "seconds": 567.4
     },
     "13": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch13.mp3",
-     "bytes": 3880071,
-     "seconds": 484.9
+     "bytes": 5187015,
+     "seconds": 648.2
     },
     "14": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch14.mp3",
-     "bytes": 5837899,
-     "seconds": 729.6
+     "bytes": 7712011,
+     "seconds": 963.9
     },
     "15": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch15.mp3",
-     "bytes": 3757577,
-     "seconds": 469.6
+     "bytes": 4996553,
+     "seconds": 624.4
     },
     "16": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch16.mp3",
-     "bytes": 3638535,
-     "seconds": 454.7
+     "bytes": 4894983,
+     "seconds": 611.7
     },
     "17": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch17.mp3",
-     "bytes": 4556297,
-     "seconds": 569.4
+     "bytes": 6048521,
+     "seconds": 755.9
     },
     "18": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch18.mp3",
-     "bytes": 6964743,
-     "seconds": 870.5
+     "bytes": 9318471,
+     "seconds": 1164.7
     },
     "19": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch19.mp3",
-     "bytes": 5562387,
-     "seconds": 695.2
+     "bytes": 7403667,
+     "seconds": 925.3
     },
     "20": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch20.mp3",
-     "bytes": 5628041,
-     "seconds": 703.4
+     "bytes": 7523657,
+     "seconds": 940.3
     },
     "21": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch21.mp3",
-     "bytes": 5292049,
-     "seconds": 661.4
+     "bytes": 6993553,
+     "seconds": 874.1
     },
     "22": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch22.mp3",
-     "bytes": 4659403,
-     "seconds": 582.3
+     "bytes": 6209227,
+     "seconds": 776.0
     },
     "23": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch23.mp3",
-     "bytes": 4825095,
-     "seconds": 603.0
+     "bytes": 6428679,
+     "seconds": 803.4
     },
     "24": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch24.mp3",
-     "bytes": 9405257,
-     "seconds": 1175.5
+     "bytes": 12469001,
+     "seconds": 1558.5
     },
     "25": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch25.mp3",
-     "bytes": 7691469,
-     "seconds": 961.3
+     "bytes": 10100109,
+     "seconds": 1262.4
     },
     "26": {
      "file": "dl/audio/pi-words/dhp_pi-words_ch26.mp3",
-     "bytes": 13705679,
-     "seconds": 1713.1
+     "bytes": 18369359,
+     "seconds": 2296.0
     }
    },
    "all": {
     "file": "dl/audio/pi-words/dhp_pi-words_all.mp3",
-    "bytes": 140985350,
-    "seconds": 17623.0
+    "bytes": 188197574,
+    "seconds": 23524.6
    }
   },
   "pi-my": {
@@ -425,139 +425,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch01.mp3",
-     "bytes": 4050941,
-     "seconds": 506.2
+     "bytes": 4250236,
+     "seconds": 531.1
     },
     "2": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch02.mp3",
-     "bytes": 2209281,
-     "seconds": 276.0
+     "bytes": 2331968,
+     "seconds": 291.4
     },
     "3": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch03.mp3",
-     "bytes": 1854267,
-     "seconds": 231.6
+     "bytes": 1984442,
+     "seconds": 247.9
     },
     "4": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch04.mp3",
-     "bytes": 2777981,
-     "seconds": 347.1
+     "bytes": 2931388,
+     "seconds": 366.3
     },
     "5": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch05.mp3",
-     "bytes": 2896633,
-     "seconds": 361.9
+     "bytes": 3042360,
+     "seconds": 380.2
     },
     "6": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch06.mp3",
-     "bytes": 2655679,
-     "seconds": 331.8
+     "bytes": 2794686,
+     "seconds": 349.2
     },
     "7": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch07.mp3",
-     "bytes": 1895553,
-     "seconds": 236.8
+     "bytes": 2000384,
+     "seconds": 249.9
     },
     "8": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch08.mp3",
-     "bytes": 2672575,
-     "seconds": 333.9
+     "bytes": 2837694,
+     "seconds": 354.6
     },
     "9": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch09.mp3",
-     "bytes": 2395705,
-     "seconds": 299.3
+     "bytes": 2526648,
+     "seconds": 315.7
     },
     "10": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch10.mp3",
-     "bytes": 3120318,
-     "seconds": 389.9
+     "bytes": 3260861,
+     "seconds": 407.5
     },
     "11": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch11.mp3",
-     "bytes": 1984252,
-     "seconds": 247.9
+     "bytes": 2106555,
+     "seconds": 263.2
     },
     "12": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch12.mp3",
-     "bytes": 1786684,
-     "seconds": 223.2
+     "bytes": 1914171,
+     "seconds": 239.1
     },
     "13": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch13.mp3",
-     "bytes": 2047420,
-     "seconds": 255.8
+     "bytes": 2156475,
+     "seconds": 269.4
     },
     "14": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch14.mp3",
-     "bytes": 3272000,
-     "seconds": 408.9
+     "bytes": 3438847,
+     "seconds": 429.7
     },
     "15": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch15.mp3",
-     "bytes": 2191614,
-     "seconds": 273.8
+     "bytes": 2325821,
+     "seconds": 290.6
     },
     "16": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch16.mp3",
-     "bytes": 1981948,
-     "seconds": 247.6
+     "bytes": 2108859,
+     "seconds": 263.5
     },
     "17": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch17.mp3",
-     "bytes": 2425086,
-     "seconds": 303.0
+     "bytes": 2554301,
+     "seconds": 319.2
     },
     "18": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch18.mp3",
-     "bytes": 3815740,
-     "seconds": 476.8
+     "bytes": 4016571,
+     "seconds": 501.9
     },
     "19": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch19.mp3",
-     "bytes": 2812552,
-     "seconds": 351.4
+     "bytes": 2927559,
+     "seconds": 365.8
     },
     "20": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch20.mp3",
-     "bytes": 2980926,
-     "seconds": 372.5
+     "bytes": 3144125,
+     "seconds": 392.9
     },
     "21": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch21.mp3",
-     "bytes": 2816582,
-     "seconds": 351.9
+     "bytes": 2962117,
+     "seconds": 370.1
     },
     "22": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch22.mp3",
-     "bytes": 2393408,
-     "seconds": 299.0
+     "bytes": 2531839,
+     "seconds": 316.3
     },
     "23": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch23.mp3",
-     "bytes": 2632444,
-     "seconds": 328.9
+     "bytes": 2765499,
+     "seconds": 345.6
     },
     "24": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch24.mp3",
-     "bytes": 5243838,
-     "seconds": 655.3
+     "bytes": 5497661,
+     "seconds": 687.1
     },
     "25": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch25.mp3",
-     "bytes": 4042114,
-     "seconds": 505.1
+     "bytes": 4218753,
+     "seconds": 527.2
     },
     "26": {
      "file": "dl/audio/pi-my/dhp_pi-my_ch26.mp3",
-     "bytes": 7398852,
-     "seconds": 924.7
+     "bytes": 7792643,
+     "seconds": 973.9
     }
    },
    "all": {
     "file": "dl/audio/pi-my/dhp_pi-my_all.mp3",
-    "bytes": 76327227,
-    "seconds": 9540.8
+    "bytes": 80395322,
+    "seconds": 10049.3
    }
   },
   "en": {
@@ -1965,139 +1965,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch01.mp3",
-     "bytes": 3958977,
-     "seconds": 494.7
+     "bytes": 4158272,
+     "seconds": 519.6
     },
     "2": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch02.mp3",
-     "bytes": 2188741,
-     "seconds": 273.5
+     "bytes": 2311428,
+     "seconds": 288.8
     },
     "3": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch03.mp3",
-     "bytes": 1902271,
-     "seconds": 237.6
+     "bytes": 2032446,
+     "seconds": 253.9
     },
     "4": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch04.mp3",
-     "bytes": 2774721,
-     "seconds": 346.7
+     "bytes": 2928128,
+     "seconds": 365.9
     },
     "5": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch05.mp3",
-     "bytes": 2931389,
-     "seconds": 366.3
+     "bytes": 3077116,
+     "seconds": 384.5
     },
     "6": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch06.mp3",
-     "bytes": 2682371,
-     "seconds": 335.2
+     "bytes": 2821378,
+     "seconds": 352.5
     },
     "7": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch07.mp3",
-     "bytes": 1894981,
-     "seconds": 236.7
+     "bytes": 1999812,
+     "seconds": 249.8
     },
     "8": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch08.mp3",
-     "bytes": 2678531,
-     "seconds": 334.7
+     "bytes": 2843650,
+     "seconds": 355.3
     },
     "9": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch09.mp3",
-     "bytes": 2472317,
-     "seconds": 308.9
+     "bytes": 2603260,
+     "seconds": 325.3
     },
     "10": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch10.mp3",
-     "bytes": 3187522,
-     "seconds": 398.3
+     "bytes": 3328065,
+     "seconds": 415.9
     },
     "11": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch11.mp3",
-     "bytes": 2030144,
-     "seconds": 253.6
+     "bytes": 2152447,
+     "seconds": 268.9
     },
     "12": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch12.mp3",
-     "bytes": 1907264,
-     "seconds": 238.3
+     "bytes": 2034751,
+     "seconds": 254.2
     },
     "13": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch13.mp3",
-     "bytes": 2157824,
-     "seconds": 269.6
+     "bytes": 2266879,
+     "seconds": 283.2
     },
     "14": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch14.mp3",
-     "bytes": 3317892,
-     "seconds": 414.6
+     "bytes": 3484739,
+     "seconds": 435.5
     },
     "15": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch15.mp3",
-     "bytes": 2223682,
-     "seconds": 277.8
+     "bytes": 2357889,
+     "seconds": 294.6
     },
     "16": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch16.mp3",
-     "bytes": 2167232,
-     "seconds": 270.8
+     "bytes": 2294143,
+     "seconds": 286.6
     },
     "17": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch17.mp3",
-     "bytes": 2545282,
-     "seconds": 318.0
+     "bytes": 2674497,
+     "seconds": 334.2
     },
     "18": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch18.mp3",
-     "bytes": 3804800,
-     "seconds": 475.5
+     "bytes": 4005631,
+     "seconds": 500.6
     },
     "19": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch19.mp3",
-     "bytes": 3035852,
-     "seconds": 379.3
+     "bytes": 3150859,
+     "seconds": 393.7
     },
     "20": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch20.mp3",
-     "bytes": 3139138,
-     "seconds": 392.3
+     "bytes": 3302337,
+     "seconds": 412.7
     },
     "21": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch21.mp3",
-     "bytes": 2966538,
-     "seconds": 370.7
+     "bytes": 3112073,
+     "seconds": 388.9
     },
     "22": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch22.mp3",
-     "bytes": 2576196,
-     "seconds": 321.9
+     "bytes": 2714627,
+     "seconds": 339.2
     },
     "23": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch23.mp3",
-     "bytes": 2712320,
-     "seconds": 338.9
+     "bytes": 2845375,
+     "seconds": 355.5
     },
     "24": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch24.mp3",
-     "bytes": 5348674,
-     "seconds": 668.4
+     "bytes": 5602497,
+     "seconds": 700.2
     },
     "25": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch25.mp3",
-     "bytes": 4297094,
-     "seconds": 537.0
+     "bytes": 4473733,
+     "seconds": 559.1
     },
     "26": {
      "file": "dl/audio/pi-ja/dhp_pi-ja_ch26.mp3",
-     "bytes": 7791688,
-     "seconds": 973.8
+     "bytes": 8185479,
+     "seconds": 1023.0
     }
    },
    "all": {
     "file": "dl/audio/pi-ja/dhp_pi-ja_all.mp3",
-    "bytes": 78666175,
-    "seconds": 9833.1
+    "bytes": 82734270,
+    "seconds": 10341.6
    }
   },
   "pi-es": {
@@ -2105,139 +2105,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch01.mp3",
-     "bytes": 4026173,
-     "seconds": 503.1
+     "bytes": 4225468,
+     "seconds": 528.0
     },
     "2": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch02.mp3",
-     "bytes": 2164737,
-     "seconds": 270.5
+     "bytes": 2287424,
+     "seconds": 285.8
     },
     "3": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch03.mp3",
-     "bytes": 1866747,
-     "seconds": 233.2
+     "bytes": 1996922,
+     "seconds": 249.5
     },
     "4": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch04.mp3",
-     "bytes": 2935421,
-     "seconds": 366.8
+     "bytes": 3088828,
+     "seconds": 386.0
     },
     "5": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch05.mp3",
-     "bytes": 2913529,
-     "seconds": 364.1
+     "bytes": 3059256,
+     "seconds": 382.3
     },
     "6": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch06.mp3",
-     "bytes": 2628415,
-     "seconds": 328.4
+     "bytes": 2767422,
+     "seconds": 345.8
     },
     "7": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch07.mp3",
-     "bytes": 1961793,
-     "seconds": 245.1
+     "bytes": 2066624,
+     "seconds": 258.2
     },
     "8": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch08.mp3",
-     "bytes": 2618047,
-     "seconds": 327.1
+     "bytes": 2783166,
+     "seconds": 347.8
     },
     "9": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch09.mp3",
-     "bytes": 2459833,
-     "seconds": 307.3
+     "bytes": 2590776,
+     "seconds": 323.7
     },
     "10": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch10.mp3",
-     "bytes": 3108222,
-     "seconds": 388.4
+     "bytes": 3248765,
+     "seconds": 406.0
     },
     "11": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch11.mp3",
-     "bytes": 1955644,
-     "seconds": 244.3
+     "bytes": 2077947,
+     "seconds": 259.6
     },
     "12": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch12.mp3",
-     "bytes": 1827004,
-     "seconds": 228.2
+     "bytes": 1954491,
+     "seconds": 244.2
     },
     "13": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch13.mp3",
-     "bytes": 2068732,
-     "seconds": 258.5
+     "bytes": 2177787,
+     "seconds": 272.1
     },
     "14": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch14.mp3",
-     "bytes": 3321920,
-     "seconds": 415.1
+     "bytes": 3488767,
+     "seconds": 436.0
     },
     "15": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch15.mp3",
-     "bytes": 2150334,
-     "seconds": 268.7
+     "bytes": 2284541,
+     "seconds": 285.4
     },
     "16": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch16.mp3",
-     "bytes": 2080828,
-     "seconds": 260.0
+     "bytes": 2207739,
+     "seconds": 275.8
     },
     "17": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch17.mp3",
-     "bytes": 2506494,
-     "seconds": 313.2
+     "bytes": 2635709,
+     "seconds": 329.3
     },
     "18": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch18.mp3",
-     "bytes": 3794044,
-     "seconds": 474.1
+     "bytes": 3994875,
+     "seconds": 499.2
     },
     "19": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch19.mp3",
-     "bytes": 2993608,
-     "seconds": 374.1
+     "bytes": 3108615,
+     "seconds": 388.4
     },
     "20": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch20.mp3",
-     "bytes": 3105918,
-     "seconds": 388.1
+     "bytes": 3269117,
+     "seconds": 408.5
     },
     "21": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch21.mp3",
-     "bytes": 2844038,
-     "seconds": 355.4
+     "bytes": 2989573,
+     "seconds": 373.6
     },
     "22": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch22.mp3",
-     "bytes": 2562176,
-     "seconds": 320.1
+     "bytes": 2700607,
+     "seconds": 337.4
     },
     "23": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch23.mp3",
-     "bytes": 2744572,
-     "seconds": 342.9
+     "bytes": 2877627,
+     "seconds": 359.6
     },
     "24": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch24.mp3",
-     "bytes": 5426430,
-     "seconds": 678.2
+     "bytes": 5680253,
+     "seconds": 709.9
     },
     "25": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch25.mp3",
-     "bytes": 4289986,
-     "seconds": 536.1
+     "bytes": 4466625,
+     "seconds": 558.2
     },
     "26": {
      "file": "dl/audio/pi-es/dhp_pi-es_ch26.mp3",
-     "bytes": 7541508,
-     "seconds": 942.6
+     "bytes": 7935299,
+     "seconds": 991.8
     }
    },
    "all": {
     "file": "dl/audio/pi-es/dhp_pi-es_all.mp3",
-    "bytes": 77868987,
-    "seconds": 9733.5
+    "bytes": 81937082,
+    "seconds": 10242.0
    }
   },
   "pi-th": {
@@ -2245,139 +2245,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch01.mp3",
-     "bytes": 3582257,
-     "seconds": 447.6
+     "bytes": 3781552,
+     "seconds": 472.6
     },
     "2": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch02.mp3",
-     "bytes": 1953141,
-     "seconds": 244.0
+     "bytes": 2075828,
+     "seconds": 259.3
     },
     "3": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch03.mp3",
-     "bytes": 1627119,
-     "seconds": 203.3
+     "bytes": 1757294,
+     "seconds": 219.5
     },
     "4": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch04.mp3",
-     "bytes": 2543921,
-     "seconds": 317.9
+     "bytes": 2697328,
+     "seconds": 337.0
     },
     "5": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch05.mp3",
-     "bytes": 2620717,
-     "seconds": 327.5
+     "bytes": 2766444,
+     "seconds": 345.7
     },
     "6": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch06.mp3",
-     "bytes": 2261875,
-     "seconds": 282.6
+     "bytes": 2400882,
+     "seconds": 300.0
     },
     "7": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch07.mp3",
-     "bytes": 1683957,
-     "seconds": 210.4
+     "bytes": 1788788,
+     "seconds": 223.5
     },
     "8": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch08.mp3",
-     "bytes": 2504371,
-     "seconds": 312.9
+     "bytes": 2669490,
+     "seconds": 333.6
     },
     "9": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch09.mp3",
-     "bytes": 2141485,
-     "seconds": 267.6
+     "bytes": 2272428,
+     "seconds": 283.9
     },
     "10": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch10.mp3",
-     "bytes": 2768370,
-     "seconds": 345.9
+     "bytes": 2908913,
+     "seconds": 363.5
     },
     "11": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch11.mp3",
-     "bytes": 1794352,
-     "seconds": 224.2
+     "bytes": 1916655,
+     "seconds": 239.4
     },
     "12": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch12.mp3",
-     "bytes": 1577968,
-     "seconds": 197.1
+     "bytes": 1705455,
+     "seconds": 213.0
     },
     "13": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch13.mp3",
-     "bytes": 1838512,
-     "seconds": 229.7
+     "bytes": 1947567,
+     "seconds": 243.3
     },
     "14": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch14.mp3",
-     "bytes": 2973428,
-     "seconds": 371.5
+     "bytes": 3140275,
+     "seconds": 392.4
     },
     "15": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch15.mp3",
-     "bytes": 1882674,
-     "seconds": 235.2
+     "bytes": 2016881,
+     "seconds": 252.0
     },
     "16": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch16.mp3",
-     "bytes": 1820272,
-     "seconds": 227.4
+     "bytes": 1947183,
+     "seconds": 243.3
     },
     "17": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch17.mp3",
-     "bytes": 2196018,
-     "seconds": 274.4
+     "bytes": 2325233,
+     "seconds": 290.5
     },
     "18": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch18.mp3",
-     "bytes": 3445744,
-     "seconds": 430.6
+     "bytes": 3646575,
+     "seconds": 455.7
     },
     "19": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch19.mp3",
-     "bytes": 2648380,
-     "seconds": 330.9
+     "bytes": 2763387,
+     "seconds": 345.3
     },
     "20": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch20.mp3",
-     "bytes": 2750514,
-     "seconds": 343.7
+     "bytes": 2913713,
+     "seconds": 364.1
     },
     "21": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch21.mp3",
-     "bytes": 2587322,
-     "seconds": 323.3
+     "bytes": 2732857,
+     "seconds": 341.5
     },
     "22": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch22.mp3",
-     "bytes": 2273012,
-     "seconds": 284.0
+     "bytes": 2411443,
+     "seconds": 301.3
     },
     "23": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch23.mp3",
-     "bytes": 2390320,
-     "seconds": 298.7
+     "bytes": 2523375,
+     "seconds": 315.3
     },
     "24": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch24.mp3",
-     "bytes": 4720626,
-     "seconds": 589.9
+     "bytes": 4974449,
+     "seconds": 621.7
     },
     "25": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch25.mp3",
-     "bytes": 3751414,
-     "seconds": 468.8
+     "bytes": 3928053,
+     "seconds": 490.9
     },
     "26": {
      "file": "dl/audio/pi-th/dhp_pi-th_ch26.mp3",
-     "bytes": 6742392,
-     "seconds": 842.7
+     "bytes": 7136183,
+     "seconds": 891.9
     }
    },
    "all": {
     "file": "dl/audio/pi-th/dhp_pi-th_all.mp3",
-    "bytes": 69053295,
-    "seconds": 8631.5
+    "bytes": 73121390,
+    "seconds": 9140.0
    }
   },
   "pi-km": {
@@ -2385,139 +2385,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch01.mp3",
-     "bytes": 3794229,
-     "seconds": 474.1
+     "bytes": 3993524,
+     "seconds": 499.1
     },
     "2": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch02.mp3",
-     "bytes": 2046265,
-     "seconds": 255.6
+     "bytes": 2168952,
+     "seconds": 271.0
     },
     "3": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch03.mp3",
-     "bytes": 1705651,
-     "seconds": 213.1
+     "bytes": 1835826,
+     "seconds": 229.3
     },
     "4": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch04.mp3",
-     "bytes": 2620533,
-     "seconds": 327.4
+     "bytes": 2773940,
+     "seconds": 346.6
     },
     "5": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch05.mp3",
-     "bytes": 2733425,
-     "seconds": 341.5
+     "bytes": 2879152,
+     "seconds": 359.8
     },
     "6": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch06.mp3",
-     "bytes": 2415287,
-     "seconds": 301.8
+     "bytes": 2554294,
+     "seconds": 319.2
     },
     "7": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch07.mp3",
-     "bytes": 1776889,
-     "seconds": 222.0
+     "bytes": 1881720,
+     "seconds": 235.1
     },
     "8": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch08.mp3",
-     "bytes": 2550263,
-     "seconds": 318.6
+     "bytes": 2715382,
+     "seconds": 339.3
     },
     "9": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch09.mp3",
-     "bytes": 2302577,
-     "seconds": 287.7
+     "bytes": 2433520,
+     "seconds": 304.1
     },
     "10": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch10.mp3",
-     "bytes": 2892214,
-     "seconds": 361.4
+     "bytes": 3032757,
+     "seconds": 379.0
     },
     "11": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch11.mp3",
-     "bytes": 1809716,
-     "seconds": 226.1
+     "bytes": 1932019,
+     "seconds": 241.4
     },
     "12": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch12.mp3",
-     "bytes": 1693940,
-     "seconds": 211.6
+     "bytes": 1821427,
+     "seconds": 227.5
     },
     "13": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch13.mp3",
-     "bytes": 1888820,
-     "seconds": 236.0
+     "bytes": 1997875,
+     "seconds": 249.6
     },
     "14": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch14.mp3",
-     "bytes": 3110136,
-     "seconds": 388.6
+     "bytes": 3276983,
+     "seconds": 409.5
     },
     "15": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch15.mp3",
-     "bytes": 1952182,
-     "seconds": 243.9
+     "bytes": 2086389,
+     "seconds": 260.7
     },
     "16": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch16.mp3",
-     "bytes": 1972340,
-     "seconds": 246.4
+     "bytes": 2099251,
+     "seconds": 262.3
     },
     "17": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch17.mp3",
-     "bytes": 2278966,
-     "seconds": 284.7
+     "bytes": 2408181,
+     "seconds": 300.9
     },
     "18": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch18.mp3",
-     "bytes": 3526004,
-     "seconds": 440.6
+     "bytes": 3726835,
+     "seconds": 465.7
     },
     "19": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch19.mp3",
-     "bytes": 2668736,
-     "seconds": 333.5
+     "bytes": 2783743,
+     "seconds": 347.8
     },
     "20": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch20.mp3",
-     "bytes": 2865718,
-     "seconds": 358.1
+     "bytes": 3028917,
+     "seconds": 378.5
     },
     "21": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch21.mp3",
-     "bytes": 2590974,
-     "seconds": 323.7
+     "bytes": 2736509,
+     "seconds": 341.9
     },
     "22": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch22.mp3",
-     "bytes": 2316024,
-     "seconds": 289.4
+     "bytes": 2454455,
+     "seconds": 306.7
     },
     "23": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch23.mp3",
-     "bytes": 2436980,
-     "seconds": 304.5
+     "bytes": 2570035,
+     "seconds": 321.1
     },
     "24": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch24.mp3",
-     "bytes": 4742518,
-     "seconds": 592.7
+     "bytes": 4996341,
+     "seconds": 624.4
     },
     "25": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch25.mp3",
-     "bytes": 3793658,
-     "seconds": 474.1
+     "bytes": 3970297,
+     "seconds": 496.2
     },
     "26": {
      "file": "dl/audio/pi-km/dhp_pi-km_ch26.mp3",
-     "bytes": 6802108,
-     "seconds": 850.1
+     "bytes": 7195899,
+     "seconds": 899.4
     }
    },
    "all": {
     "file": "dl/audio/pi-km/dhp_pi-km_all.mp3",
-    "bytes": 71259187,
-    "seconds": 8907.3
+    "bytes": 75327282,
+    "seconds": 9415.8
    }
   },
   "pi-lo": {
@@ -2525,139 +2525,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch01.mp3",
-     "bytes": 3928621,
-     "seconds": 490.9
+     "bytes": 4127916,
+     "seconds": 515.9
     },
     "2": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch02.mp3",
-     "bytes": 2120753,
-     "seconds": 265.0
+     "bytes": 2243440,
+     "seconds": 280.3
     },
     "3": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch03.mp3",
-     "bytes": 1784171,
-     "seconds": 222.9
+     "bytes": 1914346,
+     "seconds": 239.2
     },
     "4": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch04.mp3",
-     "bytes": 2759533,
-     "seconds": 344.8
+     "bytes": 2912940,
+     "seconds": 364.0
     },
     "5": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch05.mp3",
-     "bytes": 2874921,
-     "seconds": 359.2
+     "bytes": 3020648,
+     "seconds": 377.4
     },
     "6": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch06.mp3",
-     "bytes": 2500143,
-     "seconds": 312.4
+     "bytes": 2639150,
+     "seconds": 329.8
     },
     "7": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch07.mp3",
-     "bytes": 1886129,
-     "seconds": 235.6
+     "bytes": 1990960,
+     "seconds": 248.7
     },
     "8": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch08.mp3",
-     "bytes": 2731695,
-     "seconds": 341.3
+     "bytes": 2896814,
+     "seconds": 362.0
     },
     "9": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch09.mp3",
-     "bytes": 2351145,
-     "seconds": 293.8
+     "bytes": 2482088,
+     "seconds": 310.1
     },
     "10": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch10.mp3",
-     "bytes": 2988590,
-     "seconds": 373.4
+     "bytes": 3129133,
+     "seconds": 391.0
     },
     "11": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch11.mp3",
-     "bytes": 1928364,
-     "seconds": 240.9
+     "bytes": 2050667,
+     "seconds": 256.2
     },
     "12": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch12.mp3",
-     "bytes": 1730220,
-     "seconds": 216.1
+     "bytes": 1857707,
+     "seconds": 232.1
     },
     "13": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch13.mp3",
-     "bytes": 1982892,
-     "seconds": 247.7
+     "bytes": 2091947,
+     "seconds": 261.4
     },
     "14": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch14.mp3",
-     "bytes": 3298480,
-     "seconds": 412.2
+     "bytes": 3465327,
+     "seconds": 433.0
     },
     "15": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch15.mp3",
-     "bytes": 2142254,
-     "seconds": 267.6
+     "bytes": 2276461,
+     "seconds": 284.4
     },
     "16": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch16.mp3",
-     "bytes": 2075820,
-     "seconds": 259.3
+     "bytes": 2202731,
+     "seconds": 275.2
     },
     "17": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch17.mp3",
-     "bytes": 2415086,
-     "seconds": 301.8
+     "bytes": 2544301,
+     "seconds": 317.9
     },
     "18": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch18.mp3",
-     "bytes": 3708396,
-     "seconds": 463.4
+     "bytes": 3909227,
+     "seconds": 488.5
     },
     "19": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch19.mp3",
-     "bytes": 2834616,
-     "seconds": 354.2
+     "bytes": 2949623,
+     "seconds": 368.6
     },
     "20": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch20.mp3",
-     "bytes": 3025454,
-     "seconds": 378.0
+     "bytes": 3188653,
+     "seconds": 398.4
     },
     "21": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch21.mp3",
-     "bytes": 2793718,
-     "seconds": 349.1
+     "bytes": 2939253,
+     "seconds": 367.3
     },
     "22": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch22.mp3",
-     "bytes": 2424304,
-     "seconds": 302.9
+     "bytes": 2562735,
+     "seconds": 320.2
     },
     "23": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch23.mp3",
-     "bytes": 2556972,
-     "seconds": 319.5
+     "bytes": 2690027,
+     "seconds": 336.1
     },
     "24": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch24.mp3",
-     "bytes": 5067758,
-     "seconds": 633.3
+     "bytes": 5321581,
+     "seconds": 665.1
     },
     "25": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch25.mp3",
-     "bytes": 4044594,
-     "seconds": 505.4
+     "bytes": 4221233,
+     "seconds": 527.5
     },
     "26": {
      "file": "dl/audio/pi-lo/dhp_pi-lo_ch26.mp3",
-     "bytes": 7259636,
-     "seconds": 907.3
+     "bytes": 7653427,
+     "seconds": 956.5
     }
    },
    "all": {
     "file": "dl/audio/pi-lo/dhp_pi-lo_all.mp3",
-    "bytes": 75187499,
-    "seconds": 9398.3
+    "bytes": 79255594,
+    "seconds": 9906.8
    }
   },
   "pi-si": {
@@ -2665,139 +2665,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch01.mp3",
-     "bytes": 3394301,
-     "seconds": 424.2
+     "bytes": 3593596,
+     "seconds": 449.1
     },
     "2": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch02.mp3",
-     "bytes": 1804353,
-     "seconds": 225.4
+     "bytes": 1927040,
+     "seconds": 240.7
     },
     "3": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch03.mp3",
-     "bytes": 1571259,
-     "seconds": 196.3
+     "bytes": 1701434,
+     "seconds": 212.5
     },
     "4": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch04.mp3",
-     "bytes": 2355197,
-     "seconds": 294.3
+     "bytes": 2508604,
+     "seconds": 313.4
     },
     "5": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch05.mp3",
-     "bytes": 2494009,
-     "seconds": 311.6
+     "bytes": 2639736,
+     "seconds": 329.8
     },
     "6": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch06.mp3",
-     "bytes": 2202367,
-     "seconds": 275.2
+     "bytes": 2341374,
+     "seconds": 292.5
     },
     "7": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch07.mp3",
-     "bytes": 1638465,
-     "seconds": 204.7
+     "bytes": 1743296,
+     "seconds": 217.8
     },
     "8": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch08.mp3",
-     "bytes": 2358079,
-     "seconds": 294.6
+     "bytes": 2523198,
+     "seconds": 315.3
     },
     "9": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch09.mp3",
-     "bytes": 2090617,
-     "seconds": 261.2
+     "bytes": 2221560,
+     "seconds": 277.6
     },
     "10": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch10.mp3",
-     "bytes": 2741502,
-     "seconds": 342.6
+     "bytes": 2882045,
+     "seconds": 360.1
     },
     "11": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch11.mp3",
-     "bytes": 1736380,
-     "seconds": 216.9
+     "bytes": 1858683,
+     "seconds": 232.2
     },
     "12": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch12.mp3",
-     "bytes": 1563004,
-     "seconds": 195.2
+     "bytes": 1690491,
+     "seconds": 211.2
     },
     "13": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch13.mp3",
-     "bytes": 1754044,
-     "seconds": 219.1
+     "bytes": 1863099,
+     "seconds": 232.8
     },
     "14": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch14.mp3",
-     "bytes": 2805248,
-     "seconds": 350.5
+     "bytes": 2972095,
+     "seconds": 371.4
     },
     "15": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch15.mp3",
-     "bytes": 1837182,
-     "seconds": 229.5
+     "bytes": 1971389,
+     "seconds": 246.3
     },
     "16": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch16.mp3",
-     "bytes": 1797820,
-     "seconds": 224.6
+     "bytes": 1924731,
+     "seconds": 240.5
     },
     "17": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch17.mp3",
-     "bytes": 2134974,
-     "seconds": 266.7
+     "bytes": 2264189,
+     "seconds": 282.9
     },
     "18": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch18.mp3",
-     "bytes": 3291196,
-     "seconds": 411.3
+     "bytes": 3492027,
+     "seconds": 436.4
     },
     "19": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch19.mp3",
-     "bytes": 2659720,
-     "seconds": 332.3
+     "bytes": 2774727,
+     "seconds": 346.7
     },
     "20": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch20.mp3",
-     "bytes": 2638974,
-     "seconds": 329.7
+     "bytes": 2802173,
+     "seconds": 350.1
     },
     "21": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch21.mp3",
-     "bytes": 2433734,
-     "seconds": 304.1
+     "bytes": 2579269,
+     "seconds": 322.3
     },
     "22": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch22.mp3",
-     "bytes": 2172416,
-     "seconds": 271.4
+     "bytes": 2310847,
+     "seconds": 288.7
     },
     "23": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch23.mp3",
-     "bytes": 2240956,
-     "seconds": 280.0
+     "bytes": 2374011,
+     "seconds": 296.6
     },
     "24": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch24.mp3",
-     "bytes": 4492350,
-     "seconds": 561.4
+     "bytes": 4746173,
+     "seconds": 593.1
     },
     "25": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch25.mp3",
-     "bytes": 3622786,
-     "seconds": 452.7
+     "bytes": 3799425,
+     "seconds": 474.8
     },
     "26": {
      "file": "dl/audio/pi-si/dhp_pi-si_ch26.mp3",
-     "bytes": 6441732,
-     "seconds": 805.1
+     "bytes": 6835523,
+     "seconds": 854.3
     }
    },
    "all": {
     "file": "dl/audio/pi-si/dhp_pi-si_all.mp3",
-    "bytes": 66245499,
-    "seconds": 8280.6
+    "bytes": 70313594,
+    "seconds": 8789.1
    }
   },
   "pi-sw": {
@@ -2805,139 +2805,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch01.mp3",
-     "bytes": 3940925,
-     "seconds": 492.5
+     "bytes": 4140220,
+     "seconds": 517.4
     },
     "2": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch02.mp3",
-     "bytes": 2048385,
-     "seconds": 255.9
+     "bytes": 2171072,
+     "seconds": 271.2
     },
     "3": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch03.mp3",
-     "bytes": 1839675,
-     "seconds": 229.8
+     "bytes": 1969850,
+     "seconds": 246.1
     },
     "4": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch04.mp3",
-     "bytes": 2888765,
-     "seconds": 361.0
+     "bytes": 3042172,
+     "seconds": 380.1
     },
     "5": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch05.mp3",
-     "bytes": 2891065,
-     "seconds": 361.2
+     "bytes": 3036792,
+     "seconds": 379.5
     },
     "6": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch06.mp3",
-     "bytes": 2616895,
-     "seconds": 327.0
+     "bytes": 2755902,
+     "seconds": 344.4
     },
     "7": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch07.mp3",
-     "bytes": 1927809,
-     "seconds": 240.8
+     "bytes": 2032640,
+     "seconds": 253.9
     },
     "8": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch08.mp3",
-     "bytes": 2715967,
-     "seconds": 339.4
+     "bytes": 2881086,
+     "seconds": 360.0
     },
     "9": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch09.mp3",
-     "bytes": 2456953,
-     "seconds": 307.0
+     "bytes": 2587896,
+     "seconds": 323.4
     },
     "10": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch10.mp3",
-     "bytes": 3087294,
-     "seconds": 385.8
+     "bytes": 3227837,
+     "seconds": 403.3
     },
     "11": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch11.mp3",
-     "bytes": 1944316,
-     "seconds": 242.9
+     "bytes": 2066619,
+     "seconds": 258.2
     },
     "12": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch12.mp3",
-     "bytes": 1838140,
-     "seconds": 229.6
+     "bytes": 1965627,
+     "seconds": 245.6
     },
     "13": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch13.mp3",
-     "bytes": 2068732,
-     "seconds": 258.5
+     "bytes": 2177787,
+     "seconds": 272.1
     },
     "14": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch14.mp3",
-     "bytes": 3213632,
-     "seconds": 401.6
+     "bytes": 3380479,
+     "seconds": 422.4
     },
     "15": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch15.mp3",
-     "bytes": 2076798,
-     "seconds": 259.5
+     "bytes": 2211005,
+     "seconds": 276.2
     },
     "16": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch16.mp3",
-     "bytes": 2135932,
-     "seconds": 266.9
+     "bytes": 2262843,
+     "seconds": 282.7
     },
     "17": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch17.mp3",
-     "bytes": 2409534,
-     "seconds": 301.1
+     "bytes": 2538749,
+     "seconds": 317.2
     },
     "18": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch18.mp3",
-     "bytes": 3732604,
-     "seconds": 466.4
+     "bytes": 3933435,
+     "seconds": 491.5
     },
     "19": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch19.mp3",
-     "bytes": 2883592,
-     "seconds": 360.3
+     "bytes": 2998599,
+     "seconds": 374.7
     },
     "20": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch20.mp3",
-     "bytes": 3010686,
-     "seconds": 376.2
+     "bytes": 3173885,
+     "seconds": 396.6
     },
     "21": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch21.mp3",
-     "bytes": 2747270,
-     "seconds": 343.3
+     "bytes": 2892805,
+     "seconds": 361.5
     },
     "22": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch22.mp3",
-     "bytes": 2596736,
-     "seconds": 324.5
+     "bytes": 2735167,
+     "seconds": 341.8
     },
     "23": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch23.mp3",
-     "bytes": 2658364,
-     "seconds": 332.2
+     "bytes": 2791419,
+     "seconds": 348.8
     },
     "24": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch24.mp3",
-     "bytes": 5289918,
-     "seconds": 661.1
+     "bytes": 5543741,
+     "seconds": 692.8
     },
     "25": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch25.mp3",
-     "bytes": 4196290,
-     "seconds": 524.4
+     "bytes": 4372929,
+     "seconds": 546.5
     },
     "26": {
      "file": "dl/audio/pi-sw/dhp_pi-sw_ch26.mp3",
-     "bytes": 7539588,
-     "seconds": 942.3
+     "bytes": 7933379,
+     "seconds": 991.5
     }
    },
    "all": {
     "file": "dl/audio/pi-sw/dhp_pi-sw_all.mp3",
-    "bytes": 76728699,
-    "seconds": 9591.0
+    "bytes": 80796794,
+    "seconds": 10099.5
    }
   },
   "pi-fr": {
@@ -2945,139 +2945,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch01.mp3",
-     "bytes": 3526201,
-     "seconds": 440.6
+     "bytes": 3725496,
+     "seconds": 465.6
     },
     "2": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch02.mp3",
-     "bytes": 1872701,
-     "seconds": 234.0
+     "bytes": 1995388,
+     "seconds": 249.3
     },
     "3": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch03.mp3",
-     "bytes": 1641143,
-     "seconds": 205.0
+     "bytes": 1771318,
+     "seconds": 221.3
     },
     "4": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch04.mp3",
-     "bytes": 2505913,
-     "seconds": 313.1
+     "bytes": 2659320,
+     "seconds": 332.3
     },
     "5": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch05.mp3",
-     "bytes": 2506869,
-     "seconds": 313.2
+     "bytes": 2652596,
+     "seconds": 331.4
     },
     "6": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch06.mp3",
-     "bytes": 2272635,
-     "seconds": 283.9
+     "bytes": 2411642,
+     "seconds": 301.3
     },
     "7": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch07.mp3",
-     "bytes": 1697213,
-     "seconds": 212.0
+     "bytes": 1802044,
+     "seconds": 225.1
     },
     "8": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch08.mp3",
-     "bytes": 2330811,
-     "seconds": 291.2
+     "bytes": 2495930,
+     "seconds": 311.9
     },
     "9": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch09.mp3",
-     "bytes": 2140533,
-     "seconds": 267.4
+     "bytes": 2271476,
+     "seconds": 283.8
     },
     "10": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch10.mp3",
-     "bytes": 2743610,
-     "seconds": 342.8
+     "bytes": 2884153,
+     "seconds": 360.4
     },
     "11": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch11.mp3",
-     "bytes": 1673400,
-     "seconds": 209.0
+     "bytes": 1795703,
+     "seconds": 224.3
     },
     "12": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch12.mp3",
-     "bytes": 1564728,
-     "seconds": 195.5
+     "bytes": 1692215,
+     "seconds": 211.4
     },
     "13": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch13.mp3",
-     "bytes": 1774584,
-     "seconds": 221.7
+     "bytes": 1883639,
+     "seconds": 235.3
     },
     "14": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch14.mp3",
-     "bytes": 2854012,
-     "seconds": 356.6
+     "bytes": 3020859,
+     "seconds": 377.5
     },
     "15": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch15.mp3",
-     "bytes": 1837562,
-     "seconds": 229.6
+     "bytes": 1971769,
+     "seconds": 246.3
     },
     "16": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch16.mp3",
-     "bytes": 1830072,
-     "seconds": 228.6
+     "bytes": 1956983,
+     "seconds": 244.5
     },
     "17": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch17.mp3",
-     "bytes": 2146298,
-     "seconds": 268.2
+     "bytes": 2275513,
+     "seconds": 284.3
     },
     "18": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch18.mp3",
-     "bytes": 3263736,
-     "seconds": 407.8
+     "bytes": 3464567,
+     "seconds": 432.9
     },
     "19": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch19.mp3",
-     "bytes": 2590596,
-     "seconds": 323.7
+     "bytes": 2705603,
+     "seconds": 338.1
     },
     "20": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch20.mp3",
-     "bytes": 2657210,
-     "seconds": 332.0
+     "bytes": 2820409,
+     "seconds": 352.4
     },
     "21": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch21.mp3",
-     "bytes": 2473090,
-     "seconds": 309.0
+     "bytes": 2618625,
+     "seconds": 327.2
     },
     "22": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch22.mp3",
-     "bytes": 2220796,
-     "seconds": 277.5
+     "bytes": 2359227,
+     "seconds": 294.8
     },
     "23": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch23.mp3",
-     "bytes": 2317560,
-     "seconds": 289.6
+     "bytes": 2450615,
+     "seconds": 306.2
     },
     "24": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch24.mp3",
-     "bytes": 4581434,
-     "seconds": 572.5
+     "bytes": 4835257,
+     "seconds": 604.3
     },
     "25": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch25.mp3",
-     "bytes": 3680190,
-     "seconds": 459.9
+     "bytes": 3856829,
+     "seconds": 482.0
     },
     "26": {
      "file": "dl/audio/pi-fr/dhp_pi-fr_ch26.mp3",
-     "bytes": 6780992,
-     "seconds": 847.5
+     "bytes": 7174783,
+     "seconds": 896.7
     }
    },
    "all": {
     "file": "dl/audio/pi-fr/dhp_pi-fr_all.mp3",
-    "bytes": 67456823,
-    "seconds": 8432.0
+    "bytes": 71524918,
+    "seconds": 8940.5
    }
   },
   "vi": {
@@ -3225,139 +3225,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch01.mp3",
-     "bytes": 3615881,
-     "seconds": 451.8
+     "bytes": 3815176,
+     "seconds": 476.8
     },
     "2": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch02.mp3",
-     "bytes": 1962957,
-     "seconds": 245.2
+     "bytes": 2085644,
+     "seconds": 260.6
     },
     "3": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch03.mp3",
-     "bytes": 1678983,
-     "seconds": 209.7
+     "bytes": 1809158,
+     "seconds": 226.0
     },
     "4": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch04.mp3",
-     "bytes": 2540297,
-     "seconds": 317.4
+     "bytes": 2693704,
+     "seconds": 336.6
     },
     "5": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch05.mp3",
-     "bytes": 2594821,
-     "seconds": 324.2
+     "bytes": 2740548,
+     "seconds": 342.4
     },
     "6": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch06.mp3",
-     "bytes": 2389771,
-     "seconds": 298.6
+     "bytes": 2528778,
+     "seconds": 316.0
     },
     "7": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch07.mp3",
-     "bytes": 1778637,
-     "seconds": 222.2
+     "bytes": 1883468,
+     "seconds": 235.3
     },
     "8": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch08.mp3",
-     "bytes": 2361931,
-     "seconds": 295.1
+     "bytes": 2527050,
+     "seconds": 315.7
     },
     "9": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch09.mp3",
-     "bytes": 2218309,
-     "seconds": 277.2
+     "bytes": 2349252,
+     "seconds": 293.5
     },
     "10": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch10.mp3",
-     "bytes": 2794122,
-     "seconds": 349.1
+     "bytes": 2934665,
+     "seconds": 366.7
     },
     "11": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch11.mp3",
-     "bytes": 1780360,
-     "seconds": 222.4
+     "bytes": 1902663,
+     "seconds": 237.7
     },
     "12": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch12.mp3",
-     "bytes": 1627912,
-     "seconds": 203.4
+     "bytes": 1755399,
+     "seconds": 219.3
     },
     "13": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch13.mp3",
-     "bytes": 1898824,
-     "seconds": 237.2
+     "bytes": 2007879,
+     "seconds": 250.8
     },
     "14": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch14.mp3",
-     "bytes": 2957516,
-     "seconds": 369.6
+     "bytes": 3124363,
+     "seconds": 390.4
     },
     "15": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch15.mp3",
-     "bytes": 1944330,
-     "seconds": 242.9
+     "bytes": 2078537,
+     "seconds": 259.7
     },
     "16": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch16.mp3",
-     "bytes": 1881544,
-     "seconds": 235.1
+     "bytes": 2008455,
+     "seconds": 250.9
     },
     "17": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch17.mp3",
-     "bytes": 2283402,
-     "seconds": 285.3
+     "bytes": 2412617,
+     "seconds": 301.4
     },
     "18": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch18.mp3",
-     "bytes": 3489928,
-     "seconds": 436.1
+     "bytes": 3690759,
+     "seconds": 461.2
     },
     "19": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch19.mp3",
-     "bytes": 2757844,
-     "seconds": 344.6
+     "bytes": 2872851,
+     "seconds": 359.0
     },
     "20": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch20.mp3",
-     "bytes": 2873610,
-     "seconds": 359.1
+     "bytes": 3036809,
+     "seconds": 379.5
     },
     "21": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch21.mp3",
-     "bytes": 2593874,
-     "seconds": 324.1
+     "bytes": 2739409,
+     "seconds": 342.3
     },
     "22": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch22.mp3",
-     "bytes": 2288588,
-     "seconds": 285.9
+     "bytes": 2427019,
+     "seconds": 303.2
     },
     "23": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch23.mp3",
-     "bytes": 2456008,
-     "seconds": 306.9
+     "bytes": 2589063,
+     "seconds": 323.5
     },
     "24": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch24.mp3",
-     "bytes": 4786698,
-     "seconds": 598.2
+     "bytes": 5040521,
+     "seconds": 629.9
     },
     "25": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch25.mp3",
-     "bytes": 3941326,
-     "seconds": 492.5
+     "bytes": 4117965,
+     "seconds": 514.6
     },
     "26": {
      "file": "dl/audio/pi-vi/dhp_pi-vi_ch26.mp3",
-     "bytes": 7060560,
-     "seconds": 882.4
+     "bytes": 7454351,
+     "seconds": 931.7
     }
    },
    "all": {
     "file": "dl/audio/pi-vi/dhp_pi-vi_all.mp3",
-    "bytes": 70530567,
-    "seconds": 8816.2
+    "bytes": 74598662,
+    "seconds": 9324.7
    }
   },
   "sv": {
@@ -3505,139 +3505,139 @@
    "chapters": {
     "1": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch01.mp3",
-     "bytes": 3924989,
-     "seconds": 490.5
+     "bytes": 4124284,
+     "seconds": 515.4
     },
     "2": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch02.mp3",
-     "bytes": 2065857,
-     "seconds": 258.1
+     "bytes": 2188544,
+     "seconds": 273.4
     },
     "3": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch03.mp3",
-     "bytes": 1803387,
-     "seconds": 225.3
+     "bytes": 1933562,
+     "seconds": 241.6
     },
     "4": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch04.mp3",
-     "bytes": 2738429,
-     "seconds": 342.2
+     "bytes": 2891836,
+     "seconds": 361.3
     },
     "5": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch05.mp3",
-     "bytes": 2752633,
-     "seconds": 343.9
+     "bytes": 2898360,
+     "seconds": 362.2
     },
     "6": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch06.mp3",
-     "bytes": 2580031,
-     "seconds": 322.4
+     "bytes": 2719038,
+     "seconds": 339.7
     },
     "7": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch07.mp3",
-     "bytes": 1897281,
-     "seconds": 237.0
+     "bytes": 2002112,
+     "seconds": 250.1
     },
     "8": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch08.mp3",
-     "bytes": 2591359,
-     "seconds": 323.8
+     "bytes": 2756478,
+     "seconds": 344.4
     },
     "9": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch09.mp3",
-     "bytes": 2399161,
-     "seconds": 299.8
+     "bytes": 2530104,
+     "seconds": 316.1
     },
     "10": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch10.mp3",
-     "bytes": 2972478,
-     "seconds": 371.4
+     "bytes": 3113021,
+     "seconds": 389.0
     },
     "11": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch11.mp3",
-     "bytes": 1851580,
-     "seconds": 231.3
+     "bytes": 1973883,
+     "seconds": 246.6
     },
     "12": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch12.mp3",
-     "bytes": 1755580,
-     "seconds": 219.3
+     "bytes": 1883067,
+     "seconds": 235.2
     },
     "13": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch13.mp3",
-     "bytes": 1987900,
-     "seconds": 248.4
+     "bytes": 2096955,
+     "seconds": 262.0
     },
     "14": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch14.mp3",
-     "bytes": 3228992,
-     "seconds": 403.5
+     "bytes": 3395839,
+     "seconds": 424.3
     },
     "15": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch15.mp3",
-     "bytes": 2070462,
-     "seconds": 258.7
+     "bytes": 2204669,
+     "seconds": 275.4
     },
     "16": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch16.mp3",
-     "bytes": 2076796,
-     "seconds": 259.5
+     "bytes": 2203707,
+     "seconds": 275.3
     },
     "17": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch17.mp3",
-     "bytes": 2408190,
-     "seconds": 300.9
+     "bytes": 2537405,
+     "seconds": 317.0
     },
     "18": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch18.mp3",
-     "bytes": 3617404,
-     "seconds": 452.0
+     "bytes": 3818235,
+     "seconds": 477.1
     },
     "19": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch19.mp3",
-     "bytes": 2834056,
-     "seconds": 354.1
+     "bytes": 2949063,
+     "seconds": 368.5
     },
     "20": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch20.mp3",
-     "bytes": 2873214,
-     "seconds": 359.0
+     "bytes": 3036413,
+     "seconds": 379.4
     },
     "21": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch21.mp3",
-     "bytes": 2628998,
-     "seconds": 328.5
+     "bytes": 2774533,
+     "seconds": 346.7
     },
     "22": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch22.mp3",
-     "bytes": 2468864,
-     "seconds": 308.5
+     "bytes": 2607295,
+     "seconds": 325.8
     },
     "23": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch23.mp3",
-     "bytes": 2488252,
-     "seconds": 310.9
+     "bytes": 2621307,
+     "seconds": 327.5
     },
     "24": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch24.mp3",
-     "bytes": 5059326,
-     "seconds": 632.3
+     "bytes": 5313149,
+     "seconds": 664.0
     },
     "25": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch25.mp3",
-     "bytes": 4005826,
-     "seconds": 500.6
+     "bytes": 4182465,
+     "seconds": 522.7
     },
     "26": {
      "file": "dl/audio/pi-sv/dhp_pi-sv_ch26.mp3",
-     "bytes": 7604868,
-     "seconds": 950.5
+     "bytes": 7998659,
+     "seconds": 999.7
     }
    },
    "all": {
     "file": "dl/audio/pi-sv/dhp_pi-sv_all.mp3",
-    "bytes": 74658747,
-    "seconds": 9332.2
+    "bytes": 78726842,
+    "seconds": 9840.7
    }
   }
  },
