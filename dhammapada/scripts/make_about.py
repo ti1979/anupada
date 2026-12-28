@@ -22,7 +22,7 @@ EXTRA = """
 .abtog{display:flex;gap:8px;align-items:center;margin:12px 0}.abtog button[aria-pressed=true]{background:var(--gold);color:var(--optbg)}
 .abtoc{font-size:.9rem;margin:.4em 0}.abtoc a{color:var(--gold2);margin-right:1em;white-space:nowrap}
 .about h2{color:var(--gold);font-weight:500;font-size:1.2rem;margin:.1em 0 .5em}
-.about p{margin:.55em 0}.about ol{margin:.4em 0;padding-left:1.4em}.about li{margin:.4em 0}
+.about p{margin:.55em 0}.ablinks{margin:.4em 0;padding-left:1.2em}.ablinks li{margin:.4em 0}.ablinks a{color:var(--gold2)}.about ol{margin:.4em 0;padding-left:1.4em}.about li{margin:.4em 0}
 html:lang(en) .abonly,html:lang(ja) .abonly{display:none}
 """
 
@@ -32,6 +32,8 @@ for s in A['sections']:
     for b in s['blocks']:
         if 'p' in b:
             body.append(both(b['p'], 'p'))
+        elif 'links' in b:
+            body.append('<ul class="ablinks">' + ''.join(f'<li><a href="{e(x["url"])}" rel="noopener">{both(x)}</a></li>' for x in b['links']) + '</ul>')
         elif 'ol' in b:
             body.append('<ol>' + ''.join(f'<li>{both(x)}</li>' for x in b['ol']) + '</ol>')
     secs.append(f'<section class="group about" id="{s["id"]}"><h2>{both(s["title"])}</h2>{"".join(body)}</section>')

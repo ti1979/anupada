@@ -1,109 +1,295 @@
 {
  "_note": "Text of the page \"About this site\" (English and Japanese). dhammapada/scripts/make_about.py turns it into html/about.html. The section ids are used by the menu.",
- "updated": "2026-12-22",
+ "updated": "2026-12-28",
  "sections": [
   {
    "id": "site",
-   "title": {"en": "What this site is", "ja": "このサイトについて"},
+   "title": {
+    "en": "What this site is",
+    "ja": "このサイトについて"
+   },
    "blocks": [
-    {"p": {"en": "Anupada is a free place to read Buddhist scriptures in Pāli, with translations, word-by-word glosses and audio. It begins with the Dhammapada (423 verses) and the Dhammacakkappavattana Sutta, the Buddha's first discourse. More texts are planned.",
-           "ja": "Anupada は、パーリ語の仏教の経典を、訳・逐語訳・音声と一緒に無料で読める場所です。ダンマパダ（423 偈）と、ブッダの最初の説法である初転法輪経から始めています。ほかの経典も順に加える予定です。"}},
-    {"p": {"en": "It is meant for ordinary people: anyone who is curious about Buddhism but finds it hard to approach, or who once heard these words at a temple while travelling and would like to know what they mean. No prior knowledge is needed.",
-           "ja": "対象は、特別な知識のない一般の人です。仏教に関心はあっても近づきにくいと感じている人や、旅先のお寺でこうした言葉を聞いて、意味を知りたいと思った人に向けています。前もっての知識はいりません。"}},
-    {"p": {"en": "Anupada means “one by one”, “step by step”. In the Anupada Sutta (Majjhima Nikāya 111) the Buddha describes how Sāriputta saw things one by one, as they arose. This site hopes to help you read the texts in the same spirit: word by word.",
-           "ja": "Anupada は「一つずつ」「順を追って」という意味の言葉です。中部経典の第 111 経（不断経、Anupada Sutta）で、ブッダは、サーリプッタが起こる事柄を一つずつ観ていったことを語っています。このサイトも、経典を一語ずつ読む手助けになればと願っています。"}}
+    {
+     "p": {
+      "en": "Anupada is a free place to read Buddhist scriptures in Pāli, with translations, word-by-word glosses and audio. It begins with the Dhammapada (423 verses) and the Dhammacakkappavattana Sutta, the Buddha's first discourse. More texts are planned.",
+      "ja": "Anupada は、パーリ語の仏教の経典を、訳・逐語訳・音声と一緒に無料で読める場所です。ダンマパダ（423 偈）と、ブッダの最初の説法である初転法輪経から始めています。ほかの経典も順に加える予定です。"
+     }
+    },
+    {
+     "p": {
+      "en": "It is meant for ordinary people: anyone who is curious about Buddhism but finds it hard to approach, or who once heard these words at a temple while travelling and would like to know what they mean. No prior knowledge is needed.",
+      "ja": "対象は、特別な知識のない一般の人です。仏教に関心はあっても近づきにくいと感じている人や、旅先のお寺でこうした言葉を聞いて、意味を知りたいと思った人に向けています。前もっての知識はいりません。"
+     }
+    },
+    {
+     "p": {
+      "en": "Anupada means “one by one”, “step by step”. In the Anupada Sutta (Majjhima Nikāya 111) the Buddha describes how Sāriputta saw things one by one, as they arose. This site hopes to help you read the texts in the same spirit: word by word.",
+      "ja": "Anupada は「一つずつ」「順を追って」という意味の言葉です。中部経典の第 111 経（不断経、Anupada Sutta）で、ブッダは、サーリプッタが起こる事柄を一つずつ観ていったことを語っています。このサイトも、経典を一語ずつ読む手助けになればと願っています。"
+     }
+    }
    ]
   },
   {
    "id": "maker",
-   "title": {"en": "Who makes it", "ja": "作っている人"},
+   "title": {
+    "en": "Who makes it",
+    "ja": "作っている人"
+   },
    "blocks": [
-    {"p": {"en": "Anupada is made by Amblery, a private individual. It is not run by, or connected with, any temple, monastery or Buddhist organisation, and it does not take sides between traditions.",
-           "ja": "Anupada は、個人の Amblery が作っています。どのお寺・僧院・仏教団体にも属しておらず、運営を任されているものでもありません。宗派や伝統の間で優劣をつけることもしません。"}},
-    {"p": {"en": "The maker is a lay person, not a monk or a teacher, and cannot answer questions about the meaning of the teachings or about practice. For those, please ask a teacher or a monastery you trust.",
-           "ja": "作っている人は在家の個人で、僧侶でも先生でもありません。教えの意味や修行についての質問にはお答えできません。そうしたことは、信頼できる先生やお寺に尋ねてください。"}},
-    {"p": {"en": "There are no advertisements on this site, and nothing is sold here.",
-           "ja": "このサイトには広告はなく、何かを売ることもしていません。"}}
+    {
+     "p": {
+      "en": "Anupada is made by Amblery, a private individual. It is not run by, or connected with, any temple, monastery or Buddhist organisation, and it does not take sides between traditions.",
+      "ja": "Anupada は、個人の Amblery が作っています。どのお寺・僧院・仏教団体にも属しておらず、運営を任されているものでもありません。宗派や伝統の間で優劣をつけることもしません。"
+     }
+    },
+    {
+     "p": {
+      "en": "The maker is a lay person, not a monk or a teacher, and cannot answer questions about the meaning of the teachings or about practice. For those, please ask a teacher or a monastery you trust.",
+      "ja": "作っている人は在家の個人で、僧侶でも先生でもありません。教えの意味や修行についての質問にはお答えできません。そうしたことは、信頼できる先生やお寺に尋ねてください。"
+     }
+    },
+    {
+     "p": {
+      "en": "There are no advertisements on this site, and nothing is sold here.",
+      "ja": "このサイトには広告はなく、何かを売ることもしていません。"
+     }
+    }
    ]
   },
   {
    "id": "ai",
-   "title": {"en": "How the translations are made", "ja": "訳の作り方"},
+   "title": {
+    "en": "How the translations are made",
+    "ja": "訳の作り方"
+   },
    "blocks": [
-    {"p": {"en": "The Pāli text itself is never changed. The translations, word-by-word glosses and notes were drafted with the help of an AI model, Claude (made by Anthropic), and compared with dictionaries and reference works. Without this help, one person could not have prepared so many languages.",
-           "ja": "パーリ語の本文そのものは書き換えていません。訳・逐語訳・注は、AI（Anthropic 社の Claude）の助けを借りて下書きし、辞書や参考書と照らし合わせています。この助けがなければ、一人でこれだけの言語を用意することはできませんでした。"}},
-    {"p": {"en": "AI drafts can contain mistakes. Everything not yet checked by a person who reads that language well is marked “draft”. Please read the translations as a guide to the Pāli, not as a final authority.",
-           "ja": "AI の下書きには誤りが含まれることがあります。その言語をよく読める人の確認がまだのものには、すべて「draft（下書き）」の印を付けています。訳は、パーリ語を読むための手引きとしてお読みください。最終的な権威ではありません。"}},
-    {"p": {"en": "In English, three versions can be shown side by side: a modern translation, a literal one that follows the Pāli closely, and, for the Dhammapada, Max Müller's translation of 1881.",
-           "ja": "英語では三つの訳を並べて見られます。現代の英語の訳、パーリ語に近い直訳、そしてダンマパダでは 1881 年の Max Müller 訳です。"}}
+    {
+     "p": {
+      "en": "The Pāli text itself is never changed. The translations, word-by-word glosses and notes were drafted with the help of an AI model, Claude (made by Anthropic), and compared with dictionaries and reference works. Without this help, one person could not have prepared so many languages.",
+      "ja": "パーリ語の本文そのものは書き換えていません。訳・逐語訳・注は、AI（Anthropic 社の Claude）の助けを借りて下書きし、辞書や参考書と照らし合わせています。この助けがなければ、一人でこれだけの言語を用意することはできませんでした。"
+     }
+    },
+    {
+     "p": {
+      "en": "AI drafts can contain mistakes. Everything not yet checked by a person who reads that language well is marked “draft”. Please read the translations as a guide to the Pāli, not as a final authority.",
+      "ja": "AI の下書きには誤りが含まれることがあります。その言語をよく読める人の確認がまだのものには、すべて「draft（下書き）」の印を付けています。訳は、パーリ語を読むための手引きとしてお読みください。最終的な権威ではありません。"
+     }
+    },
+    {
+     "p": {
+      "en": "In English, three versions can be shown side by side: a modern translation, a literal one that follows the Pāli closely, and, for the Dhammapada, Max Müller's translation of 1881.",
+      "ja": "英語では三つの訳を並べて見られます。現代の英語の訳、パーリ語に近い直訳、そしてダンマパダでは 1881 年の Max Müller 訳です。"
+     }
+    }
    ]
   },
   {
    "id": "sources",
-   "title": {"en": "Sources and acknowledgements", "ja": "出典と謝辞"},
+   "title": {
+    "en": "Sources and acknowledgements",
+    "ja": "出典と謝辞"
+   },
    "blocks": [
-    {"p": {"en": "Pāli text: the Chaṭṭha Saṅgāyana Tipiṭaka (the Sixth Council edition), published by the Vipassana Research Institute (VRI, tipitaka.org). It is used under VRI's terms: free, non-commercial use, with credit to VRI, kept in step with their files. We check for VRI's corrections twice a month. Where we think the source has an error, we report it to VRI instead of changing the text.",
-           "ja": "パーリ語の本文: ヴィパッサナー研究所（VRI、tipitaka.org）が公開している第六結集版（Chaṭṭha Saṅgāyana Tipiṭaka）です。VRI の条件（非営利で無料、VRI の名前を記す、VRI のファイルの更新に合わせる）に従って使っています。VRI の修正は月に 2 回確かめて取り込みます。本文に誤りと思われる所があっても、こちらでは直さず VRI に報告します。"}},
-    {"p": {"en": "English translation of the Dhammapada by F. Max Müller (1881), which is in the public domain (via Project Gutenberg).",
-           "ja": "ダンマパダの英訳: F. Max Müller（1881 年）。パブリックドメインです（Project Gutenberg から）。"}},
-    {"p": {"en": "To check words and terms we consulted the Digital Pāḷi Dictionary and dictionaries and lists of Buddhist terms in each language. These were used as references only; their text is not copied here. Other published translations are not copied either.",
-           "ja": "語や用語の確認には、Digital Pāḷi Dictionary と、各言語の辞書や仏教用語集を参考にしました。参考にしただけで、その文章は写していません。ほかの方が出版している訳も写していません。"}},
-    {"p": {"en": "Some translators have asked that their work not be used with AI. Because this site uses AI, we respect those requests and do not use their material.",
-           "ja": "訳者の中には、自分の仕事を AI と一緒に使わないでほしいと求めている方がいます。このサイトは AI を使っているので、その願いを尊重し、その方々の資料は使っていません。"}},
-    {"p": {"en": "Software and fonts: ONNX Runtime Web (MIT licence) and the speech model wav2vec2-xlsr-53-espeak-cv-ft (Apache 2.0) for voice search; Noto fonts (SIL Open Font License) for the PDF downloads.",
-           "ja": "ソフトウェアとフォント: 声の検索に ONNX Runtime Web（MIT ライセンス）と音声のモデル wav2vec2-xlsr-53-espeak-cv-ft（Apache 2.0）、PDF のダウンロードに Noto フォント（SIL Open Font License）を使っています。"}},
-    {"p": {"en": "We are grateful to everyone who has kept these texts, and the ways of reading them, alive for more than two thousand years.",
-           "ja": "二千年以上にわたって、これらの経典と、その読み方を伝えてきたすべての人に感謝します。"}}
+    {
+     "p": {
+      "en": "Pāli text: the Chaṭṭha Saṅgāyana Tipiṭaka (the Sixth Council edition), published by the Vipassana Research Institute (VRI, tipitaka.org). It is used under VRI's terms: free, non-commercial use, with credit to VRI, kept in step with their files. We check for VRI's corrections twice a month. Where we think the source has an error, we report it to VRI instead of changing the text.",
+      "ja": "パーリ語の本文: ヴィパッサナー研究所（VRI、tipitaka.org）が公開している第六結集版（Chaṭṭha Saṅgāyana Tipiṭaka）です。VRI の条件（非営利で無料、VRI の名前を記す、VRI のファイルの更新に合わせる）に従って使っています。VRI の修正は月に 2 回確かめて取り込みます。本文に誤りと思われる所があっても、こちらでは直さず VRI に報告します。"
+     }
+    },
+    {
+     "p": {
+      "en": "English translation of the Dhammapada by F. Max Müller (1881), which is in the public domain (via Project Gutenberg).",
+      "ja": "ダンマパダの英訳: F. Max Müller（1881 年）。パブリックドメインです（Project Gutenberg から）。"
+     }
+    },
+    {
+     "p": {
+      "en": "To check words and terms we consulted the Digital Pāḷi Dictionary and dictionaries and lists of Buddhist terms in each language. These were used as references only; their text is not copied here. Other published translations are not copied either.",
+      "ja": "語や用語の確認には、Digital Pāḷi Dictionary と、各言語の辞書や仏教用語集を参考にしました。参考にしただけで、その文章は写していません。ほかの方が出版している訳も写していません。"
+     }
+    },
+    {
+     "p": {
+      "en": "Some translators have asked that their work not be used with AI. Because this site uses AI, we respect those requests and do not use their material.",
+      "ja": "訳者の中には、自分の仕事を AI と一緒に使わないでほしいと求めている方がいます。このサイトは AI を使っているので、その願いを尊重し、その方々の資料は使っていません。"
+     }
+    },
+    {
+     "p": {
+      "en": "Software and fonts: ONNX Runtime Web (MIT licence) and the speech model wav2vec2-xlsr-53-espeak-cv-ft (Apache 2.0) for voice search; Noto fonts (SIL Open Font License) for the PDF downloads.",
+      "ja": "ソフトウェアとフォント: 声の検索に ONNX Runtime Web（MIT ライセンス）と音声のモデル wav2vec2-xlsr-53-espeak-cv-ft（Apache 2.0）、PDF のダウンロードに Noto フォント（SIL Open Font License）を使っています。"
+     }
+    },
+    {
+     "p": {
+      "en": "We are grateful to everyone who has kept these texts, and the ways of reading them, alive for more than two thousand years.",
+      "ja": "二千年以上にわたって、これらの経典と、その読み方を伝えてきたすべての人に感謝します。"
+     }
+    }
    ]
   },
   {
    "id": "audio",
-   "title": {"en": "Audio and voice search", "ja": "音声と声の検索"},
+   "title": {
+    "en": "Audio and voice search",
+    "ja": "音声と声の検索"
+   },
    "blocks": [
-    {"p": {"en": "The audio is made with text-to-speech voices (Google Cloud Text-to-Speech, and Microsoft Azure for languages Google does not offer). It is not a recording of monks chanting.",
-           "ja": "音声は音声合成で作っています（Google Cloud Text-to-Speech。Google に声のない言語は Microsoft Azure）。僧侶の読経を録音したものではありません。"}},
-    {"p": {"en": "There is no ready-made Pāli voice, so the Pāli is written in Devanāgarī script and read by a Hindi voice. The pronunciation is close, but it is not a traditional chanting style, and some words may sound slightly wrong. We correct readings when we find them.",
-           "ja": "パーリ語の声は用意されていないので、パーリ語をデーヴァナーガリー文字にして、ヒンディー語の声で読ませています。発音は近いものの、伝統的な唱え方ではなく、少しずれて聞こえる語もあります。見つけたものから直しています。"}},
-    {"p": {"en": "Voice search lets you say a Pāli word or line and find where it appears. Your voice never leaves your device. This is how it works:",
-           "ja": "声の検索では、パーリ語の語や句を声に出して、それがどこに出てくるかを探せます。あなたの声が端末の外に出ることはありません。仕組みは次のとおりです。"}},
-    {"ol": [
-     {"en": "When you first open voice search, your browser downloads a speech model (about 355 MB) and a list of the words and lines on this site. The browser keeps them, so this happens only once.",
-      "ja": "初めて声の検索を開くと、ブラウザが音声のモデル（約 355 MB）と、このサイトの語や句の一覧を読み込みます。ブラウザの中に残るので、読み込みは 1 回だけです。"},
-     {"en": "When you speak, the sound from the microphone is turned into a sequence of speech sounds by that model, running inside your browser (ONNX Runtime Web, using WebAssembly).",
-      "ja": "話すと、マイクの音を、ブラウザの中で動くそのモデル（ONNX Runtime Web、WebAssembly）が「音の並び」に変えます。"},
-     {"en": "That sequence is compared with the site's words and lines, also inside your browser, and the five closest are shown.",
-      "ja": "その音の並びを、このサイトの語や句と比べるのも、ブラウザの中です。近いものから 5 つを表示します。"},
-     {"en": "The recording is not sent anywhere and is not saved. This site is a set of static pages: there is no server program that could receive it.",
-      "ja": "録音はどこにも送られず、保存もされません。このサイトは静的なページの集まりで、声を受け取るサーバーのプログラムがそもそもありません。"},
-     {"en": "You can check this yourself. After the model has loaded, turn off your internet connection: voice search still works. Or open your browser's developer tools (the Network tab) and see that nothing is uploaded when you speak.",
-      "ja": "これはご自分で確かめられます。モデルを読み込んだあとでインターネットを切っても、声の検索はそのまま動きます。または、ブラウザの開発者ツール（ネットワークのタブ）を開いて話してみると、何も送られていないことが分かります。"}
-    ]},
-    {"p": {"en": "The microphone is used only while the button shows that it is listening (up to 10 seconds), and your browser asks your permission first.",
-           "ja": "マイクを使うのは、ボタンが聞き取り中を示している間（最長 10 秒）だけです。使う前に、ブラウザが許可を求めます。"}}
+    {
+     "p": {
+      "en": "The audio is made with text-to-speech voices (Google Cloud Text-to-Speech, and Microsoft Azure for languages Google does not offer). It is not a recording of monks chanting.",
+      "ja": "音声は音声合成で作っています（Google Cloud Text-to-Speech。Google に声のない言語は Microsoft Azure）。僧侶の読経を録音したものではありません。"
+     }
+    },
+    {
+     "p": {
+      "en": "There is no ready-made Pāli voice, so the Pāli is written in Devanāgarī script and read by a Hindi voice. The pronunciation is close, but it is not a traditional chanting style, and some words may sound slightly wrong. We correct readings when we find them.",
+      "ja": "パーリ語の声は用意されていないので、パーリ語をデーヴァナーガリー文字にして、ヒンディー語の声で読ませています。発音は近いものの、伝統的な唱え方ではなく、少しずれて聞こえる語もあります。見つけたものから直しています。"
+     }
+    },
+    {
+     "p": {
+      "en": "Voice search lets you say a Pāli word or line and find where it appears. Your voice never leaves your device. This is how it works:",
+      "ja": "声の検索では、パーリ語の語や句を声に出して、それがどこに出てくるかを探せます。あなたの声が端末の外に出ることはありません。仕組みは次のとおりです。"
+     }
+    },
+    {
+     "ol": [
+      {
+       "en": "When you first open voice search, your browser downloads a speech model (about 355 MB) and a list of the words and lines on this site. The browser keeps them, so this happens only once.",
+       "ja": "初めて声の検索を開くと、ブラウザが音声のモデル（約 355 MB）と、このサイトの語や句の一覧を読み込みます。ブラウザの中に残るので、読み込みは 1 回だけです。"
+      },
+      {
+       "en": "When you speak, the sound from the microphone is turned into a sequence of speech sounds by that model, running inside your browser (ONNX Runtime Web, using WebAssembly).",
+       "ja": "話すと、マイクの音を、ブラウザの中で動くそのモデル（ONNX Runtime Web、WebAssembly）が「音の並び」に変えます。"
+      },
+      {
+       "en": "That sequence is compared with the site's words and lines, also inside your browser, and the five closest are shown.",
+       "ja": "その音の並びを、このサイトの語や句と比べるのも、ブラウザの中です。近いものから 5 つを表示します。"
+      },
+      {
+       "en": "The recording is not sent anywhere and is not saved. This site is a set of static pages: there is no server program that could receive it.",
+       "ja": "録音はどこにも送られず、保存もされません。このサイトは静的なページの集まりで、声を受け取るサーバーのプログラムがそもそもありません。"
+      },
+      {
+       "en": "You can check this yourself. After the model has loaded, turn off your internet connection: voice search still works. Or open your browser's developer tools (the Network tab) and see that nothing is uploaded when you speak.",
+       "ja": "これはご自分で確かめられます。モデルを読み込んだあとでインターネットを切っても、声の検索はそのまま動きます。または、ブラウザの開発者ツール（ネットワークのタブ）を開いて話してみると、何も送られていないことが分かります。"
+      }
+     ]
+    },
+    {
+     "p": {
+      "en": "The microphone is used only while the button shows that it is listening (up to 10 seconds), and your browser asks your permission first.",
+      "ja": "マイクを使うのは、ボタンが聞き取り中を示している間（最長 10 秒）だけです。使う前に、ブラウザが許可を求めます。"
+     }
+    }
    ]
   },
   {
    "id": "privacy",
-   "title": {"en": "Privacy", "ja": "プライバシー"},
+   "title": {
+    "en": "Privacy",
+    "ja": "プライバシー"
+   },
    "blocks": [
-    {"p": {"en": "Your settings (display language, colours, chosen translation), your reading record and notes, and any music file you add are kept only in your own browser. They are not sent to us. Clearing the site data in your browser deletes them.",
-           "ja": "設定（表示の言語・色・選んだ訳）、読書の記録とメモ、自分で選んだ音楽のファイルは、あなたのブラウザの中だけに保存されます。こちらには送られません。ブラウザでサイトのデータを消すと、これらも消えます。"}},
-    {"p": {"en": "The site has no advertisements, no tracking cookies and no analytics scripts.",
-           "ja": "このサイトには、広告も、追跡のための Cookie も、アクセス解析のスクリプトもありません。"}},
-    {"p": {"en": "Pages and audio files are delivered by Cloudflare. Like any web host, it handles basic technical information, such as your IP address, in order to deliver the files.",
-           "ja": "ページと音声のファイルは Cloudflare から配信します。ほかのウェブの配信と同じように、ファイルを届けるために IP アドレスなどの基本的な技術情報を扱います。"}}
+    {
+     "p": {
+      "en": "Your settings (display language, colours, chosen translation), your reading record and notes, and any music file you add are kept only in your own browser. They are not sent to us. Clearing the site data in your browser deletes them.",
+      "ja": "設定（表示の言語・色・選んだ訳）、読書の記録とメモ、自分で選んだ音楽のファイルは、あなたのブラウザの中だけに保存されます。こちらには送られません。ブラウザでサイトのデータを消すと、これらも消えます。"
+     }
+    },
+    {
+     "p": {
+      "en": "The site has no advertisements, no tracking cookies and no analytics scripts.",
+      "ja": "このサイトには、広告も、追跡のための Cookie も、アクセス解析のスクリプトもありません。"
+     }
+    },
+    {
+     "p": {
+      "en": "Pages and audio files are delivered by Cloudflare. Like any web host, it handles basic technical information, such as your IP address, in order to deliver the files.",
+      "ja": "ページと音声のファイルは Cloudflare から配信します。ほかのウェブの配信と同じように、ファイルを届けるために IP アドレスなどの基本的な技術情報を扱います。"
+     }
+    }
    ]
   },
   {
    "id": "license",
-   "title": {"en": "Licence and corrections", "ja": "ライセンスと誤りの報告"},
+   "title": {
+    "en": "Licence and corrections",
+    "ja": "ライセンスと誤りの報告"
+   },
    "blocks": [
-    {"p": {"en": "The translations, glosses and notes made for this site, and the audio of the translations, are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0). You are welcome to share and adapt them for non-commercial purposes, with credit, showing your changes, under the same licence. The program code is under the MIT licence. The Pāli text, and audio that contains Pāli, are not covered by that licence. They follow VRI's terms: non-commercial use only, with credit to VRI.",
-           "ja": "このサイトのために作った訳・逐語訳・注と、訳の音声は、クリエイティブ・コモンズ 表示-非営利-継承 4.0（CC BY-NC-SA 4.0）です。営利目的でなければ、出典を示し、変えた所を明らかにし、同じライセンスで公開することを条件に、自由に共有したり手を加えたりできます。プログラムは MIT ライセンスです。パーリ語の本文と、パーリ語を含む音声は、このライセンスの対象ではありません。VRI の条件（非営利の利用に限る、VRI の名前を示す）に従ってください。"}},
-    {"p": {"en": "One more thing, as a request rather than a legal condition: if you change a translation, please keep it clearly apart from the Pāli text, so that readers can always see what the original says. If you make a new translation, please work from the Pāli rather than from the translations here.",
-           "ja": "法的な条件ではなくお願いとして、もう一つ。訳に手を加えるときは、パーリ語の本文とはっきり分けてください。読む人が、原文に何と書いてあるかをいつでも確かめられるようにするためです。新しく訳すときは、ここにある訳からではなく、パーリ語の原文から訳してくださるようお願いします。"}},
-    {"p": {"en": "Found a mistake? Please report it on GitHub, one verse at a time: github.com/ti1979/anupada/issues",
-           "ja": "誤りに気づいたら、GitHub で 1 件に 1 つの偈ずつお知らせください（日本語でも構いません）: github.com/ti1979/anupada/issues"}}
+    {
+     "p": {
+      "en": "The translations, glosses and notes made for this site, and the audio of the translations, are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0). You are welcome to share and adapt them for non-commercial purposes, with credit, showing your changes, under the same licence. The program code is under the MIT licence. The Pāli text, and audio that contains Pāli, are not covered by that licence. They follow VRI's terms: non-commercial use only, with credit to VRI.",
+      "ja": "このサイトのために作った訳・逐語訳・注と、訳の音声は、クリエイティブ・コモンズ 表示-非営利-継承 4.0（CC BY-NC-SA 4.0）です。営利目的でなければ、出典を示し、変えた所を明らかにし、同じライセンスで公開することを条件に、自由に共有したり手を加えたりできます。プログラムは MIT ライセンスです。パーリ語の本文と、パーリ語を含む音声は、このライセンスの対象ではありません。VRI の条件（非営利の利用に限る、VRI の名前を示す）に従ってください。"
+     }
+    },
+    {
+     "p": {
+      "en": "One more thing, as a request rather than a legal condition: if you change a translation, please keep it clearly apart from the Pāli text, so that readers can always see what the original says. If you make a new translation, please work from the Pāli rather than from the translations here.",
+      "ja": "法的な条件ではなくお願いとして、もう一つ。訳に手を加えるときは、パーリ語の本文とはっきり分けてください。読む人が、原文に何と書いてあるかをいつでも確かめられるようにするためです。新しく訳すときは、ここにある訳からではなく、パーリ語の原文から訳してくださるようお願いします。"
+     }
+    },
+    {
+     "p": {
+      "en": "Found a mistake? Please report it on GitHub, one verse at a time: github.com/ti1979/anupada/issues",
+      "ja": "誤りに気づいたら、GitHub で 1 件に 1 つの偈ずつお知らせください（日本語でも構いません）: github.com/ti1979/anupada/issues"
+     }
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "title": {
+    "en": "Supporting this site",
+    "ja": "支援について"
+   },
+   "blocks": [
+    {
+     "p": {
+      "en": "Everything here is free, and it stays free whether or not anyone gives. If you would like to help, you can do so in one of these places:",
+      "ja": "ここにあるものはすべて無料で、支援があってもなくても、これからも無料です。もし手伝いたいと思ってくださったら、次の所から支援できます。"
+     }
+    },
+    {
+     "links": [
+      {
+       "url": "https://github.com/sponsors/ti1979",
+       "en": "GitHub Sponsors (monthly or one time)",
+       "ja": "GitHub Sponsors（毎月、または1回だけ）"
+      },
+      {
+       "url": "https://whydonate.com/fundraising/help-sustain-anupada-s-free-early-buddhism-platform",
+       "en": "WhyDonate (a six-month fundraiser)",
+       "ja": "WhyDonate（6か月間の募金）"
+      }
+     ]
+    },
+    {
+     "p": {
+      "en": "A gift is a gift: it does not buy anything. There are no goods, services or extra content in return, and supporters and other readers see exactly the same site.",
+      "ja": "支援は、何かを買うものではなく、寄付です。お返しの品やサービス、支援した人だけの内容はありません。支援した人もしていない人も、まったく同じサイトを使えます。"
+     }
+    },
+    {
+     "p": {
+      "en": "It is used for running costs (domain, file storage, making the audio, internet connection), research and checking of the translations, and the computer this work is done on. Once a year we publish how much was received and what it was used for. Supporters' names are not published on this site.",
+      "ja": "使い道は、維持費（ドメイン、ファイルの置き場所、音声の作成、インターネット接続）、調べものと訳の確認、作業に使うパソコンです。年に 1 回、受け取った額と使い道を公開します。支援してくださった方の名前は、このサイトには載せません。"
+     }
+    },
+    {
+     "p": {
+      "en": "Anupada is run by a private individual, not by a temple, religious body or registered charity, so a gift is not tax-deductible as a charitable donation in Japan, and probably not in other countries. Payments are handled by GitHub or WhyDonate under their own terms; this site never sees your card details. To stop a monthly gift, use your settings there.",
+      "ja": "Anupada は個人が運営しており、お寺や宗教団体、公益法人ではありません。そのため、日本の寄附金控除の対象にはなりません（ほかの国でも、おそらく対象になりません）。支払いは GitHub や WhyDonate が、それぞれの規約に沿って扱います。このサイトがカードの情報を見ることはありません。毎月の支援をやめるときは、それぞれのサービスの設定から手続きしてください。"
+     }
+    },
+    {
+     "p": {
+      "en": "Please give only if it is easy for you. Reading, listening and pointing out mistakes are just as welcome.",
+      "ja": "無理のない範囲でお願いします。読むこと、聞くこと、誤りを知らせてくださることも、同じようにありがたい助けです。"
+     }
+    }
    ]
   }
  ]

@@ -73,6 +73,13 @@
    "ja": "音声と音声検索の扱い",
    "key": "audio_info",
    "page": "about.html#audio"
+  },
+  {
+   "status": "live",
+   "en": "Supporting this site",
+   "ja": "支援について",
+   "key": "support",
+   "page": "about.html#support"
   }
  ]
 }
