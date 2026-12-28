@@ -31,7 +31,16 @@ def chapters():
         c = json.load(open(f, encoding='utf-8')); out.append(c)
     return out
 
-def vfile(lang, num): return os.path.join(R2, f'{lang}_dhp_{num:03d}.mp3')
+# Pāli: the newer male voice once all verses (or all words) have been made, so that one file never mixes two voices
+PI = 'pi-m' if len(glob.glob(os.path.join(R2, 'pi-m_dhp_*.mp3'))) == 423 else 'pi'
+def vfile(lang, num): return os.path.join(R2, f'{PI if lang == "pi" else lang}_dhp_{num:03d}.mp3')
+_WM = None
+def wfile(key):
+    global _WM
+    if _WM is None:
+        ks = {g['audio'] for c in chapters() for v in c['verses'] for g in v['gloss'] if g.get('audio')}
+        _WM = all(os.path.exists(os.path.join(ROOT, 'r2', k.replace('words/', 'words/m/'))) for k in ks)
+    return os.path.join(ROOT, 'r2', key.replace('words/', 'words/m/') if _WM else key)
 
 def all_sets():
     return ['pi'] + [l for l in LANGS] + [f'pi-{l}' for l in LANGS] + ['pi-words']
@@ -44,7 +53,7 @@ def missing(set_, chs):
             langs = ['pi'] if set_ in ('pi', 'pi-words') else ([set_] if '-' not in set_ else ['pi', set_.split('-')[1]])
             n += sum(not os.path.exists(vfile(l, v['num'])) for l in langs)
             if set_ == 'pi-words':
-                n += sum(not (g.get('audio') and os.path.exists(os.path.join(ROOT, 'r2', g['audio']))) for g in v['gloss'])
+                n += sum(not (g.get('audio') and os.path.exists(wfile(g['audio']))) for g in v['gloss'])
     return n
 
 def silence(sec, tmp):
@@ -61,7 +70,7 @@ def pieces(set_, c, tmp):
         if set_ == 'pi': seq += [vfile('pi', n)]
         elif set_ == 'pi-words':
             seq += [vfile('pi', n), silence(GAP['words'], tmp)]
-            for g in v['gloss']: seq += [os.path.join(ROOT, 'r2', g['audio']), silence(GAP['word'], tmp)]
+            for g in v['gloss']: seq += [wfile(g['audio']), silence(GAP['word'], tmp)]
             seq += [silence(GAP['words'] - GAP['word'], tmp), vfile('pi', n)]
         elif set_.startswith('pi-'): seq += [vfile('pi', n), silence(GAP['pair'], tmp), vfile(set_[3:], n)]
         else: seq += [vfile(set_, n)]

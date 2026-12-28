@@ -9,10 +9,10 @@
   The hash comes from the full spelling, so manasa and mānasā stay apart.
 - Pāli is written in Devanagari for a Hindi voice and read a little slowly.
 """
-import glob, hashlib, json, os, re, sys, unicodedata
+import csv, glob, hashlib, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pali_deva import to_deva
-from pali_ipa import word_ssml, to_ipa, AZURE_VOICES
+from pali_ipa import word_ssml, word_ipa, to_ipa, AZURE_VOICES
 from build_chapters import fold
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
@@ -88,11 +88,18 @@ def main():
         for x in scope:
             k = x['r2_key'].replace('dhammapada/words/', f'dhammapada/words/{v}/')
             vi.append({**{a: x[a] for a in ('lang', 'kind', 'title', 'text', 'rom', 'en')}, 'no': len(vi) + 1, 'id': x['id'] + '_' + v,
-                       'tts_text': f'<speak><phoneme alphabet="ipa" ph="{to_ipa(x["title"])}">{x["title"]}</phoneme></speak>',
+                       'tts_text': f'<speak><phoneme alphabet="ipa" ph="{(word_ipa if v == "m" else to_ipa)(x["title"])}">{x["title"]}</phoneme></speak>',
                        'tts_method': 'ipa', 'voice': voice, 'engine': 'azure', 'r2_key': k, 'url': f'{R2_PUBLIC}/{k}', 'verified': False})
         print(f'words-{v}: {len(vi)} words ({voice})')
         if write:
             json.dump(vi, open(os.path.join(ROOT, 'audio_manifest', f'pi_dhp_words_{v}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            # words whose phonetic symbols changed since the audio was made; audio.sh makes them again
+            log = os.path.join(ROOT, 'audio_log.csv'); last = {}
+            for row in csv.reader(open(log, encoding='utf-8')) if os.path.exists(log) else []:
+                if len(row) >= 3: last[row[1]] = row[2]
+            regen = [x for x in vi if x['r2_key'] in last and last[x['r2_key']] != x['tts_text']]
+            json.dump(regen, open(os.path.join(ROOT, 'audio_manifest', f'words-{v}_dhp_regen.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            print(f'  changed since made: {len(regen)}')
 
 if __name__ == '__main__':
     main()

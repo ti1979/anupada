@@ -23,6 +23,7 @@ Languages: English, Japanese, Spanish, Thai, Burmese, Khmer, Lao, Sinhala, Vietn
 | I want to… | Start here |
 |---|---|
 | read and listen | the website above |
+| practise by ear in the terminal, verse by verse | [docs/listen.md](docs/listen.md) |
 | download MP3 or PDF for offline use | the *Downloads* page of the website |
 | run the site on my own computer | [docs/run-locally.md](docs/run-locally.md) |
 | use the texts and translations as data (JSON) | [docs/data-format.md](docs/data-format.md) |
@@ -58,6 +59,7 @@ The texts, translations and glosses work without a connection. Audio and the voi
 | `glossary.json` | 74 key terms with explanations |
 | `languages.json`, `ui.json` | The languages, and the interface text for each |
 | `schema/` | JSON Schema files for checking the data |
+| `tools/` | `listen.py` for reading and listening in the terminal, and the data checks |
 | `fonts/` | Noto fonts for all the scripts used |
 | `docs/` | The guides listed above |
 

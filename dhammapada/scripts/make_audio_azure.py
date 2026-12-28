@@ -53,6 +53,7 @@ def main():
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--wait', type=float, default=3.5, help='seconds to wait between requests')
     ap.add_argument('--list-voices', action='store_true')
+    ap.add_argument('--no-log', action='store_true', help='do not write audio_log.csv (for trials)')
     a = ap.parse_args()
     items = json.load(open(a.manifest, encoding='utf-8'))
     out = Path(a.out)
@@ -79,9 +80,10 @@ def main():
         return
     hdr = {'Ocp-Apim-Subscription-Key': key, 'Content-Type': 'application/ssml+xml',
            'X-Microsoft-OutputFormat': FMT, 'User-Agent': 'gatha-dhammapada'}
-    log = open(ROOT / 'audio_log.csv', 'a', newline='', encoding='utf-8'); w = csv.writer(log); made = 0
+    log = open(os.devnull if a.no_log else ROOT / 'audio_log.csv', 'a', newline='', encoding='utf-8'); w = csv.writer(log); made = failed = 0
     for i, m in enumerate(todo, 1):
         voice = m['voice']; path = out / m['r2_key']; path.parent.mkdir(parents=True, exist_ok=True)
+        before = made
         for attempt in range(5):
             try:
                 r = requests.post(f'{base}/v1', headers=hdr, data=ssml(m, voice, a.rate).encode('utf-8'), timeout=60)
@@ -96,6 +98,9 @@ def main():
                 break
             except requests.RequestException as e:
                 print('  retry', attempt + 1, m['r2_key'], type(e).__name__, file=sys.stderr); time.sleep(5 * (attempt + 1))
+        failed = 0 if made > before else failed + 1
+        if failed == 3:
+            print(f'stopped after 3 failures in a row ({len(todo) - i} left). The free characters of this month may be used up; run the same command again later.', file=sys.stderr); break
         time.sleep(a.wait)
     log.close()
     print(f'made {made} files')

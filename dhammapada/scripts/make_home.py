@@ -45,6 +45,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'data/chapters/dhp_ch*.json'))):
         n = vv['num']; aud = {}
         for l in ['pi'] + [x['code'] for x in LANGS]:
             k = f'dhammapada/{l}_dhp_{n:03d}.mp3'
+            if l == 'pi' and k.replace('/pi_', '/pi-m_') in AV: k = k.replace('/pi_', '/pi-m_')
             if k in AV: aud[l] = FILES_BASE + '/' + k + '?v=' + AV[k]
         d = {'num': n, 'chapter': vv['chapter'], 'pi': vv['pali'], 'tr': {l: s for l, s in vv['tr'].items() if s},
              'tr_status': vv.get('tr_status', {}), 'audio': aud}

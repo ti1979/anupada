@@ -4,6 +4,7 @@
   python3 scripts/make_audio_manifest.py                 # Pāli, all chapters → audio_manifest/pi_dhp_manifest.json
   python3 scripts/make_audio_manifest.py --ch 1          # Pāli, chapter 1
   python3 scripts/make_audio_manifest.py --lang en ja    # translations
+  python3 scripts/make_audio_manifest.py --lang pi-m     # Pāli, Azure male voice with phonetic symbols (pi-f: female)
 
 - Pāli is written in Devanagari for a Hindi voice, with short pauses.
 - Translations use the voice in languages.json; reading corrections come from scripts/tts_readings.json.
@@ -14,6 +15,7 @@ import argparse, csv, glob, json, os, re, sys
 from xml.sax.saxutils import escape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pali_deva import to_deva
+from pali_ipa import phoneme_body, AZURE_VOICES
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from site_config import FILES_BASE
@@ -33,6 +35,15 @@ def pali_entry(v):
     return {'no': v['num'], 'lang': 'hi', 'kind': 'verses', 'id': v['id'], 'title': f"Dhammapada {v['num']}",
             'text': ' / '.join(v['pali']), 'rom': ' / '.join(v['pali']), 'deva': ' / '.join(lines),
             'tts_text': ssml, 'voice': 'hi-IN-Neural2-A', 'en': '', 'r2_key': k, 'url': f'{R2_PUBLIC}/{k}', 'verified': False}
+
+def pali_ipa_entry(v, code):
+    """Pāli read by an Azure voice from phonetic symbols: pi-m (male) or pi-f (female)."""
+    padas = [p.strip(' ,;.') for l in v['pali'] for p in re.split(r'(?<=,)\s+', l) if p.strip()]
+    k = key(code, v['num'])
+    return {'no': v['num'], 'lang': 'hi', 'kind': 'verses', 'id': v['id'], 'title': f"Dhammapada {v['num']}",
+            'text': ' / '.join(v['pali']), 'rom': ' / '.join(v['pali']),
+            'tts_text': '<speak>' + '<break time="450ms"/>'.join(phoneme_body(p) for p in padas) + '</speak>',
+            'voice': AZURE_VOICES[code[3:]], 'engine': 'azure', 'en': '', 'r2_key': k, 'url': f'{R2_PUBLIC}/{k}', 'verified': False}
 
 def with_readings(text, lang):
     """SSML with <sub alias> for words that need a reading correction; plain text if there are none."""
@@ -79,9 +90,9 @@ def main():
             verses += c['verses']
     last = logged()
     for lang in a.lang:
-        if lang != 'pi' and not (LANGS.get(lang) or {}).get('tts'):
+        if not lang.startswith('pi') and not (LANGS.get(lang) or {}).get('tts'):
             sys.exit(f'{lang}: no TTS voice in languages.json')
-        items = [pali_entry(v) if lang == 'pi' else tr_entry(v, lang) for v in verses]
+        items = [pali_entry(v) if lang == 'pi' else pali_ipa_entry(v, lang) if lang in ('pi-m', 'pi-f') else tr_entry(v, lang) for v in verses]
         items = [x for x in items if x]
         name = f'{lang}_dhp_ch{a.ch:02d}.json' if a.ch else f'{lang}_dhp_manifest.json'
         out = os.path.join(ROOT, 'audio_manifest', name)

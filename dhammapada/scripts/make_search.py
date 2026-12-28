@@ -172,7 +172,7 @@ body = f'''<!DOCTYPE html><html lang="en" data-theme="dawn"><head><meta charset=
   function play(btn){
     if(cur===btn&&!au.paused){au.pause();btn.classList.remove('on');return;}
     if(cur)cur.classList.remove('on');cur=btn;btn.classList.add('on');
-    var k='dhammapada/'+btn.dataset.l+'_dhp_'+('00'+btn.dataset.n).slice(-3)+'.mp3';au.src=D.r2+k+(D.av&&D.av[k]?'?v='+D.av[k]:'');
+    var k='dhammapada/'+btn.dataset.l+'_dhp_'+('00'+btn.dataset.n).slice(-3)+'.mp3',km=k.replace('/pi_','/pi-m_');if(D.av&&D.av[km])k=km;au.src=D.r2+k+(D.av&&D.av[k]?'?v='+D.av[k]:'');
     au.play().catch(function(){btn.classList.remove('on');btn.classList.add('na');btn.title=T('soon');});
   }
   au.addEventListener('ended',function(){if(cur)cur.classList.remove('on');});

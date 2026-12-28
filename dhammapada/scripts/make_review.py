@@ -201,7 +201,8 @@ out.append(r'''<script>
   /* ---- audio: plays mp3 files in order; files not yet uploaded are skipped ---- */
   var verses=[].slice.call(document.querySelectorAll('.v')), audio=new Audio(), queue=[], qi=0, playing=false, anchor=0;
   function pad(n){return ('00'+n).slice(-3);}
-  function url(lang,num){var k='dhammapada/'+lang+'_dhp_'+pad(num)+'.mp3';return R2+k+(AV[k]?'?v='+AV[k]:'');}
+  /* Pāli: the newer voice (pi-m) where it has been made, else the earlier one */
+  function url(lang,num){var k='dhammapada/'+lang+'_dhp_'+pad(num)+'.mp3';if(lang==='pi'&&AV['dhammapada/pi-m_dhp_'+pad(num)+'.mp3'])k='dhammapada/pi-m_dhp_'+pad(num)+'.mp3';return R2+k+(AV[k]?'?v='+AV[k]:'');}
   var MODES={'pi':['pi'],'en':['en'],'tr':['TR'],'pi+en':['pi','en'],'pi+tr':['pi','TR'],'en+tr':['en','TR'],'all':['pi','en','TR']};
   setup('scope','from',function(){});
   /* which verses to play: this verse / this section (the frame it is in) / from this verse to the end of the chapter */
@@ -254,8 +255,10 @@ out.append(r'''<script>
   var wa=new Audio();
   document.querySelectorAll('.say').forEach(function(b){b.addEventListener('click',function(){
     if(!b.dataset.src){b.classList.add('na');return;}
-    wa.src=R2+b.dataset.src+(AV[b.dataset.src]?'?v='+AV[b.dataset.src]:''); wa.play().catch(function(){b.classList.add('na');b.title=T('soon');});});});
-  wa.addEventListener('error',function(){document.querySelectorAll('.say').forEach(function(b){if(wa.src.indexOf(b.dataset.src)>=0){b.classList.add('na');b.title=T('soon');}});});
+    var k0=b.dataset.src,km=k0.replace('dhammapada/words/','dhammapada/words/m/');
+    function go(k,fail){wa.onerror=fail;wa.src=R2+k+(AV[k]?'?v='+AV[k]:'');wa.play().catch(function(){});}
+    function no(){b.classList.add('na');b.title=T('soon');}
+    if(AV[km])go(km,function(){go(k0,no);});else go(k0,no);});});
 
   /* ---- your own music: kept in IndexedDB in this browser only ---- */
   var music=new Audio(); music.loop=true; var mvol=$('mvol'), murl=null;

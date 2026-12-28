@@ -53,6 +53,21 @@ def to_ipa(word):
     s = ''.join(out)
     return s.replace('..', '.').strip('.')
 
+FINAL_A = re.compile(r'(?<=[aāiīuūeoṃṁ])(th|t|n)a$')
+
+def word_ipa(word):
+    """One word said alone, for the Azure male voice (hi-IN-AaravNeural).
+
+    This voice drops the short a at the end of words such as tena, sacchikata and atha, whatever symbol is used
+    for a short vowel. Two spellings bring it back (tested by ear and with the speech model, December 2026):
+    əh after n and t (the h is not heard), and aː after th, which comes out at about the length of a short a in longer words
+    (not in atha, where it becomes too long; atha is written with əh).
+    In Pāli this a is short; the spelling here is only a way to make the voice say it.
+    """
+    w = unicodedata.normalize('NFC', word.strip().lower()); s = to_ipa(word); m = FINAL_A.search(w)
+    if not m or not s.endswith('ə'): return s
+    return s[:-1] + 'aː' if m.group(1) == 'th' and w != 'atha' else s + 'h'
+
 def word_ssml(word, rate='85%'):
     """SSML for a single word, at 85% speed."""
     return f'<speak><prosody rate="{rate}"><phoneme alphabet="ipa" ph="{to_ipa(word)}">{word}</phoneme></prosody></speak>'
