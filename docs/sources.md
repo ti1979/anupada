@@ -11,7 +11,7 @@ All Pāli text comes from the Chaṭṭha Saṅgāyana Tipiṭaka (the Sixth Cou
 | Text | VRI file | VRI version (commit) | Date of that version |
 |---|---|---|---|
 | Dhammapada | [`s0502m.mul.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/d1ff38dcc0284f6470d365068c414d4d45f966f3/deva%20master/s0502m.mul.xml) | `d1ff38d` | 2026-11-30 |
-| Dhammapada commentary (story titles only) | [`s0502a.att.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/d1ff38dcc0284f6470d365068c414d4d45f966f3/deva%20master/s0502a.att.xml) | `d1ff38d` | 2026-11-30 |
+| Dhammapada commentary (story titles only) | [`s0502a.att.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/df527cd5aa56e2bae68198de476aca45586994d7/deva%20master/s0502a.att.xml) | `df527cd` | 2026-12-24 |
 | Dhammacakkappavattana Sutta | [`s0305m.mul.xml`](https://github.com/VipassanaTech/tipitaka-xml/blob/c2e2ad64164ee185c001e9810b39866433fe8f1d/deva%20master/s0305m.mul.xml) | `c2e2ad6` | 2026-11-27 |
 <!-- status:sources:end -->
 
